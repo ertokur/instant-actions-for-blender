@@ -1,0 +1,20 @@
+schema_version = "1.0.0"
+
+id = "instant_actions"
+version = "1.0.0"
+name = "Instant Actions"
+tagline = "Blender actions on the Logitech Actions Ring"
+maintainer = "pault"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+# Blender add-ons are GPL (they use the GPL bpy API). The Logi Options+ plugin itself is MIT.
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 pault"]
+
+tags = ["User Interface", "System"]
+
+[permissions]
+network = "Local link (127.0.0.1) to the Instant Actions Logi plugin"
+files = "Discovery file for the Logi plugin, your action scripts"

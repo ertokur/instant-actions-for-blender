@@ -1,0 +1,14 @@
+Build/
+LogiPlugin/bin/
+LogiPlugin/obj/
+LogiPlugin/src/obj/
+*.lplug4
+*.zip
+__pycache__/
+*.pyc
+.vs/
+
+# Private notes, helper scripts and icon sources, never committed
+docs/
+assets/
+Scripts/

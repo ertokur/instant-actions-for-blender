@@ -1,0 +1,41 @@
+type: plugin4
+
+# Unique, permanent plugin id.
+name: InstantActionsBlender
+
+displayName: Instant Actions for Blender
+
+description: Blender actions on your Actions Ring - modes, views, shading, transform, mesh editing, animation and render, plus scenes, collections, cameras, workspaces and your own Python scripts. Independent plugin, not affiliated with the Blender Foundation.
+
+pluginFileName: InstantActionsBlenderPlugin.dll
+
+version: 1.0.0
+
+author: pault
+
+copyright: Copyright (c) 2026 pault. MIT License.
+
+pluginFolderWin: bin
+
+supportedDevices:
+    - LoupedeckCtFamily
+    - LoupedeckPlusFamily
+
+pluginCapabilities:
+    # Application plugin bound to Blender (see BlenderApplication).
+    - HasApplication
+
+    # Without the Blender add-on, actions send Blender's default keyboard shortcuts.
+    - ActivatesApplication
+
+    # Haptic events for MX Master 4 (events/extra/eventMapping.yaml).
+    - HasHapticMapping
+
+# Actions follow Blender (blender.exe: blender.org installer, portable, Steam and Microsoft Store).
+applicationPatterns:
+   executablePathPattern: \\blender\.exe$
+
+minimumLoupedeckVersion: 6.4
+
+license: MIT
+licenseUrl: https://opensource.org/licenses/MIT

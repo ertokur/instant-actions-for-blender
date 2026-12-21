@@ -1,0 +1,13 @@
+# Haptic waveforms for MX Master 4, per event raised by InstantActionsBlenderPlugin.cs.
+# Users can change them in Logi Options+.
+haptics:
+  renderComplete:
+    DEFAULT: completed
+  renderCancelled:
+    DEFAULT: damp_state_change
+  bakeComplete:
+    DEFAULT: completed
+  fileSaved:
+    DEFAULT: sharp_state_change
+  actionFailed:
+    DEFAULT: knock

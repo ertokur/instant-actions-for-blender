@@ -1,0 +1,150 @@
+[English](README.md) · **Русский**
+
+# Instant Actions for Blender
+
+Плагин для Logi Options+ и аддон для Blender, которые выносят действия Blender на **Actions Ring** Logitech — на любом
+устройстве Logitech, которое поддерживает его в Logi Options+: режимы, виды, шейдинг, трансформации и привязка,
+редактирование меша, анимация и рендер, а также сцены, коллекции, камеры, рабочие пространства и ваши Python‑скрипты.
+
+Поддерживается **Blender 3.6 LTS и новее** (проверено на 3.6.23 и 5.3.1). Нужны **Windows**, **Logi Options+** с
+Logi Plugin Service 6.4+ и **.NET 10 SDK** (только для сборки плагина Logi).
+
+> Статус: в разработке.
+
+**Гибридный режим.** Плагин Logi работает и сам по себе: стандартные действия отправляют стандартные сочетания клавиш
+Blender (с учётом различий между Blender 3.6, 4.0, 4.1+ и 5.0+; Blender должен быть активным окном, и, как любое
+нажатие клавиши, сочетание попадает в редактор под курсором мыши). С аддоном Instant Actions те же кнопки работают
+через Python API Blender (в том числе когда Blender в фоне и для действий без сочетания клавиш) и получают живое
+состояние, тактильную отдачу MX Master 4, динамические папки, ваши скрипты и любой оператор по idname.
+
+## Как это работает
+
+```
+Мышь → Actions Ring (Options+) → Logi Plugin Service
+                                    └─ «Instant Actions for Blender» (LogiPlugin/, C#)
+                                          │ TCP 127.0.0.1, токен на сеанс
+                                          ▼
+                               Аддон Instant Actions (BlenderAddon/instant_actions/, Python)
+                                          └─ выполняет действие в главном потоке Blender
+```
+
+1. **Аддон** слушает `127.0.0.1` (порт выбирает ОС, каждый запрос должен содержать случайный токен) и пишет
+   discovery‑файл `%LOCALAPPDATA%\InstantActionsBlender\instances\<pid>.json`. Запросы читаются в фоновом потоке и
+   выполняются в главном потоке Blender через `bpy.app.timers` (bpy не потокобезопасен).
+   Blender из Microsoft Store — пакет MSIX: Windows кладёт его файл в
+   `%LOCALAPPDATA%\Packages\BlenderFoundation.Blender_…\LocalCache\Local\InstantActionsBlender\instances`, и плагин
+   Logi ищет и там.
+2. **Плагин Logi** находит запущенные Blender по этим файлам и отправляет нажатие на кольце в Blender на переднем плане
+   (или в последний использованный). Без аддона он отправляет стандартное сочетание клавиш запущенной версии Blender
+   (версия читается из `blender.exe`).
+
+Меню, круговые меню и модальные инструменты (меню Add, круговое меню шейдинга, Move, Extrude, Knife…) запускаются
+своим сочетанием клавиш, когда Blender на переднем плане, — тогда они открываются у курсора; иначе — через аддон.
+
+### Нагрузка на систему
+* Blender: один фоновый поток ждёт подключений; обработчик главного потока — таймер, который при отсутствии запросов
+  только заглядывает в пустую очередь. Никаких обработчиков depsgraph и перерисовки.
+* Плагин Logi: пока Blender не запущен, раз в 3 с читает список папок `instances` и не обращается к сети. Пока запущен —
+  небольшой запрос `status` примерно 3 раза в секунду, когда Blender на переднем плане, и раз в секунду в фоне.
+
+## Установка
+
+### 1. Аддон Blender
+**Blender 4.2+ (extension):** соберите пакет штатным инструментом Blender и установите через
+Edit → Preferences → Get Extensions → ⌄ → **Install from Disk…**
+
+```powershell
+blender --command extension build --source-dir BlenderAddon\instant_actions --output-dir Build
+```
+
+**Blender 3.6 – 4.1 (обычный аддон):** запакуйте саму папку в zip и установите через Edit → Preferences → Add-ons →
+**Install…**, затем включите «Instant Actions».
+
+```powershell
+Compress-Archive -Path BlenderAddon\instant_actions -DestinationPath Build\instant_actions-legacy.zip
+```
+
+В настройках аддона показаны состояние подключения, папка скриптов и кнопка «Restart Connection».
+
+### 2. Плагин Logi
+Для разработки (сборка Debug подключается к Logi Plugin Service через файл `.link`):
+
+```powershell
+cd LogiPlugin\src
+dotnet build -c Debug
+```
+
+Пакет для другого ПК:
+
+```powershell
+cd LogiPlugin\src
+dotnet build -c Release
+logiplugintool pack ..\bin\Release ..\InstantActionsBlender.lplug4
+logiplugintool install ..\InstantActionsBlender.lplug4
+```
+
+(`logiplugintool`: `dotnet tool install --global LogiPluginTool`.)
+
+### 3. Настройка кольца
+1. Options+ → ваша мышь → **Actions Ring**.
+2. Вверху выберите профиль **Instant Actions for Blender** (он предлагается для Blender; в кольце по умолчанию —
+   Object/Edit, Undo, Redo, Frame Selected, Perspective/Ortho, круговое меню шейдинга, Save и Render Image).
+3. **All Actions → Installed Plugins → Instant Actions for Blender** → перетащите действия на кольцо.
+
+## Стандартные действия
+Около 145 действий в 11 группах: **File** (Save, Save As, Save Incremental, Open, Open Recent, New, импорт/экспорт FBX,
+glTF и OBJ, Append), **Edit** (Undo, Redo, Undo History, Repeat Last, Adjust Last Operation, Search, Quick Favorites,
+Rename), **Modes** (Object/Edit, круговое меню режимов, Object/Edit/Sculpt/Weight Paint/Texture Paint, выделение
+вершин/рёбер/граней), **Objects** (выделить всё/снять/инвертировать, инструмент Select Box, Duplicate, Duplicate Linked,
+Delete, скрыть/показать, Join, родитель, Move to Collection, меню Apply и Add, Shade Smooth/Flat, Origin to Geometry,
+добавить куб/камеру/свет), **Transform & Snapping** (Move, Rotate, Scale, сброс трансформаций, инструменты
+Move/Rotate/Scale/Transform, всплывающая панель инструментов, привязка, пропорциональное редактирование, круговые меню
+центра и ориентации), **View** (Front/Back/Right/Left/Top/Bottom, Perspective/Ortho, камера, Frame Selected/All,
+Local View, круговое меню вида, Walk/Fly, развернуть область / на весь экран, Toolbar, Sidebar, Gizmos, Overlays, X-Ray),
+**Shading** (круговое меню, переключение каркаса, Wireframe/Solid/Material/Rendered), **Mesh Editing** (Extrude, Inset,
+Bevel, Loop Cut, Knife, Fill, Merge, Separate, Split, Rip, Dissolve, Recalculate Normals, Select Linked, Subdivide),
+**Animation** (Play/Pause, воспроизведение назад, начало/конец, шаг по кадрам и ключам, Insert Keyframe, меню ключей,
+Delete Keyframe, Auto Keying), **Render** (рендер кадра/анимации, окно рендера, отмена, рендер вьюпорта,
+EEVEE/Cycles/Workbench) и **Windows** (рабочие пространства, Preferences, 3D Viewport/Node Editor/Outliner/Properties/
+Python Console/Text Editor/Dope Sheet, системная консоль, скриншот, перезагрузка скриптов).
+
+Сочетания по умолчанию взяты из стандартных раскладок Blender 3.6 – 5.3; плагин выбирает их по версии запущенного
+Blender (например, Insert Keyframe до 4.1 — `I` с меню, с 4.1 — `I` сразу и `K` для меню, а стрелки следующего/
+предыдущего ключа в 5.0 поменялись местами). У каждого действия своя иконка ([Tabler Icons](https://tabler.io/icons), MIT).
+
+С аддоном:
+* **Живое состояние на кнопках** — режим, режим выделения, активный инструмент, привязка, пропорциональное
+  редактирование, перспектива/орто, вид из камеры и локальный вид, toolbar/sidebar/gizmos/overlays/X-Ray, тип шейдинга,
+  движок рендера, Auto Keying (красным) и воспроизведение (Play превращается в Pause).
+* **Тактильная отдача (MX Master 4)** — рендер готов, рендер отменён, запекание готово, файл сохранён, действие с
+  кольца не удалось выполнить. Вид отклика меняется в Logi Options+. (У Python API Blender нет доступа к журналу Info,
+  поэтому события «ошибка в журнале Info» нет.)
+* **Папки** — **Scenes** (переключение), **Collections** (показать/скрыть во вьюпорте), **Cameras** (сделать активной и
+  смотреть через неё), **Workspaces** (переключение). Активный элемент подсвечен.
+* **Script** — каждый `.py`‑файл папки скриптов (настройки аддона; по умолчанию
+  `<пользовательские скрипты Blender>\instant_actions_scripts`, файлы на `_` пропускаются) и каждый текстовый блок с
+  именем на `.py` становятся действиями.
+* **Blender Operator** — любой оператор по idname с необязательными свойствами, например `mesh.primitive_cube_add` и
+  `size=2, location=(0, 0, 1)` (в Blender: правый клик по кнопке → Copy Python Command). Свойства принимают только
+  литералы, ничего не выполняется как код.
+
+## Отладка
+* Журнал плагина Logi: `%LOCALAPPDATA%\Logi\LogiPluginService\Logs\plugin_logs\InstantActionsBlender.log`.
+* Blender пишет строки `Instant Actions: …` в системную консоль (Window → Toggle System Console).
+
+## Безопасность
+Аддон слушает только `127.0.0.1`; каждый запрос должен содержать токен из discovery‑файла в профиле пользователя.
+Скрипты запускаются только из вашей папки скриптов и из текстовых блоков открытого файла.
+
+## Структура репозитория
+```
+LogiPlugin/                     плагин Logi Options+ (Logi Actions SDK, C#, .NET 10), MIT
+BlenderAddon/instant_actions/   аддон / extension Blender (Python, Blender 3.6+), GPL-3.0-or-later
+```
+
+Аддон распространяется под GPL-3.0-or-later, потому что аддоны Blender используют GPL‑API Python Blender; плагин Logi — MIT.
+
+## Товарные знаки
+Это независимый проект, не связанный с Blender Foundation и Logitech и не одобренный ими.
+Blender — зарегистрированный товарный знак Blender Foundation. Logitech, Logi, MX, Options+ и Actions Ring — товарные
+знаки Logitech.
