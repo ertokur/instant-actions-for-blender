@@ -120,6 +120,9 @@ def select_mesh_mode(kind):
     obj = bpy.context.view_layer.objects.active
     if obj is not None and obj.type == "MESH" and not edit_mesh():
         call("object.mode_set", "view3d", mode="EDIT")
+    wanted = tuple(k == kind for k in ("VERT", "EDGE", "FACE"))
+    if edit_mesh() and tuple(bpy.context.tool_settings.mesh_select_mode) == wanted:
+        return True  # already there: Blender cancels the operator, which is not a failure
     return call("mesh.select_mode", "view3d", type=kind)
 
 
