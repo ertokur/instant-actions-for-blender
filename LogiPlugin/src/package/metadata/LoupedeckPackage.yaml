@@ -5,7 +5,7 @@ name: InstantActionsBlender
 
 displayName: Instant Actions for Blender
 
-description: Blender actions on your Actions Ring - modes, views, shading, transform, mesh editing, animation and render, plus scenes, collections, cameras, workspaces and your own Python scripts. Independent plugin, not affiliated with the Blender Foundation.
+description: Blender actions on your Actions Ring - modes, views, shading, transform, mesh editing, animation and render, plus scenes, collections, cameras, workspaces, recent and favorite files, saved views, dials and your own Python scripts. Independent plugin, not affiliated with the Blender Foundation.
 
 pluginFileName: InstantActionsBlenderPlugin.dll
 
@@ -16,10 +16,12 @@ author: Erbol Tokur
 copyright: Copyright (c) 2026 Erbol Tokur. MIT License.
 
 pluginFolderWin: bin
+pluginFolderMac: bin
 
 supportedDevices:
     - LoupedeckCtFamily
     - LoupedeckPlusFamily
+    - LogitechCreativeFamily
 
 pluginCapabilities:
     # Application plugin bound to Blender (see BlenderApplication).
@@ -31,8 +33,11 @@ pluginCapabilities:
     # Haptic events for MX Master 4 (events/extra/eventMapping.yaml).
     - HasHapticMapping
 
-# Actions follow Blender (blender.exe: blender.org installer, portable, Steam and Microsoft Store).
+# Actions follow Blender (blender.exe: blender.org installer, portable, Steam and Microsoft Store;
+# Blender.app on macOS).
 applicationPatterns:
+   processNamePattern: ^[Bb]lender$
+   bundleNamePattern: ^org\.blenderfoundation\.blender$
    executablePathPattern: \\blender\.exe$
 
 minimumLoupedeckVersion: 6.4

@@ -29,15 +29,25 @@ namespace Loupedeck.InstantActionsBlenderPlugin
                 : null;
         }
 
-        // blender.exe carries the version in its file version resource ("3.6", "5.3.1").
+        // blender.exe carries the version in its file version resource ("3.6", "5.3.1"); on macOS
+        // Blender.app/Contents/MacOS/Blender has it in Contents/Info.plist (CFBundleShortVersionString).
         public static BlenderVersion? FromExecutable(String exePath)
         {
             try
             {
+                if (OperatingSystem.IsMacOS())
+                {
+                    var plist = System.IO.Path.Combine(System.IO.Path.GetDirectoryName(exePath) ?? "", "..", "Info.plist");
+                    var match = System.Text.RegularExpressions.Regex.Match(
+                        System.IO.File.Exists(plist) ? System.IO.File.ReadAllText(plist) : "",
+                        @"<key>CFBundleShortVersionString</key>\s*<string>([^<]+)</string>");
+                    return match.Success ? Parse(match.Groups[1].Value) : null;
+                }
+
                 var info = FileVersionInfo.GetVersionInfo(exePath);
                 return Parse(info.ProductVersion) ?? Parse(info.FileVersion);
             }
-            catch (Exception ex) when (ex is System.IO.FileNotFoundException || ex is ArgumentException)
+            catch (Exception ex) when (ex is System.IO.IOException || ex is ArgumentException || ex is UnauthorizedAccessException)
             {
                 return null;
             }

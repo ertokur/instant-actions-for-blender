@@ -22,6 +22,7 @@ namespace Loupedeck.InstantActionsBlenderPlugin
         };
 
         private readonly Object _bridgeLock = new Object();
+        private ActionRunner _runner;
         private BlenderBridge _bridge;
 
         // Created lazily: commands may be loaded before or after Plugin.Load().
@@ -32,6 +33,17 @@ namespace Loupedeck.InstantActionsBlenderPlugin
                 lock (this._bridgeLock)
                 {
                     return this._bridge ??= new BlenderBridge(this.GetPluginDataDirectory());
+                }
+            }
+        }
+
+        internal ActionRunner Runner
+        {
+            get
+            {
+                lock (this._bridgeLock)
+                {
+                    return this._runner ??= new ActionRunner(this);
                 }
             }
         }

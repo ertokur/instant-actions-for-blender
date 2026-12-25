@@ -539,11 +539,45 @@ ACTIONS = {
 }
 
 
+def _features():
+    from . import features  # features imports this module
+    return features
+
+
+ACTIONS.update({
+    "file.toggle_favorite": lambda: _features().toggle_favorite(),
+    "info.errors": lambda: _features().show_errors(),
+    "render.status": lambda: _features().render_status_action(),
+})
+
+
+# Actions that do not change the file (or make their own undo step), so they get none from push_undo.
+_NO_UNDO = ("edit.undo", "edit.redo", "edit.undo_history", "edit.repeat_last", "edit.adjust_last", "edit.search",
+            "edit.quick_favorites", "file.", "view.", "ws.", "win.", "editor.", "render.", "info.", "shade.", "tool.",
+            "mode.pie", "snap.pie", "snap.panel", "pivot.pie", "orient.pie", "prop.falloff_pie", "tool.fallback_pie",
+            "tool.toolbar_popup", "anim.play", "anim.stop", "anim.start", "anim.end", "anim.prev_", "anim.next_",
+            "anim.marker_next", "anim.marker_prev", "obj.add_menu", "obj.apply_menu")
+
+
+def push_undo(label):
+    """Operators called from Python make no undo step and leave the file "unchanged": Ctrl+Z would skip
+    the action and Blender would close without asking to save. One undo step fixes both."""
+    try:
+        ctx = window_ctx()
+        with bpy.context.temp_override(**ctx):
+            bpy.ops.ed.undo_push(message="Instant Actions: %s" % label)
+    except Exception:
+        pass
+
+
 def run(action_id):
     handler = ACTIONS.get(action_id)
     if handler is None:
         return None  # unknown: the Logi plugin sends the keyboard shortcut
-    return bool(handler())
+    executed = bool(handler())
+    if executed and not action_id.startswith(_NO_UNDO):
+        push_undo(action_id)
+    return executed
 
 
 # --------------------------------------------------------------------------- operator by idname
@@ -623,6 +657,8 @@ def checked_ids():
             add("prop.toggle")
         if ts.use_keyframe_insert_auto:
             add("anim.auto_key")
+        if _features().is_favorite():
+            add("file.toggle_favorite")
 
         tool = _active_tool_id()
         for action_id, tool_id in (("tool.move", "builtin.move"), ("tool.rotate", "builtin.rotate"),

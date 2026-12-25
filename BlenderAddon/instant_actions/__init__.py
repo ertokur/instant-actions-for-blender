@@ -2,7 +2,8 @@
 """Instant Actions for Blender: connects Blender to the Instant Actions Logi Options+ plugin.
 
 The add-on serves 127.0.0.1 on an OS-chosen port (per-session token) and writes a discovery file
-%LOCALAPPDATA%\\InstantActionsBlender\\instances\\<pid>.json. The Logi plugin then runs Blender
+%LOCALAPPDATA%\\InstantActionsBlender\\instances\\<pid>.json (macOS:
+~/Library/Application Support/InstantActionsBlender/instances). The Logi plugin then runs Blender
 actions through the Python API (also while Blender is in the background), shows live state on the
 buttons, gets haptic events and lists scenes, collections, cameras, workspaces and your scripts.
 

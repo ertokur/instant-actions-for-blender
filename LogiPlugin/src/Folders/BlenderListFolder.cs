@@ -18,6 +18,9 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             this.DisplayName = displayName;
             this.GroupName = "Instant Actions";
             this.Description = description + " Needs the Instant Actions add-on.";
+
+            // By default a folder is offered only for devices with displays, which leaves out the Actions Ring.
+            this.SupportedDevices = DeviceType.All;
         }
 
         // "scenes" | "collections" | "cameras" | "workspaces" (bridge folder kind)
@@ -72,7 +75,7 @@ namespace Loupedeck.InstantActionsBlenderPlugin
         {
             if (this._items.TryGetValue(actionParameter, out var item))
             {
-                return item.Name;
+                return this.LabelOf(item);
             }
 
             return this.Plugin.Localize(this.Bridge?.Status.Connected == true ? "Nothing here" : "Add-on needed");
@@ -86,17 +89,26 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             }
 
             return item.Active
-                ? IconRenderer.Render(this.Icon, IconRenderer.Active, imageSize)
-                : IconRenderer.Render(this.InactiveIcon, IconRenderer.Normal, imageSize);
+                ? IconRenderer.Render(this.IconOf(item), IconRenderer.Active, imageSize)
+                : IconRenderer.Render(item.Id == AddKey ? this.IconOf(item) : this.InactiveIcon, IconRenderer.Normal, imageSize);
         }
 
         public override void RunCommand(String actionParameter)
         {
             if (this._items.TryGetValue(actionParameter, out var item))
             {
-                _ = this.Bridge?.TryRunFolderItemAsync(this.ItemKind, item.Name);
+                _ = this.Bridge?.TryRunFolderItemAsync(this.ItemKind, item.Id);
             }
         }
+
+        // Buttons after the listed items (Save View).
+        private protected virtual IEnumerable<FolderItem> ExtraItems => Array.Empty<FolderItem>();
+
+        private protected virtual String LabelOf(FolderItem item) => item.Name;
+
+        private protected virtual String IconOf(FolderItem item) => this.Icon;
+
+        protected const String AddKey = "add";
 
         private void OnLanguageChanged(Object sender, LanguageChangedEventArgs e) => this.OnFoldersChanged();
 
@@ -113,7 +125,8 @@ namespace Loupedeck.InstantActionsBlenderPlugin
         private void Rebuild()
         {
             var items = this.Bridge?.GetFolder(this.Kind) ?? Array.Empty<FolderItem>();
-            this._items = items.GroupBy(i => Key(i.Name)).ToDictionary(g => g.Key, g => g.First());
+            var extra = this.Bridge?.Status.Connected == true ? this.ExtraItems : Array.Empty<FolderItem>();
+            this._items = items.Concat(extra).GroupBy(i => Key(i.Id)).ToDictionary(g => g.Key, g => g.First());
         }
 
         // Names may contain characters Options+ uses in action names, so buttons are keyed by a hash.
@@ -177,5 +190,59 @@ namespace Loupedeck.InstantActionsBlenderPlugin
         protected override String ItemKind => "workspace";
 
         protected override String Icon => "layout-dashboard";
+    }
+
+    // Blender's own list of recently opened .blend files. With unsaved changes Blender asks first.
+    public class RecentFilesFolder : BlenderListFolder
+    {
+        public RecentFilesFolder()
+            : base("Recent Files", "Open a .blend file you worked on recently.")
+        {
+        }
+
+        protected override String Kind => "recent";
+
+        protected override String ItemKind => "recent";
+
+        protected override String Icon => "history";
+    }
+
+    // Files added with the Add to Favorites action.
+    public class FavoritesFolder : BlenderListFolder
+    {
+        public FavoritesFolder()
+            : base("Favorites", "Open your favorite .blend files (add them with Add to Favorites).")
+        {
+        }
+
+        protected override String Kind => "favorites";
+
+        protected override String ItemKind => "favorites";
+
+        protected override String Icon => "star";
+    }
+
+    // Viewport positions saved in the scene, plus a button that saves the current view.
+    public class SavedViewsFolder : BlenderListFolder
+    {
+        private static readonly FolderItem Add = new FolderItem("Save View", false, AddKey);
+
+        public SavedViewsFolder()
+            : base("Saved Views", "Jump to a saved viewport position or save the current one (stored in the .blend file).")
+        {
+        }
+
+        protected override String Kind => "views";
+
+        protected override String ItemKind => "views";
+
+        protected override String Icon => "bookmark";
+
+        private protected override IEnumerable<FolderItem> ExtraItems => new[] { Add };
+
+        private protected override String LabelOf(FolderItem item) =>
+            item.Id == AddKey ? this.Plugin.Localize(item.Name) : $"{this.Plugin.Localize("View")} {item.Name}";
+
+        private protected override String IconOf(FolderItem item) => item.Id == AddKey ? "bookmark-plus" : this.Icon;
     }
 }

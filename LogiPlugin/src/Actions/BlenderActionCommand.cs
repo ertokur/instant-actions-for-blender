@@ -2,23 +2,12 @@ namespace Loupedeck.InstantActionsBlenderPlugin
 {
     using System;
     using System.Collections.Generic;
-    using System.Threading.Tasks;
 
-    // The standard Blender actions (BlenderCatalog), one parameter per action.
-    //
-    // Hybrid execution:
-    //  * Instant Actions add-on reachable -> the action runs through Blender's Python API (works while
-    //    Blender is in the background, buttons show live state);
-    //  * otherwise -> the default keyboard shortcut of the running Blender version is sent.
-    // Interactive actions (menus, pies, modal tools) use the shortcut while Blender is in front, so they
-    // open at the mouse cursor like a key press would.
+    // The standard Blender actions (BlenderCatalog), one parameter per action. They run through the
+    // Instant Actions add-on when it is reachable (live state on the buttons), otherwise as Blender's
+    // default shortcut (see ActionRunner).
     public class BlenderActionCommand : PluginDynamicCommand
     {
-        private static readonly TimeSpan HintInterval = TimeSpan.FromSeconds(5);
-
-        private BlenderVersion _version = BlenderVersion.Default;
-        private DateTime _lastHint = DateTime.MinValue;
-
         public BlenderActionCommand()
             : base()
         {
@@ -34,13 +23,16 @@ namespace Loupedeck.InstantActionsBlenderPlugin
 
         private BlenderBridge Bridge => (this.Plugin as InstantActionsBlenderPlugin)?.Bridge;
 
+        private ActionRunner Runner => (this.Plugin as InstantActionsBlenderPlugin)?.Runner;
+
         protected override Boolean OnLoad()
         {
             var bridge = this.Bridge;
             if (bridge != null)
             {
                 bridge.StatusChanged += this.OnStatusChanged;
-                this._version = bridge.CurrentBlenderVersion();
+                this.Runner.RefreshVersion();
+                this.Runner.VersionChanged += this.OnVersionChanged;
             }
 
             this.Plugin.Localization.LanguageChanged += this.OnLanguageChanged;
@@ -53,6 +45,7 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             if (bridge != null)
             {
                 bridge.StatusChanged -= this.OnStatusChanged;
+                this.Runner.VersionChanged -= this.OnVersionChanged;
             }
 
             this.Plugin.Localization.LanguageChanged -= this.OnLanguageChanged;
@@ -63,7 +56,7 @@ namespace Loupedeck.InstantActionsBlenderPlugin
         {
             if (BlenderCatalog.TryGet(actionParameter, out var action))
             {
-                _ = this.RunAsync(action);
+                _ = this.Runner?.RunAsync(action);
             }
         }
 
@@ -74,7 +67,16 @@ namespace Loupedeck.InstantActionsBlenderPlugin
                 return actionParameter;
             }
 
-            return action.State == StateKind.Play && this.Bridge?.Status.IsChecked(action.Id) == true ? this.Plugin.Localize("Pause") : this.Plugin.Localize(action.Name);
+            var status = this.Bridge?.Status ?? BlenderStatus.Disconnected;
+            return action.State switch
+            {
+                StateKind.Play when status.IsChecked(action.Id) => this.Plugin.Localize("Pause"),
+                StateKind.Errors when status.Connected => $"{this.Plugin.Localize("Errors")}: {status.Errors}",
+                StateKind.RenderStatus when status.Render == "rendering" => this.Plugin.Localize("Rendering..."),
+                StateKind.RenderStatus when status.Render == "done" => this.Plugin.Localize("Render Done"),
+                StateKind.RenderStatus when status.Render == "failed" => this.Plugin.Localize("Render Failed"),
+                _ => this.Plugin.Localize(action.Name),
+            };
         }
 
         protected override BitmapImage GetCommandImage(String actionParameter, PluginImageSize imageSize)
@@ -88,6 +90,7 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             var icon = action.Icon;
             var color = IconRenderer.Normal;
             var on = status.IsChecked(action.Id);
+            var badge = 0;
 
             switch (action.State)
             {
@@ -101,10 +104,26 @@ namespace Loupedeck.InstantActionsBlenderPlugin
                 case StateKind.Checked when on:
                     color = IconRenderer.Active;
                     break;
+                case StateKind.RenderStatus when status.Render == "rendering":
+                    icon = "progress";
+                    color = IconRenderer.Warning;
+                    break;
+                case StateKind.RenderStatus when status.Render == "done":
+                    icon = "circle-check";
+                    color = IconRenderer.Success;
+                    break;
+                case StateKind.RenderStatus when status.Render == "failed":
+                    icon = "circle-x";
+                    color = IconRenderer.Danger;
+                    break;
+                case StateKind.Errors when status.Errors > 0:
+                    color = IconRenderer.Danger;
+                    badge = status.Errors;
+                    break;
             }
 
             // Grey when it can neither reach the add-on nor fall back to a shortcut.
-            if (!status.Connected && action.NeedsAddon(this._version))
+            if (!status.Connected && action.NeedsAddon(this.Runner?.Version ?? BlenderVersion.Default))
             {
                 color = IconRenderer.Dim;
             }
@@ -113,93 +132,10 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             // in the colours of its current theme, like the standard actions.
             return color == IconRenderer.Normal
                 ? base.GetCommandImage(actionParameter, imageSize)
-                : IconRenderer.Render(icon, color, imageSize) ?? base.GetCommandImage(actionParameter, imageSize);
+                : IconRenderer.Render(icon, color, imageSize, badge) ?? base.GetCommandImage(actionParameter, imageSize);
         }
 
-        private async Task RunAsync(CatalogAction action)
-        {
-            try
-            {
-                var bridge = this.Bridge;
-                if (bridge == null)
-                {
-                    return;
-                }
-
-                var version = bridge.CurrentBlenderVersion();
-                if (!version.Equals(this._version))
-                {
-                    this._version = version;
-                    this.ActionImageChanged(); // shortcuts (and so the grey icons) differ between versions
-                }
-
-                var shortcut = action.ShortcutFor(this._version);
-                var inFront = bridge.IsBlenderInFront();
-
-                if (action.Interactive && inFront && shortcut != null)
-                {
-                    this.SendShortcut(action, shortcut);
-                    return;
-                }
-
-                var result = await bridge.TryRunActionAsync(action.Id);
-                if (result == true)
-                {
-                    return;
-                }
-
-                // null: no add-on (or the add-on does not know this action) -> shortcut.
-                // false: the add-on could not run it here; the shortcut may still work for the area
-                // under the mouse cursor, so try it while Blender is in front.
-                if (result == null || inFront)
-                {
-                    this.SendShortcut(action, shortcut);
-                }
-                else
-                {
-                    this.ShowHint(action);
-                }
-            }
-            catch (Exception ex)
-            {
-                PluginLog.Warning(ex, $"Running '{action.Id}' failed");
-            }
-        }
-
-        private void SendShortcut(CatalogAction action, String shortcut)
-        {
-            if (shortcut == null)
-            {
-                PluginLog.Info($"'{action.Name}' has no default shortcut in Blender {this._version} and did not run through the add-on.");
-                this.ShowHint(action);
-                return;
-            }
-
-            if (!Shortcut.TryParse(shortcut, out var key, out var modifiers))
-            {
-                PluginLog.Warning($"Cannot parse shortcut '{shortcut}' of '{action.Id}'");
-                return;
-            }
-
-            PluginLog.Verbose($"Sending {shortcut} for '{action.Id}' (Blender {this._version})");
-            this.Plugin.ClientApplication.SendKeyboardShortcut(key, modifiers);
-        }
-
-        // Tells the user why nothing happened (a Windows notification).
-        private void ShowHint(CatalogAction action)
-        {
-            var now = DateTime.UtcNow;
-            if (now - this._lastHint < HintInterval)
-            {
-                return;
-            }
-
-            this._lastHint = now;
-            var text = this.Bridge?.Status.Connected == true
-                ? "This action is not available in Blender right now (for example in this mode or editor)."
-                : "Install the Instant Actions add-on in Blender to use this action.";
-            this.NativeApi?.GetNativeGui()?.ShowBalloonTip(this.Plugin.Localize(action.Name), this.Plugin.Localize(text), BalloonTipIcon.Info);
-        }
+        private void OnVersionChanged() => this.ActionImageChanged();
 
         private void OnLanguageChanged(Object sender, LanguageChangedEventArgs e) => this.ActionImageChanged();
 
@@ -207,7 +143,7 @@ namespace Loupedeck.InstantActionsBlenderPlugin
         {
             foreach (var action in BlenderCatalog.All)
             {
-                if (action.State != StateKind.None || action.NeedsAddon(this._version))
+                if (action.State != StateKind.None || action.NeedsAddon(this.Runner?.Version ?? BlenderVersion.Default))
                 {
                     this.ActionImageChanged(action.Id);
                 }

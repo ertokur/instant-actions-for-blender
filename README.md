@@ -4,10 +4,17 @@
 
 A Logi Options+ plugin plus a Blender add-on that put Blender actions on the Logitech **Actions Ring** — on any
 Logitech device that supports it in Logi Options+: modes, views, shading, transform and snapping, mesh editing,
-animation and render, plus scenes, collections, cameras, workspaces and your own Python scripts.
+animation and render, plus scenes, collections, cameras, workspaces, recent and favorite files, saved views, dials and
+your own Python scripts. Presets for the Actions Ring, the MX Creative Keypad and the MX Creative Dialpad.
 
-Supports **Blender 3.6 LTS and newer** (tested with 3.6.23 and 5.3.1). Requires **Windows**, **Logi Options+** with
-Logi Plugin Service 6.4+ and the **.NET 10 SDK** (only to build the Logi plugin).
+Supports **Blender 3.6 LTS and newer** (tested with 3.6.23 and 5.3.1). Requires **Windows** or **macOS**, **Logi Options+**
+with Logi Plugin Service 6.4+ and the **.NET 10 SDK** (only to build the Logi plugin).
+
+> **macOS has not been tested.** The plugin and the add-on contain macOS support (Blender.app detection, the active
+> application, `~/Library/Application Support/InstantActionsBlender` for the discovery files), but it has only been
+> built and tested on Windows. On macOS the default shortcuts are sent with `Ctrl` as in Blender's keymap; some of them
+> are taken by macOS (`Ctrl+arrows`, `Ctrl+Space`), and numpad views need a numpad or Blender's *Emulate Numpad*.
+> With the add-on installed, actions run through Blender's Python API and do not depend on these keys.
 
 > Status: in development.
 
@@ -87,11 +94,37 @@ logiplugintool install ..\InstantActionsBlender.lplug4
 
 ### 3. Set up the ring
 1. Options+ → your mouse → **Actions Ring**.
-2. Pick the **Instant Actions for Blender** profile at the top (it is offered for Blender). The default ring has
-   Object/Edit, Undo, Redo, Save, Shading Pie, Render Image and two nested folders with 8 actions each: *Modeling*
-   (Extrude, Inset, Bevel, Loop Cut, Knife, Merge, Duplicate, Delete) and *View* (Front, Right, Top,
-   Perspective/Ortho, Camera, Frame Selected, Frame All, X-Ray). All of them work without the add-on.
+2. Pick the **Instant Actions For Blender** preset at the top (it is offered for Blender). The default ring is made for
+   modeling: Object/Edit, Shading Pie, Frame Selected, Save and four nested folders with 8 actions each:
+   *Select* (vertex/edge/face select, Select All, Invert, Select Linked, Hide, Reveal), *Modeling* (Extrude, Inset,
+   Bevel, Loop Cut, Knife, Merge, Dissolve, Fill), *Object* (Move, Rotate, Scale, Duplicate, Join, Apply menu,
+   Snap pie, Delete) and *View* (Front, Right, Top, Perspective/Ortho, Camera, Frame All, Local View, X-Ray).
+   All of them work without the add-on. Each folder has its own symbol in a neutral grey that reads on the light and
+   the dark ring.
 3. **All Actions → Installed Plugins → Instant Actions for Blender** → drag actions onto the ring.
+
+Options+ applies a preset only when it creates the profile. If you already have a Blender ring, the new layout appears
+after you delete that profile in Options+ (your own changes to it are lost).
+
+### MX Creative Keypad and Dialpad
+* **Keypad** — five pages of 9 buttons: *Modeling* (Object/Edit, vertex/edge/face, Extrude, Inset, Bevel, Loop Cut,
+  Knife), *Mesh* (Merge, Dissolve, Fill, Separate, Recalculate Normals, selection), *Object* (Move, Rotate, Scale,
+  Duplicate, Delete, Join, Set Parent, Apply menu, Snap pie), *View* and *Project* (Recent Files, Favorites,
+  Saved Views folders, Add to Favorites, Save, Shading Pie, Render Status, Python Errors, Undo).
+* **Dialpad** — Object/Edit, Shading Pie, Frame Selected and Save on the buttons; the dials on pages of two:
+  *View* (Orbit, Zoom), *Edit* (Undo/Redo, Select Mode), *Tools* (Transform Tool, Proportional Size) and
+  *Look* (Viewport Shading, View Angle).
+
+### Dials
+*Blender Dial* actions for dials and rollers: Undo/Redo, Frame, Keyframes, Zoom, Orbit, Orbit Up/Down, Roll, Transform
+Tool, Select Mode, Viewport Shading and View Angle (these work with the default shortcuts too), plus Proportional Size,
+Viewport Lens and Saved Views, which need the add-on. The current value is shown next to the dial where Blender
+reports one.
+
+### Lists on the ring
+Options+ offers plugin folders only for devices with buttons (the Keypad), not for the Actions Ring. For the ring the
+*Blender List* actions show the same lists as numbered buttons — *Recent File 1–8*, *Favorite 1–8*, *View 1–8* and
+*Save View*, *Camera 1–8*, *Workspace 1–8* — with the real names. Put them into a folder of the ring to get a list.
 
 ## Standard actions
 The plugin follows the Options+ language: English, German, Spanish, French, Portuguese, Russian, Korean, Simplified
@@ -137,7 +170,18 @@ With the add-on:
   not run. Waveforms can be changed in Logi Options+. (Blender's Python API has no access to the Info log, so "error in
   the Info log" is not available as an event.)
 * **Folders** — **Scenes** (switch), **Collections** (show/hide in the viewport), **Cameras** (make active and look
-  through), **Workspaces** (switch). The active item is highlighted.
+  through), **Workspaces** (switch), **Recent Files** (Blender's own list), **Favorites** (files added with
+  *Add to Favorites*; the list is kept in `%LOCALAPPDATA%\InstantActionsBlender\favorites.json`) and **Saved Views**
+  (viewport positions stored in the .blend file, with a *Save View* button). The active item is highlighted. With
+  unsaved changes Blender asks before it opens another file.
+* **Python Errors** — counts Python errors (tracebacks) in Blender and shows the number as a badge; a press opens the
+  system console (Windows) and the Info log and resets the counter.
+* **Render Status** — shows whether a render is running, finished or failed; a press renders the image, or shows the
+  render while one is running. Without the add-on it sends F12.
+* **Undo** — actions run through the add-on make an undo step, so `Ctrl+Z` undoes them and Blender asks to save on quit.
+* **State colours** — green for "on" and finished, orange for running, red for errors and Auto Keying, with a dot under
+  the symbol so that the state does not depend on the colour alone. The colours have a contrast of at least 3:1 on the
+  light and the dark ring.
 * **Script** — every `.py` file of the scripts folder (add-on preferences; default
   `<Blender user scripts>\instant_actions_scripts`, files starting with `_` are skipped) and every text block whose name
   ends with `.py` becomes an action.

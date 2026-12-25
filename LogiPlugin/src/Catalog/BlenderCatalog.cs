@@ -11,6 +11,8 @@ namespace Loupedeck.InstantActionsBlenderPlugin
         Checked, // highlighted while on (mode, tool, toggle, shading, engine)
         Play,    // turns into Pause while the animation plays
         Record,  // red while on (Auto Keying)
+        Errors,  // number of Python errors, as a badge
+        RenderStatus, // rendering / done / failed
     }
 
     // One standard Blender action.
@@ -75,6 +77,7 @@ namespace Loupedeck.InstantActionsBlenderPlugin
 
             new CatalogAction("file.context_menu", "File Context Menu", File, "menu-2", "F4", Interactive: true),
             new CatalogAction("file.revert", "Revert", File, "restore", "-"),
+            new CatalogAction("file.toggle_favorite", "Add to Favorites", File, "star", "-", StateKind.Checked),
 
             // --- Edit ---
             new CatalogAction("edit.undo", "Undo", Edit, "arrow-back-up", "Ctrl+Z"),
@@ -295,6 +298,8 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             new CatalogAction("engine.workbench", "Workbench", Render, "tools", "-", StateKind.Checked),
 
             new CatalogAction("render.play", "Play Rendered Animation", Render, "player-play", "Ctrl+F11"),
+            new CatalogAction("render.status", "Render Status", Render, "photo", "F12", StateKind.RenderStatus),
+            new CatalogAction("info.errors", "Python Errors", Windows, "bug", "-", StateKind.Errors),
 
             // --- Windows and editors ---
             new CatalogAction("ws.next", "Next Workspace", Windows, "layout-columns", "Ctrl+PageDown"),

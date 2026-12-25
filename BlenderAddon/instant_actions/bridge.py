@@ -7,12 +7,15 @@ executed on Blender's main thread (bpy is not thread-safe) through a bpy.app.tim
 
   ping                      -> revision (of the script action list)
   list                      -> actions [{id, name, group}] (your scripts)
-  status {since}            -> status {checked, mode, playing, file, blender}, events, eventSeq,
-                               foldersRevision, revision
-  folders                   -> scenes / collections / cameras / workspaces [{name, active}], revision
+  status {since}            -> status {checked, mode, file, blender, errors, render, values}, events,
+                               eventSeq, foldersRevision, revision
+  folders                   -> scenes / collections / cameras / workspaces / recent / favorites / views
+                               [{name, active, id?}], revision
   run {id}                  -> executed (catalog action or script); ok=false + "unknown" if not an action
   run {op, props, invoke}   -> executed (any operator by idname)
-  run {folder, name}        -> executed (scene / collection / camera / workspace)
+  run {folder, name}        -> executed (a folder item: its id if it has one, else its name;
+                               views: "add" saves the current view)
+  dial {name, ticks}        -> executed (proportional / lens / views, see features.DIALS)
 """
 
 import atexit
@@ -29,7 +32,7 @@ import time
 import bpy
 from bpy.app.handlers import persistent
 
-from . import actions, scripts
+from . import actions, features, scripts
 
 PUMP_INTERVAL = 0.03
 REQUEST_TIMEOUT = 1.2
@@ -52,8 +55,7 @@ _state = {
 
 
 def instances_dir():
-    base = os.environ.get("LOCALAPPDATA") or os.path.join(os.path.expanduser("~"), ".local", "share")
-    return os.path.join(base, "InstantActionsBlender", "instances")
+    return os.path.join(features.data_dir(), "instances")
 
 
 def _project_name():
@@ -140,7 +142,7 @@ _HANDLERS = (
     ("save_post", _on_save_post),
     ("load_post", _on_load_post),
     ("object_bake_complete", _on_bake_complete),
-)
+) + features.HANDLERS
 
 
 def _add_handlers():
@@ -176,12 +178,14 @@ def _folders():
         return out
 
     view_layer = bpy.context.view_layer if window is None else window.view_layer
-    return {
+    result = {
         "scenes": [{"name": s.name, "active": s == scene} for s in bpy.data.scenes],
         "collections": layer_collections(view_layer.layer_collection, []) if view_layer else [],
         "cameras": [{"name": o.name, "active": o == scene.camera} for o in scene.objects if o.type == "CAMERA"],
         "workspaces": [{"name": w.name, "active": w == workspace} for w in bpy.data.workspaces],
     }
+    result.update(features.folders())
+    return result
 
 
 def _folders_revision(folders):
@@ -199,6 +203,9 @@ def _find_layer_collection(layer, name):
 
 
 def _run_folder(kind, name):
+    handled = features.run_folder(kind, name)
+    if handled is not None:
+        return handled
     window = actions.window_ctx()["window"] if actions._windows() else None
     scene = window.scene if window else bpy.context.scene
     view_layer = window.view_layer if window else bpy.context.view_layer
@@ -262,6 +269,9 @@ def _handle(request):
                 "mode": bpy.context.mode,
                 "file": _project_name(),
                 "blender": bpy.app.version_string,
+                "errors": features.error_count(),
+                "render": features.render_state(),
+                "values": features.values(),
             },
             "events": events,
             "eventSeq": seq,
@@ -274,17 +284,31 @@ def _handle(request):
         folders.update({"ok": True, "revision": _folders_revision(folders)})
         return folders
 
+    if cmd == "dial":
+        try:
+            executed = features.turn_dial(request.get("name", ""), request.get("ticks", 0))
+            if executed is None:
+                return {"ok": False, "error": "unknown"}
+            return {"ok": True, "executed": bool(executed)}
+        except Exception as ex:
+            return {"ok": True, "executed": False, "error": str(ex)}
+
     if cmd == "run":
         try:
             if request.get("op"):
                 executed = actions.run_operator(request["op"], request.get("props", ""), bool(request.get("invoke")))
+                if executed and not request.get("invoke"):
+                    actions.push_undo(request["op"])
             elif request.get("folder"):
                 executed = _run_folder(request["folder"], request.get("name", ""))
+                if executed and request["folder"] in ("collection", "camera") or (executed and request.get("name") == "add"):
+                    actions.push_undo(request["folder"])
             else:
                 action_id = request.get("id", "")
                 script = scripts.find(action_id) if action_id.startswith(("script.", "text.")) else None
                 if script is not None:
                     scripts.run(script[3])
+                    actions.push_undo(script[1])
                     executed = True
                 else:
                     executed = actions.run(action_id)
@@ -383,6 +407,7 @@ def start():
     thread.start()
 
     _add_handlers()
+    features.install_error_counter()
     if not bpy.app.timers.is_registered(pump):
         bpy.app.timers.register(pump, first_interval=PUMP_INTERVAL, persistent=True)
     try:
@@ -395,6 +420,7 @@ def start():
 def stop():
     _state["stopping"] = True
     _remove_handlers()
+    features.remove_error_counter()
     if bpy.app.timers.is_registered(pump):
         bpy.app.timers.unregister(pump)
     _remove_discovery()

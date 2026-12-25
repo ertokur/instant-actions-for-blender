@@ -1,6 +1,7 @@
 namespace Loupedeck.InstantActionsBlenderPlugin
 {
     using System;
+    using System.Diagnostics;
     using System.IO;
     using System.Linq;
 
@@ -13,12 +14,13 @@ namespace Loupedeck.InstantActionsBlenderPlugin
 
         protected override String[] GetProcessNames() => new[] { "blender" };
 
-        protected override String GetBundleName() => "";
+        protected override String GetBundleName() => "org.blenderfoundation.blender";
 
         // Options+ only offers an application profile for applications reported as installed.
         public override ClientApplicationStatus GetApplicationStatus()
         {
-            if (this._status == null)
+            // On macOS a Blender outside the usual folders is found only while it runs, so keep looking.
+            if (this._status == null || (OperatingSystem.IsMacOS() && this._status != ClientApplicationStatus.Installed))
             {
                 this._status = IsBlenderInstalled() ? ClientApplicationStatus.Installed : ClientApplicationStatus.NotInstalled;
                 PluginLog.Info($"Blender application status: {this._status}");
@@ -27,7 +29,21 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             return this._status.Value;
         }
 
-        private static Boolean IsBlenderInstalled() => OperatingSystem.IsWindows() && IsBlenderInstalledOnWindows();
+        private static Boolean IsBlenderInstalled() =>
+            OperatingSystem.IsMacOS() ? IsBlenderInstalledOnMac() : OperatingSystem.IsWindows() && IsBlenderInstalledOnWindows();
+
+        // /Applications or ~/Applications (the blender.org .dmg), Steam's default folder, or a Blender that is running.
+        private static Boolean IsBlenderInstalledOnMac()
+        {
+            var home = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
+            return new[]
+                {
+                    "/Applications/Blender.app",
+                    Path.Combine(home, "Applications", "Blender.app"),
+                    Path.Combine(home, "Library", "Application Support", "Steam", "steamapps", "common", "Blender", "Blender.app"),
+                }.Any(Directory.Exists)
+                || Process.GetProcessesByName("Blender").Length > 0;
+        }
 
         [System.Runtime.Versioning.SupportedOSPlatform("windows")]
         private static Boolean IsBlenderInstalledOnWindows()

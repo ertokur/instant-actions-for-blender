@@ -7,7 +7,6 @@ namespace Loupedeck.InstantActionsBlenderPlugin
     using System.Linq;
     using System.Net;
     using System.Net.Sockets;
-    using System.Runtime.InteropServices;
     using System.Text;
     using System.Text.Json;
     using System.Threading;
@@ -30,7 +29,7 @@ namespace Loupedeck.InstantActionsBlenderPlugin
 
         private static readonly String LocalAppData = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
 
-        private readonly String _instancesDir = Path.Combine(LocalAppData, "InstantActionsBlender", "instances");
+        private readonly String _instancesDir = Path.Combine(BlenderPaths.Data, "instances");
 
         // Blender from the Microsoft Store is an MSIX package: Windows redirects its writes to
         // %LOCALAPPDATA% into %LOCALAPPDATA%\Packages\<package>\LocalCache\Local.
@@ -424,22 +423,7 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             }
         }
 
-        internal static Int32 GetForegroundProcessId()
-        {
-            if (!OperatingSystem.IsWindows())
-            {
-                return 0;
-            }
-
-            var hwnd = NativeMethods.GetForegroundWindow();
-            if (hwnd == IntPtr.Zero)
-            {
-                return 0;
-            }
-
-            NativeMethods.GetWindowThreadProcessId(hwnd, out var pid);
-            return (Int32)pid;
-        }
+        internal static Int32 GetForegroundProcessId() => ForegroundApplication.GetProcessId();
 
         private sealed class BlenderInstance
         {
@@ -452,15 +436,6 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             public Int64 Revision = -1;
             public Int64 LastEventSeq = -1; // -1: not synced yet (old events are skipped, not replayed)
             public Int64 FoldersRevision = -1;
-        }
-
-        private static class NativeMethods
-        {
-            [DllImport("user32.dll")]
-            public static extern IntPtr GetForegroundWindow();
-
-            [DllImport("user32.dll")]
-            public static extern UInt32 GetWindowThreadProcessId(IntPtr hWnd, out UInt32 processId);
         }
     }
 }

@@ -113,6 +113,14 @@
             <source>Revert</source>
             <target state="translated">Rétablir</target>
           </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.toggle_favorite" translate="yes">
+            <source>Add to Favorites</source>
+            <target state="translated">Ajouter aux favoris</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.toggle_favorite###description" translate="yes">
+            <source>No default shortcut: needs the Instant Actions add-on. With the add-on the button shows the current state.</source>
+            <target state="translated">Pas de raccourci par défaut : nécessite l'add-on Instant Actions. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
           <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.undo" translate="yes">
             <source>Undo</source>
             <target state="translated">Annuler</target>
@@ -192,10 +200,6 @@
           <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.object" translate="yes">
             <source>Object Mode</source>
             <target state="translated">Mode objet</target>
-          </trans-unit>
-          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.object###description" translate="yes">
-            <source>No default shortcut: needs the Instant Actions add-on. With the add-on the button shows the current state.</source>
-            <target state="translated">Pas de raccourci par défaut : nécessite l'add-on Instant Actions. Avec l'add-on, le bouton affiche l'état actuel.</target>
           </trans-unit>
           <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.edit" translate="yes">
             <source>Edit Mode</source>
@@ -1481,6 +1485,18 @@
             <source>Shortcut: Ctrl+F11.</source>
             <target state="translated">Raccourci : Ctrl+F11.</target>
           </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.status" translate="yes">
+            <source>Render Status</source>
+            <target state="translated">État du rendu</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.status###description" translate="yes">
+            <source>Shortcut: F12. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : F12. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___info.errors" translate="yes">
+            <source>Python Errors</source>
+            <target state="translated">Erreurs Python</target>
+          </trans-unit>
           <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___ws.next" translate="yes">
             <source>Next Workspace</source>
             <target state="translated">Espace de travail suivant</target>
@@ -1630,6 +1646,194 @@
             <target state="translated">Raccourci : Ctrl+Q.</target>
           </trans-unit>
         </group>
+        <group id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand">
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___recent.1" translate="yes">
+            <source>Recent File 1</source>
+            <target state="translated">Fichier récent 1</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___recent.1###description" translate="yes">
+            <source>Open a .blend file you worked on recently. Needs the Instant Actions add-on.</source>
+            <target state="translated">Ouvrir un fichier .blend utilisé récemment. Nécessite l'add-on Instant Actions.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___recent.2" translate="yes">
+            <source>Recent File 2</source>
+            <target state="translated">Fichier récent 2</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___recent.3" translate="yes">
+            <source>Recent File 3</source>
+            <target state="translated">Fichier récent 3</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___recent.4" translate="yes">
+            <source>Recent File 4</source>
+            <target state="translated">Fichier récent 4</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___recent.5" translate="yes">
+            <source>Recent File 5</source>
+            <target state="translated">Fichier récent 5</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___recent.6" translate="yes">
+            <source>Recent File 6</source>
+            <target state="translated">Fichier récent 6</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___recent.7" translate="yes">
+            <source>Recent File 7</source>
+            <target state="translated">Fichier récent 7</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___recent.8" translate="yes">
+            <source>Recent File 8</source>
+            <target state="translated">Fichier récent 8</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___favorites.1" translate="yes">
+            <source>Favorite 1</source>
+            <target state="translated">Favori 1</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___favorites.1###description" translate="yes">
+            <source>Open your favorite .blend files (add them with Add to Favorites). Needs the Instant Actions add-on.</source>
+            <target state="translated">Ouvrir vos fichiers .blend favoris (ajoutez-les avec « Ajouter aux favoris »). Nécessite l'add-on Instant Actions.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___favorites.2" translate="yes">
+            <source>Favorite 2</source>
+            <target state="translated">Favori 2</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___favorites.3" translate="yes">
+            <source>Favorite 3</source>
+            <target state="translated">Favori 3</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___favorites.4" translate="yes">
+            <source>Favorite 4</source>
+            <target state="translated">Favori 4</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___favorites.5" translate="yes">
+            <source>Favorite 5</source>
+            <target state="translated">Favori 5</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___favorites.6" translate="yes">
+            <source>Favorite 6</source>
+            <target state="translated">Favori 6</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___favorites.7" translate="yes">
+            <source>Favorite 7</source>
+            <target state="translated">Favori 7</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___favorites.8" translate="yes">
+            <source>Favorite 8</source>
+            <target state="translated">Favori 8</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___views.1" translate="yes">
+            <source>View 1</source>
+            <target state="translated">Vue 1</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___views.1###description" translate="yes">
+            <source>Jump to a saved viewport position or save the current one (stored in the .blend file). Needs the Instant Actions add-on.</source>
+            <target state="translated">Revenir à une position de vue enregistrée ou enregistrer l’actuelle (dans le fichier .blend). Nécessite l'add-on Instant Actions.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___views.2" translate="yes">
+            <source>View 2</source>
+            <target state="translated">Vue 2</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___views.3" translate="yes">
+            <source>View 3</source>
+            <target state="translated">Vue 3</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___views.4" translate="yes">
+            <source>View 4</source>
+            <target state="translated">Vue 4</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___views.5" translate="yes">
+            <source>View 5</source>
+            <target state="translated">Vue 5</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___views.6" translate="yes">
+            <source>View 6</source>
+            <target state="translated">Vue 6</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___views.7" translate="yes">
+            <source>View 7</source>
+            <target state="translated">Vue 7</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___views.8" translate="yes">
+            <source>View 8</source>
+            <target state="translated">Vue 8</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___cameras.1" translate="yes">
+            <source>Camera 1</source>
+            <target state="translated">Caméra 1</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___cameras.1###description" translate="yes">
+            <source>Make a camera the active scene camera and look through it. Needs the Instant Actions add-on.</source>
+            <target state="translated">Rend une caméra active et regarde à travers elle. Nécessite l'add-on Instant Actions.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___cameras.2" translate="yes">
+            <source>Camera 2</source>
+            <target state="translated">Caméra 2</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___cameras.3" translate="yes">
+            <source>Camera 3</source>
+            <target state="translated">Caméra 3</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___cameras.4" translate="yes">
+            <source>Camera 4</source>
+            <target state="translated">Caméra 4</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___cameras.5" translate="yes">
+            <source>Camera 5</source>
+            <target state="translated">Caméra 5</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___cameras.6" translate="yes">
+            <source>Camera 6</source>
+            <target state="translated">Caméra 6</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___cameras.7" translate="yes">
+            <source>Camera 7</source>
+            <target state="translated">Caméra 7</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___cameras.8" translate="yes">
+            <source>Camera 8</source>
+            <target state="translated">Caméra 8</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___workspaces.1" translate="yes">
+            <source>Workspace 1</source>
+            <target state="translated">Espace de travail 1</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___workspaces.1###description" translate="yes">
+            <source>Switch the workspace (Layout, Modeling, Shading...). Needs the Instant Actions add-on.</source>
+            <target state="translated">Change l'espace de travail (Layout, Modeling, Shading...). Nécessite l'add-on Instant Actions.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___workspaces.2" translate="yes">
+            <source>Workspace 2</source>
+            <target state="translated">Espace de travail 2</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___workspaces.3" translate="yes">
+            <source>Workspace 3</source>
+            <target state="translated">Espace de travail 3</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___workspaces.4" translate="yes">
+            <source>Workspace 4</source>
+            <target state="translated">Espace de travail 4</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___workspaces.5" translate="yes">
+            <source>Workspace 5</source>
+            <target state="translated">Espace de travail 5</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___workspaces.6" translate="yes">
+            <source>Workspace 6</source>
+            <target state="translated">Espace de travail 6</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___workspaces.7" translate="yes">
+            <source>Workspace 7</source>
+            <target state="translated">Espace de travail 7</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___workspaces.8" translate="yes">
+            <source>Workspace 8</source>
+            <target state="translated">Espace de travail 8</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand___views.add" translate="yes">
+            <source>Save View</source>
+            <target state="translated">Enregistrer la vue</target>
+          </trans-unit>
+        </group>
+        <group id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.ScriptActionCommand">
+          </group>
         <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.OperatorCommand" translate="yes">
           <source>Blender Operator</source>
           <target state="translated">Opérateur Blender</target>
@@ -1643,8 +1847,122 @@
           <target state="translated">Dossier dynamique</target>
         </trans-unit>
         <group id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand" />
+        <group id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderListCommand" />
+        <group id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.ScriptActionCommand" />
       </group>
-      <group id="@adjustments" />
+      <group id="@adjustments">
+        <group id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment">
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.undo_redo" translate="yes">
+            <source>Undo / Redo</source>
+            <target state="translated">Annuler / Rétablir</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.undo_redo###description" translate="yes">
+            <source>Turn left to undo, right to redo.</source>
+            <target state="translated">À gauche pour annuler, à droite pour rétablir.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.frame" translate="yes">
+            <source>Frame</source>
+            <target state="translated">Image</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.frame###description" translate="yes">
+            <source>Step through the frames of the timeline.</source>
+            <target state="translated">Parcourir les images de la timeline.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.keyframe" translate="yes">
+            <source>Keyframes</source>
+            <target state="translated">Images clés</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.keyframe###description" translate="yes">
+            <source>Jump to the previous or next keyframe.</source>
+            <target state="translated">Aller à l’image clé précédente ou suivante.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.zoom" translate="yes">
+            <source>Zoom</source>
+            <target state="translated">Zoom</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.zoom###description" translate="yes">
+            <source>Zoom the 3D Viewport out and in.</source>
+            <target state="translated">Dézoomer et zoomer la vue 3D.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.orbit" translate="yes">
+            <source>Orbit</source>
+            <target state="translated">Orbite</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.orbit###description" translate="yes">
+            <source>Orbit the 3D Viewport left and right.</source>
+            <target state="translated">Faire tourner la vue 3D à gauche et à droite.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.orbit_vertical" translate="yes">
+            <source>Orbit Up / Down</source>
+            <target state="translated">Orbite haut / bas</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.orbit_vertical###description" translate="yes">
+            <source>Orbit the 3D Viewport down and up.</source>
+            <target state="translated">Faire tourner la vue 3D vers le bas et le haut.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.roll" translate="yes">
+            <source>Roll</source>
+            <target state="translated">Roulis</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.roll###description" translate="yes">
+            <source>Roll the 3D Viewport.</source>
+            <target state="translated">Faire rouler la vue 3D.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.tool###description" translate="yes">
+            <source>Switch between the Move, Rotate and Scale tools.</source>
+            <target state="translated">Basculer entre les outils Déplacer, Pivoter et Échelle.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.select_mode" translate="yes">
+            <source>Select Mode</source>
+            <target state="translated">Mode de sélection</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.select_mode###description" translate="yes">
+            <source>Switch between vertex, edge and face select (Edit Mode).</source>
+            <target state="translated">Basculer entre sélection de sommets, d’arêtes et de faces (mode Édition).</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.shading" translate="yes">
+            <source>Viewport Shading</source>
+            <target state="translated">Ombrage de la vue</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.shading###description" translate="yes">
+            <source>Step through Wireframe, Solid, Material Preview and Rendered.</source>
+            <target state="translated">Parcourir Filaire, Solide, Aperçu matériau et Rendu.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.view_angle" translate="yes">
+            <source>View Angle</source>
+            <target state="translated">Angle de vue</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.view_angle###description" translate="yes">
+            <source>Step through the front, right, back, left, top and bottom views.</source>
+            <target state="translated">Parcourir les vues avant, droite, arrière, gauche, dessus et dessous.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.proportional" translate="yes">
+            <source>Proportional Size</source>
+            <target state="translated">Taille proportionnelle</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.proportional###description" translate="yes">
+            <source>Change the size of proportional editing. Needs the Instant Actions add-on.</source>
+            <target state="translated">Modifier la taille de l’édition proportionnelle. Nécessite l’add-on Instant Actions.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.lens" translate="yes">
+            <source>Viewport Lens</source>
+            <target state="translated">Focale de la vue</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.lens###description" translate="yes">
+            <source>Change the focal length of the 3D Viewport. Needs the Instant Actions add-on.</source>
+            <target state="translated">Modifier la focale de la vue 3D. Nécessite l’add-on Instant Actions.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.views" translate="yes">
+            <source>Saved Views</source>
+            <target state="translated">Vues enregistrées</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment___dial.views###description" translate="yes">
+            <source>Step through the saved views of the scene. Needs the Instant Actions add-on.</source>
+            <target state="translated">Parcourir les vues enregistrées de la scène. Nécessite l’add-on Instant Actions.</target>
+          </trans-unit>
+        </group>
+        <group id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderDialAdjustment" />
+      </group>
       <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.ScenesFolder" translate="yes">
         <source>Scenes</source>
         <target state="translated">Scènes</target>
@@ -1665,17 +1983,17 @@
         <source>Cameras</source>
         <target state="translated">Caméras</target>
       </trans-unit>
-      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.CamerasFolder###description" translate="yes">
-        <source>Make a camera the active scene camera and look through it. Needs the Instant Actions add-on.</source>
-        <target state="translated">Rend une caméra active et regarde à travers elle. Nécessite l'add-on Instant Actions.</target>
-      </trans-unit>
       <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.WorkspacesFolder" translate="yes">
         <source>Workspaces</source>
         <target state="translated">Espaces de travail</target>
       </trans-unit>
-      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.WorkspacesFolder###description" translate="yes">
-        <source>Switch the workspace (Layout, Modeling, Shading...). Needs the Instant Actions add-on.</source>
-        <target state="translated">Change l'espace de travail (Layout, Modeling, Shading...). Nécessite l'add-on Instant Actions.</target>
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.RecentFilesFolder" translate="yes">
+        <source>Recent Files</source>
+        <target state="translated">Fichiers récents</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.FavoritesFolder" translate="yes">
+        <source>Favorites</source>
+        <target state="translated">Favoris</target>
       </trans-unit>
       <group id="@groups">
         <trans-unit id="$InstantActionsBlender___GroupName___E0EBFC22C66E8F0B0004" translate="yes">
@@ -1754,13 +2072,21 @@
           <source>Render (Blender add-on)</source>
           <target state="translated">Rendu (add-on Blender)</target>
         </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___08C3C925F1E517F60018" translate="yes">
+          <source>Windows (Blender add-on)</source>
+          <target state="translated">Fenêtres (add-on Blender)</target>
+        </trans-unit>
         <trans-unit id="$InstantActionsBlender___GroupName___45C25E9E2FA8C6F60007" translate="yes">
           <source>Windows</source>
           <target state="translated">Fenêtres</target>
         </trans-unit>
-        <trans-unit id="$InstantActionsBlender___GroupName___08C3C925F1E517F60018" translate="yes">
-          <source>Windows (Blender add-on)</source>
-          <target state="translated">Fenêtres (add-on Blender)</target>
+        <trans-unit id="$InstantActionsBlender___GroupName___1ECB6F039391A3610007" translate="yes">
+          <source>Scripts</source>
+          <target state="translated">Scripts</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___2D3A4C6C2559AF50000B" translate="yes">
+          <source>Text Blocks</source>
+          <target state="translated">Blocs de texte</target>
         </trans-unit>
         <trans-unit id="$InstantActionsBlender___GroupName___4B9ACF7622C84CAB000F" translate="yes">
           <source>Instant Actions</source>
@@ -1769,6 +2095,10 @@
         <trans-unit id="$InstantActionsBlender___GroupName___B222E03C377E4B05000F" translate="yes">
           <source>Dynamic Folders</source>
           <target state="translated">Dossiers dynamiques</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___0B3D049789A0A1C60005" translate="yes">
+          <source>Dials</source>
+          <target state="translated">Molettes</target>
         </trans-unit>
       </group>
     </body>

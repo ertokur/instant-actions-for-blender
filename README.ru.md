@@ -4,10 +4,17 @@
 
 Плагин для Logi Options+ и аддон для Blender, которые выносят действия Blender на **Actions Ring** Logitech — на любом
 устройстве Logitech, которое поддерживает его в Logi Options+: режимы, виды, шейдинг, трансформации и привязка,
-редактирование меша, анимация и рендер, а также сцены, коллекции, камеры, рабочие пространства и ваши Python‑скрипты.
+редактирование меша, анимация и рендер, а также сцены, коллекции, камеры, рабочие пространства, недавние и избранные
+файлы, сохранённые виды, колёсики и ваши Python‑скрипты. Пресеты для Actions Ring, MX Creative Keypad и MX Creative Dialpad.
 
-Поддерживается **Blender 3.6 LTS и новее** (проверено на 3.6.23 и 5.3.1). Нужны **Windows**, **Logi Options+** с
-Logi Plugin Service 6.4+ и **.NET 10 SDK** (только для сборки плагина Logi).
+Поддерживается **Blender 3.6 LTS и новее** (проверено на 3.6.23 и 5.3.1). Нужны **Windows** или **macOS**, **Logi Options+**
+с Logi Plugin Service 6.4+ и **.NET 10 SDK** (только для сборки плагина Logi).
+
+> **На macOS не проверялось.** В плагине и аддоне есть поддержка macOS (поиск Blender.app, определение активного
+> приложения, папка `~/Library/Application Support/InstantActionsBlender` для файлов обнаружения), но собирался и
+> проверялся он только на Windows. На macOS стандартные сочетания отправляются с `Ctrl`, как в раскладке Blender; часть из
+> них занята самой macOS (`Ctrl+стрелки`, `Ctrl+Space`), а для видов с цифрового блока нужен numpad или *Emulate Numpad*
+> в Blender. С установленным аддоном действия выполняются через Python API Blender и от этих клавиш не зависят.
 
 > Статус: в разработке.
 
@@ -87,11 +94,37 @@ logiplugintool install ..\InstantActionsBlender.lplug4
 
 ### 3. Настройка кольца
 1. Options+ → ваша мышь → **Actions Ring**.
-2. Вверху выберите профиль **Instant Actions for Blender** (он предлагается для Blender). В кольце по умолчанию —
-   Object/Edit, Undo, Redo, Save, круговое меню шейдинга, Render Image и две вложенные папки по 8 действий:
-   *Modeling* (Extrude, Inset, Bevel, Loop Cut, Knife, Merge, Duplicate, Delete) и *View* (Front, Right, Top,
-   Perspective/Ortho, Camera, Frame Selected, Frame All, X-Ray). Всё это работает и без аддона.
+2. Вверху выберите пресет **Instant Actions For Blender** (он предлагается для Blender). Кольцо по умолчанию собрано для
+   моделирования: Object/Edit, круговое меню шейдинга, Frame Selected, Save и четыре вложенные папки по 8 действий:
+   *Select* (выделение вершин/рёбер/граней, Select All, Invert, Select Linked, Hide, Reveal), *Modeling* (Extrude, Inset,
+   Bevel, Loop Cut, Knife, Merge, Dissolve, Fill), *Object* (Move, Rotate, Scale, Duplicate, Join, меню Apply,
+   круговое меню Snap, Delete) и *View* (Front, Right, Top, Perspective/Ortho, Camera, Frame All, Local View, X-Ray).
+   Всё это работает и без аддона. У каждой папки свой значок нейтрального серого цвета, заметный и на светлом, и на
+   тёмном кольце.
 3. **All Actions → Installed Plugins → Instant Actions for Blender** → перетащите действия на кольцо.
+
+Options+ применяет пресет только при создании профиля. Если кольцо для Blender у вас уже есть, новая раскладка появится
+после удаления этого профиля в Options+ (ваши изменения в нём пропадут).
+
+### MX Creative Keypad и Dialpad
+* **Keypad** — пять страниц по 9 кнопок: *Modeling* (Object/Edit, вершины/рёбра/грани, Extrude, Inset, Bevel, Loop Cut,
+  Knife), *Mesh* (Merge, Dissolve, Fill, Separate, Recalculate Normals, выделение), *Object* (Move, Rotate, Scale,
+  Duplicate, Delete, Join, Set Parent, меню Apply, круговое меню Snap), *View* и *Project* (папки Recent Files,
+  Favorites, Saved Views, Add to Favorites, Save, круговое меню шейдинга, Render Status, Python Errors, Undo).
+* **Dialpad** — на кнопках Object/Edit, круговое меню шейдинга, Frame Selected и Save; колёсики — на страницах по два:
+  *View* (Orbit, Zoom), *Edit* (Undo/Redo, Select Mode), *Tools* (Transform Tool, Proportional Size) и
+  *Look* (Viewport Shading, View Angle).
+
+### Колёсики
+Действия *Blender Dial* для колёсиков и роликов: Undo/Redo, Frame, Keyframes, Zoom, Orbit, Orbit Up/Down, Roll, Transform
+Tool, Select Mode, Viewport Shading и View Angle (работают и через стандартные сочетания), а также Proportional Size,
+Viewport Lens и Saved Views, которым нужен аддон. Рядом с колёсиком показывается текущее значение, если Blender его
+сообщает.
+
+### Списки на кольце
+Папки плагина Options+ предлагает только для устройств с кнопками (Keypad), но не для Actions Ring. Для кольца есть
+действия *Blender List*, которые показывают те же списки нумерованными кнопками — *Recent File 1–8*, *Favorite 1–8*,
+*View 1–8* и *Save View*, *Camera 1–8*, *Workspace 1–8* — с настоящими именами. Положите их в папку кольца, и получится список.
 
 ## Стандартные действия
 Плагин использует язык Options+: английский, немецкий, испанский, французский, португальский, русский, корейский,
@@ -139,7 +172,18 @@ Merge by Distance, швы и острые рёбра, Flip Normals, Bridge Edge 
   кольца не удалось выполнить. Вид отклика меняется в Logi Options+. (У Python API Blender нет доступа к журналу Info,
   поэтому события «ошибка в журнале Info» нет.)
 * **Папки** — **Scenes** (переключение), **Collections** (показать/скрыть во вьюпорте), **Cameras** (сделать активной и
-  смотреть через неё), **Workspaces** (переключение). Активный элемент подсвечен.
+  смотреть через неё), **Workspaces** (переключение), **Recent Files** (собственный список Blender), **Favorites** (файлы,
+  добавленные действием *Add to Favorites*; список хранится в `%LOCALAPPDATA%\InstantActionsBlender\favorites.json`) и
+  **Saved Views** (положения вьюпорта, сохранённые в .blend‑файле, с кнопкой *Save View*). Активный элемент подсвечен.
+  Если есть несохранённые изменения, Blender спросит, прежде чем открыть другой файл.
+* **Python Errors** — считает ошибки Python (traceback) в Blender и показывает их число значком; нажатие открывает
+  системную консоль (Windows) и Info‑лог и сбрасывает счётчик.
+* **Render Status** — показывает, идёт ли рендер, закончился он или упал; нажатие запускает рендер кадра, а во время
+  рендера показывает его окно. Без аддона отправляется F12.
+* **Отмена** — действия через аддон создают шаг отмены: `Ctrl+Z` их отменяет, а Blender спросит о сохранении при выходе.
+* **Цвета состояний** — зелёный для «включено» и «готово», оранжевый — «идёт», красный — ошибки и Auto Keying, плюс
+  точка под значком, чтобы состояние не зависело только от цвета. Контраст цветов не ниже 3:1 и на светлом, и на
+  тёмном кольце.
 * **Script** — каждый `.py`‑файл папки скриптов (настройки аддона; по умолчанию
   `<пользовательские скрипты Blender>\instant_actions_scripts`, файлы на `_` пропускаются) и каждый текстовый блок с
   именем на `.py` становятся действиями.

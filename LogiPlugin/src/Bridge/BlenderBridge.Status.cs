@@ -21,21 +21,32 @@ namespace Loupedeck.InstantActionsBlenderPlugin
 
         public IReadOnlySet<String> Checked { get; init; } = new HashSet<String>();
 
+        // Python errors (tracebacks) since the counter was last reset.
+        public Int32 Errors { get; init; }
+
+        // idle | rendering | done | failed
+        public String Render { get; init; } = "idle";
+
+        // Values shown next to the dials ("proportional", "lens", "views", "frame").
+        public IReadOnlyDictionary<String, String> Values { get; init; } = new Dictionary<String, String>();
+
         public Boolean IsChecked(String actionId) => actionId != null && this.Checked.Contains(actionId);
 
         public Boolean SameAs(BlenderStatus other) =>
             other != null && this.Connected == other.Connected && this.Mode == other.Mode && this.File == other.File
-            && this.Checked.SetEquals(other.Checked);
+            && this.Checked.SetEquals(other.Checked) && this.Errors == other.Errors && this.Render == other.Render
+            && this.Values.Count == other.Values.Count && this.Values.All(v => other.Values.TryGetValue(v.Key, out var o) && o == v.Value);
     }
 
-    internal sealed record FolderItem(String Name, Boolean Active);
+    // Id: what a press sends back (a file path for recent and favorite files); the name otherwise.
+    internal sealed record FolderItem(String Name, Boolean Active, String Id);
 
     // Status polling, Blender events (haptics), folder contents and synchronous runs.
     // Polls ~3x per second while Blender is in front and ~1x per second otherwise; nothing at all while
     // no Blender with the add-on is running.
     internal sealed partial class BlenderBridge
     {
-        public static readonly String[] FolderKinds = { "scenes", "collections", "cameras", "workspaces" };
+        public static readonly String[] FolderKinds = { "scenes", "collections", "cameras", "workspaces", "recent", "favorites", "views" };
 
         private Timer _statusTimer;
         private Int32 _statusBusy;
@@ -67,9 +78,13 @@ namespace Loupedeck.InstantActionsBlenderPlugin
         public Task<Boolean?> TryRunOperatorAsync(String idname, String properties, Boolean invoke) =>
             this.RunAsync(new Dictionary<String, Object> { ["cmd"] = "run", ["op"] = idname, ["props"] = properties ?? "", ["invoke"] = invoke });
 
-        // kind: scene | collection | camera | workspace
+        // kind: scene | collection | camera | workspace | recent | favorites | views; name: the item's id
         public Task<Boolean?> TryRunFolderItemAsync(String kind, String name) =>
             this.RunAsync(new Dictionary<String, Object> { ["cmd"] = "run", ["folder"] = kind, ["name"] = name });
+
+        // A dial whose value only Blender can change (see features.DIALS in the add-on).
+        public Task<Boolean?> TryTurnDialAsync(String name, Int32 ticks) =>
+            this.RunAsync(new Dictionary<String, Object> { ["cmd"] = "dial", ["name"] = name, ["ticks"] = ticks });
 
         public Boolean IsBlenderInFront()
         {
@@ -267,7 +282,11 @@ namespace Loupedeck.InstantActionsBlenderPlugin
                 {
                     foreach (var item in array.EnumerateArray())
                     {
-                        items.Add(new FolderItem(item.GetProperty("name").GetString(), item.TryGetProperty("active", out var a) && a.ValueKind == JsonValueKind.True));
+                        var name = item.GetProperty("name").GetString();
+                        items.Add(new FolderItem(
+                            name,
+                            item.TryGetProperty("active", out var a) && a.ValueKind == JsonValueKind.True,
+                            item.TryGetProperty("id", out var id) ? id.GetString() : name));
                     }
                 }
 
@@ -299,12 +318,24 @@ namespace Loupedeck.InstantActionsBlenderPlugin
                 }
             }
 
+            var values = new Dictionary<String, String>();
+            if (status.TryGetProperty("values", out var v) && v.ValueKind == JsonValueKind.Object)
+            {
+                foreach (var property in v.EnumerateObject())
+                {
+                    values[property.Name] = property.Value.GetString();
+                }
+            }
+
             return new BlenderStatus
             {
                 Connected = true,
                 Mode = status.TryGetProperty("mode", out var mode) ? mode.GetString() : "",
                 File = status.TryGetProperty("file", out var file) ? file.GetString() : "",
                 Checked = checkedIds,
+                Errors = status.TryGetProperty("errors", out var errors) && errors.ValueKind == JsonValueKind.Number ? errors.GetInt32() : 0,
+                Render = status.TryGetProperty("render", out var render) ? render.GetString() : "idle",
+                Values = values,
             };
         }
 
