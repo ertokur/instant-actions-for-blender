@@ -1,0 +1,1776 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff version="1.2">
+  <file original="$InstantActionsBlender___@general" source-language="en-US" target-language="fr-FR" datatype="plaintext">
+    <body>
+      <group id="@general">
+        <trans-unit id="$InstantActionsBlender___General___ResetDisplayNameTemplate" translate="yes">
+          <source>Reset %</source>
+          <target state="translated">Réinitialiser %</target>
+        </trans-unit>
+      </group>
+      <group id="@modes">
+        <trans-unit id="$InstantActionsBlender___ModeName___main" translate="yes">
+          <source>Main</source>
+          <target state="translated">Principal</target>
+        </trans-unit>
+      </group>
+      <group id="@resources" />
+    </body>
+  </file>
+  <file original="$InstantActionsBlender___main" source-language="en-US" target-language="fr-FR" datatype="plaintext">
+    <body>
+      <group id="@commands">
+        <group id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand">
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.save" translate="yes">
+            <source>Save</source>
+            <target state="translated">Enregistrer</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.save###description" translate="yes">
+            <source>Shortcut: Ctrl+S.</source>
+            <target state="translated">Raccourci : Ctrl+S.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.save_as" translate="yes">
+            <source>Save As</source>
+            <target state="translated">Enregistrer sous</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.save_as###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+S.</source>
+            <target state="translated">Raccourci : Ctrl+Shift+S.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.save_incremental" translate="yes">
+            <source>Save Incremental</source>
+            <target state="translated">Enregistrer incrémental</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.save_incremental###description" translate="yes">
+            <source>Blender 3.6: add-on only, 4.0+: Ctrl+Alt+S.</source>
+            <target state="translated">Blender 3.6: add-on uniquement, 4.0+: Ctrl+Alt+S.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.open" translate="yes">
+            <source>Open</source>
+            <target state="translated">Ouvrir</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.open###description" translate="yes">
+            <source>Shortcut: Ctrl+O.</source>
+            <target state="translated">Raccourci : Ctrl+O.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.open_recent" translate="yes">
+            <source>Open Recent</source>
+            <target state="translated">Ouvrir récent</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.open_recent###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+O.</source>
+            <target state="translated">Raccourci : Ctrl+Shift+O.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.new" translate="yes">
+            <source>New File</source>
+            <target state="translated">Nouveau fichier</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.new###description" translate="yes">
+            <source>Shortcut: Ctrl+N.</source>
+            <target state="translated">Raccourci : Ctrl+N.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.import_fbx" translate="yes">
+            <source>Import FBX</source>
+            <target state="translated">Importer FBX</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.import_fbx###description" translate="yes">
+            <source>No default shortcut: needs the Instant Actions add-on.</source>
+            <target state="translated">Pas de raccourci par défaut : nécessite l'add-on Instant Actions.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.import_gltf" translate="yes">
+            <source>Import glTF</source>
+            <target state="translated">Importer glTF</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.import_obj" translate="yes">
+            <source>Import OBJ</source>
+            <target state="translated">Importer OBJ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.export_fbx" translate="yes">
+            <source>Export FBX</source>
+            <target state="translated">Exporter FBX</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.export_gltf" translate="yes">
+            <source>Export glTF</source>
+            <target state="translated">Exporter glTF</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.export_obj" translate="yes">
+            <source>Export OBJ</source>
+            <target state="translated">Exporter OBJ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.append" translate="yes">
+            <source>Append</source>
+            <target state="translated">Ajouter</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.context_menu" translate="yes">
+            <source>File Context Menu</source>
+            <target state="translated">Menu contextuel Fichier</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.context_menu###description" translate="yes">
+            <source>Shortcut: F4.</source>
+            <target state="translated">Raccourci : F4.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.revert" translate="yes">
+            <source>Revert</source>
+            <target state="translated">Rétablir</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.undo" translate="yes">
+            <source>Undo</source>
+            <target state="translated">Annuler</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.undo###description" translate="yes">
+            <source>Shortcut: Ctrl+Z.</source>
+            <target state="translated">Raccourci : Ctrl+Z.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.redo" translate="yes">
+            <source>Redo</source>
+            <target state="translated">Refaire</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.redo###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+Z.</source>
+            <target state="translated">Raccourci : Ctrl+Shift+Z.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.undo_history" translate="yes">
+            <source>Undo History</source>
+            <target state="translated">Historique d'annulation</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.repeat_last" translate="yes">
+            <source>Repeat Last</source>
+            <target state="translated">Répéter la dernière</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.repeat_last###description" translate="yes">
+            <source>Shortcut: Shift+R.</source>
+            <target state="translated">Raccourci : Shift+R.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.adjust_last" translate="yes">
+            <source>Adjust Last Operation</source>
+            <target state="translated">Ajuster la dernière opération</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.adjust_last###description" translate="yes">
+            <source>Shortcut: F9.</source>
+            <target state="translated">Raccourci : F9.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.search" translate="yes">
+            <source>Search</source>
+            <target state="translated">Rechercher</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.search###description" translate="yes">
+            <source>Shortcut: F3.</source>
+            <target state="translated">Raccourci : F3.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.quick_favorites" translate="yes">
+            <source>Quick Favorites</source>
+            <target state="translated">Favoris rapides</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.quick_favorites###description" translate="yes">
+            <source>Shortcut: Q.</source>
+            <target state="translated">Raccourci : Q.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.rename" translate="yes">
+            <source>Rename Active</source>
+            <target state="translated">Renommer l'actif</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.rename###description" translate="yes">
+            <source>Shortcut: F2.</source>
+            <target state="translated">Raccourci : F2.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.toggle_edit" translate="yes">
+            <source>Object / Edit</source>
+            <target state="translated">Objet / Édition</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.toggle_edit###description" translate="yes">
+            <source>Shortcut: Tab. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : Tab. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.pie" translate="yes">
+            <source>Mode Pie</source>
+            <target state="translated">Menu circulaire Modes</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.pie###description" translate="yes">
+            <source>Shortcut: Ctrl+Tab.</source>
+            <target state="translated">Raccourci : Ctrl+Tab.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.object" translate="yes">
+            <source>Object Mode</source>
+            <target state="translated">Mode objet</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.object###description" translate="yes">
+            <source>No default shortcut: needs the Instant Actions add-on. With the add-on the button shows the current state.</source>
+            <target state="translated">Pas de raccourci par défaut : nécessite l'add-on Instant Actions. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.edit" translate="yes">
+            <source>Edit Mode</source>
+            <target state="translated">Mode édition</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.sculpt" translate="yes">
+            <source>Sculpt Mode</source>
+            <target state="translated">Mode sculpture</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.weight_paint" translate="yes">
+            <source>Weight Paint</source>
+            <target state="translated">Peinture de poids</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.texture_paint" translate="yes">
+            <source>Texture Paint</source>
+            <target state="translated">Peinture de texture</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_vertex" translate="yes">
+            <source>Vertex Select</source>
+            <target state="translated">Sélection de sommets</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_vertex###description" translate="yes">
+            <source>Shortcut: 1. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : 1. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_edge" translate="yes">
+            <source>Edge Select</source>
+            <target state="translated">Sélection d'arêtes</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_edge###description" translate="yes">
+            <source>Shortcut: 2. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : 2. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_face" translate="yes">
+            <source>Face Select</source>
+            <target state="translated">Sélection de faces</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_face###description" translate="yes">
+            <source>Shortcut: 3. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : 3. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_all" translate="yes">
+            <source>Select All</source>
+            <target state="translated">Tout sélectionner</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_all###description" translate="yes">
+            <source>Shortcut: A.</source>
+            <target state="translated">Raccourci : A.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_none" translate="yes">
+            <source>Select None</source>
+            <target state="translated">Ne rien sélectionner</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_none###description" translate="yes">
+            <source>Shortcut: Alt+A.</source>
+            <target state="translated">Raccourci : Alt+A.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_invert" translate="yes">
+            <source>Invert Selection</source>
+            <target state="translated">Inverser la sélection</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_invert###description" translate="yes">
+            <source>Shortcut: Ctrl+I.</source>
+            <target state="translated">Raccourci : Ctrl+I.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_tool" translate="yes">
+            <source>Select Box Tool</source>
+            <target state="translated">Outil Sélection rectangle</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_tool###description" translate="yes">
+            <source>Shortcut: W. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : W. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.duplicate" translate="yes">
+            <source>Duplicate</source>
+            <target state="translated">Dupliquer</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.duplicate###description" translate="yes">
+            <source>Shortcut: Shift+D.</source>
+            <target state="translated">Raccourci : Shift+D.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.duplicate_linked" translate="yes">
+            <source>Duplicate Linked</source>
+            <target state="translated">Dupliquer avec lien</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.duplicate_linked###description" translate="yes">
+            <source>Shortcut: Alt+D.</source>
+            <target state="translated">Raccourci : Alt+D.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.delete" translate="yes">
+            <source>Delete</source>
+            <target state="translated">Supprimer</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.delete###description" translate="yes">
+            <source>Shortcut: Delete.</source>
+            <target state="translated">Raccourci : Delete.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.hide" translate="yes">
+            <source>Hide Selected</source>
+            <target state="translated">Cacher la sélection</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.hide###description" translate="yes">
+            <source>Shortcut: H.</source>
+            <target state="translated">Raccourci : H.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.unhide" translate="yes">
+            <source>Reveal Hidden</source>
+            <target state="translated">Révéler les cachés</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.unhide###description" translate="yes">
+            <source>Shortcut: Alt+H.</source>
+            <target state="translated">Raccourci : Alt+H.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.hide_unselected" translate="yes">
+            <source>Hide Unselected</source>
+            <target state="translated">Cacher non sélectionnés</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.hide_unselected###description" translate="yes">
+            <source>Shortcut: Shift+H.</source>
+            <target state="translated">Raccourci : Shift+H.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.join" translate="yes">
+            <source>Join</source>
+            <target state="translated">Joindre</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.join###description" translate="yes">
+            <source>Shortcut: Ctrl+J.</source>
+            <target state="translated">Raccourci : Ctrl+J.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.parent" translate="yes">
+            <source>Set Parent</source>
+            <target state="translated">Définir le parent</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.parent###description" translate="yes">
+            <source>Shortcut: Ctrl+P.</source>
+            <target state="translated">Raccourci : Ctrl+P.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.clear_parent" translate="yes">
+            <source>Clear Parent</source>
+            <target state="translated">Effacer le parent</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.clear_parent###description" translate="yes">
+            <source>Shortcut: Alt+P.</source>
+            <target state="translated">Raccourci : Alt+P.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.move_to_collection" translate="yes">
+            <source>Move to Collection</source>
+            <target state="translated">Déplacer vers collection</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.move_to_collection###description" translate="yes">
+            <source>Shortcut: M.</source>
+            <target state="translated">Raccourci : M.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.apply_menu" translate="yes">
+            <source>Apply Menu</source>
+            <target state="translated">Menu Appliquer</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.apply_menu###description" translate="yes">
+            <source>Shortcut: Ctrl+A.</source>
+            <target state="translated">Raccourci : Ctrl+A.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.add_menu" translate="yes">
+            <source>Add Menu</source>
+            <target state="translated">Menu Ajouter</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.add_menu###description" translate="yes">
+            <source>Shortcut: Shift+A.</source>
+            <target state="translated">Raccourci : Shift+A.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.shade_smooth" translate="yes">
+            <source>Shade Smooth</source>
+            <target state="translated">Ombrage lisse</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.shade_flat" translate="yes">
+            <source>Shade Flat</source>
+            <target state="translated">Ombrage plat</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.origin_geometry" translate="yes">
+            <source>Origin to Geometry</source>
+            <target state="translated">Origine sur la géométrie</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___add.cube" translate="yes">
+            <source>Add Cube</source>
+            <target state="translated">Ajouter un cube</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___add.camera" translate="yes">
+            <source>Add Camera</source>
+            <target state="translated">Ajouter une caméra</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___add.light" translate="yes">
+            <source>Add Light</source>
+            <target state="translated">Ajouter une lumière</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_grouped" translate="yes">
+            <source>Select Grouped</source>
+            <target state="translated">Sélectionner groupés</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_grouped###description" translate="yes">
+            <source>Shortcut: Shift+G.</source>
+            <target state="translated">Raccourci : Shift+G.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_linked_menu" translate="yes">
+            <source>Select Linked</source>
+            <target state="translated">Sélectionner liés</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_linked_menu###description" translate="yes">
+            <source>Shortcut: Shift+L.</source>
+            <target state="translated">Raccourci : Shift+L.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_more" translate="yes">
+            <source>Select More</source>
+            <target state="translated">Sélectionner plus</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_more###description" translate="yes">
+            <source>Shortcut: Ctrl+NumPlus.</source>
+            <target state="translated">Raccourci : Ctrl+NumPlus.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_less" translate="yes">
+            <source>Select Less</source>
+            <target state="translated">Sélectionner moins</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_less###description" translate="yes">
+            <source>Shortcut: Ctrl+NumMinus.</source>
+            <target state="translated">Raccourci : Ctrl+NumMinus.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_parent" translate="yes">
+            <source>Select Parent</source>
+            <target state="translated">Sélectionner le parent</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_parent###description" translate="yes">
+            <source>Shortcut: [.</source>
+            <target state="translated">Raccourci : [.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_child" translate="yes">
+            <source>Select Child</source>
+            <target state="translated">Sélectionner l'enfant</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_child###description" translate="yes">
+            <source>Shortcut: ].</source>
+            <target state="translated">Raccourci : ].</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.make_links" translate="yes">
+            <source>Make Links</source>
+            <target state="translated">Créer des liens</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.make_links###description" translate="yes">
+            <source>Shortcut: Ctrl+L.</source>
+            <target state="translated">Raccourci : Ctrl+L.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.link_to_collection" translate="yes">
+            <source>Link to Collection</source>
+            <target state="translated">Lier à une collection</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.link_to_collection###description" translate="yes">
+            <source>Shortcut: Shift+M.</source>
+            <target state="translated">Raccourci : Shift+M.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.new_collection" translate="yes">
+            <source>New Collection</source>
+            <target state="translated">Nouvelle collection</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.new_collection###description" translate="yes">
+            <source>Shortcut: Ctrl+G.</source>
+            <target state="translated">Raccourci : Ctrl+G.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.mirror" translate="yes">
+            <source>Mirror</source>
+            <target state="translated">Miroir</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.mirror###description" translate="yes">
+            <source>Shortcut: Ctrl+M.</source>
+            <target state="translated">Raccourci : Ctrl+M.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.subdiv_1" translate="yes">
+            <source>Subdivision Level 1</source>
+            <target state="translated">Subdivision 1</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.subdiv_1###description" translate="yes">
+            <source>Shortcut: Ctrl+1.</source>
+            <target state="translated">Raccourci : Ctrl+1.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.subdiv_2" translate="yes">
+            <source>Subdivision Level 2</source>
+            <target state="translated">Subdivision 2</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.subdiv_2###description" translate="yes">
+            <source>Shortcut: Ctrl+2.</source>
+            <target state="translated">Raccourci : Ctrl+2.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.subdiv_3" translate="yes">
+            <source>Subdivision Level 3</source>
+            <target state="translated">Subdivision 3</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.subdiv_3###description" translate="yes">
+            <source>Shortcut: Ctrl+3.</source>
+            <target state="translated">Raccourci : Ctrl+3.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.transfer_mode" translate="yes">
+            <source>Transfer Mode</source>
+            <target state="translated">Transférer le mode</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.transfer_mode###description" translate="yes">
+            <source>Shortcut: Alt+Q.</source>
+            <target state="translated">Raccourci : Alt+Q.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.move" translate="yes">
+            <source>Move</source>
+            <target state="translated">Déplacer</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.move###description" translate="yes">
+            <source>Shortcut: G.</source>
+            <target state="translated">Raccourci : G.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.rotate" translate="yes">
+            <source>Rotate</source>
+            <target state="translated">Rotation</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.rotate###description" translate="yes">
+            <source>Shortcut: R.</source>
+            <target state="translated">Raccourci : R.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.scale" translate="yes">
+            <source>Scale</source>
+            <target state="translated">Échelle</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.scale###description" translate="yes">
+            <source>Shortcut: S.</source>
+            <target state="translated">Raccourci : S.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.clear_location" translate="yes">
+            <source>Clear Location</source>
+            <target state="translated">Réinitialiser la position</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.clear_location###description" translate="yes">
+            <source>Shortcut: Alt+G.</source>
+            <target state="translated">Raccourci : Alt+G.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.clear_rotation" translate="yes">
+            <source>Clear Rotation</source>
+            <target state="translated">Réinitialiser la rotation</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.clear_rotation###description" translate="yes">
+            <source>Shortcut: Alt+R.</source>
+            <target state="translated">Raccourci : Alt+R.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.clear_scale" translate="yes">
+            <source>Clear Scale</source>
+            <target state="translated">Réinitialiser l'échelle</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.clear_scale###description" translate="yes">
+            <source>Shortcut: Alt+S.</source>
+            <target state="translated">Raccourci : Alt+S.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tool.move" translate="yes">
+            <source>Move Tool</source>
+            <target state="translated">Outil Déplacer</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tool.rotate" translate="yes">
+            <source>Rotate Tool</source>
+            <target state="translated">Outil Rotation</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tool.scale" translate="yes">
+            <source>Scale Tool</source>
+            <target state="translated">Outil Échelle</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tool.transform" translate="yes">
+            <source>Transform Tool</source>
+            <target state="translated">Outil Transformer</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tool.toolbar_popup" translate="yes">
+            <source>Toolbar Popup</source>
+            <target state="translated">Outils en popup</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tool.toolbar_popup###description" translate="yes">
+            <source>Shortcut: Shift+Space.</source>
+            <target state="translated">Raccourci : Shift+Space.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___snap.toggle" translate="yes">
+            <source>Snapping</source>
+            <target state="translated">Aimantation</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___snap.toggle###description" translate="yes">
+            <source>Shortcut: Shift+Tab. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : Shift+Tab. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___snap.panel" translate="yes">
+            <source>Snapping Panel</source>
+            <target state="translated">Panneau Aimantation</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___snap.panel###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+Tab.</source>
+            <target state="translated">Raccourci : Ctrl+Shift+Tab.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___snap.pie" translate="yes">
+            <source>Snap Pie</source>
+            <target state="translated">Menu circulaire Aimantation</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___snap.pie###description" translate="yes">
+            <source>Shortcut: Shift+S.</source>
+            <target state="translated">Raccourci : Shift+S.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___prop.toggle" translate="yes">
+            <source>Proportional Editing</source>
+            <target state="translated">Édition proportionnelle</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___prop.toggle###description" translate="yes">
+            <source>Shortcut: O. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : O. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___pivot.pie" translate="yes">
+            <source>Pivot Point Pie</source>
+            <target state="translated">Menu circulaire Pivot</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___pivot.pie###description" translate="yes">
+            <source>Shortcut: ..</source>
+            <target state="translated">Raccourci : ..</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___orient.pie" translate="yes">
+            <source>Orientation Pie</source>
+            <target state="translated">Menu circulaire Orientation</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___orient.pie###description" translate="yes">
+            <source>Shortcut: ,.</source>
+            <target state="translated">Raccourci : ,.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.affect_origins" translate="yes">
+            <source>Affect Only Origins</source>
+            <target state="translated">Origines uniquement</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.affect_origins###description" translate="yes">
+            <source>Shortcut: Ctrl+.. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : Ctrl+.. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___cursor.to_selected" translate="yes">
+            <source>Cursor to Selected</source>
+            <target state="translated">Curseur sur la sélection</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___cursor.to_origin" translate="yes">
+            <source>Cursor to World Origin</source>
+            <target state="translated">Curseur à l'origine</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.selection_to_cursor" translate="yes">
+            <source>Selection to Cursor</source>
+            <target state="translated">Sélection sur le curseur</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___prop.falloff_pie" translate="yes">
+            <source>Proportional Falloff Pie</source>
+            <target state="translated">Menu circulaire Atténuation</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___prop.falloff_pie###description" translate="yes">
+            <source>Shortcut: Shift+O.</source>
+            <target state="translated">Raccourci : Shift+O.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___prop.connected" translate="yes">
+            <source>Proportional Connected Only</source>
+            <target state="translated">Proportionnel : connecté</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___prop.connected###description" translate="yes">
+            <source>Shortcut: Alt+O. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : Alt+O. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tool.fallback_pie" translate="yes">
+            <source>Tool Fallback Pie</source>
+            <target state="translated">Menu circulaire Outil de repli</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tool.fallback_pie###description" translate="yes">
+            <source>Shortcut: Alt+W.</source>
+            <target state="translated">Raccourci : Alt+W.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.front" translate="yes">
+            <source>Front</source>
+            <target state="translated">Devant</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.front###description" translate="yes">
+            <source>Shortcut: Num1.</source>
+            <target state="translated">Raccourci : Num1.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.back" translate="yes">
+            <source>Back</source>
+            <target state="translated">Arrière</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.back###description" translate="yes">
+            <source>Shortcut: Ctrl+Num1.</source>
+            <target state="translated">Raccourci : Ctrl+Num1.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.right" translate="yes">
+            <source>Right</source>
+            <target state="translated">Droite</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.right###description" translate="yes">
+            <source>Shortcut: Num3.</source>
+            <target state="translated">Raccourci : Num3.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.left" translate="yes">
+            <source>Left</source>
+            <target state="translated">Gauche</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.left###description" translate="yes">
+            <source>Shortcut: Ctrl+Num3.</source>
+            <target state="translated">Raccourci : Ctrl+Num3.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.top" translate="yes">
+            <source>Top</source>
+            <target state="translated">Dessus</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.top###description" translate="yes">
+            <source>Shortcut: Num7.</source>
+            <target state="translated">Raccourci : Num7.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.bottom" translate="yes">
+            <source>Bottom</source>
+            <target state="translated">Dessous</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.bottom###description" translate="yes">
+            <source>Shortcut: Ctrl+Num7.</source>
+            <target state="translated">Raccourci : Ctrl+Num7.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.persp" translate="yes">
+            <source>Perspective / Ortho</source>
+            <target state="translated">Perspective / Ortho</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.persp###description" translate="yes">
+            <source>Shortcut: Num5. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : Num5. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.camera" translate="yes">
+            <source>Camera View</source>
+            <target state="translated">Vue caméra</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.camera###description" translate="yes">
+            <source>Shortcut: Num0. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : Num0. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.camera_to_view" translate="yes">
+            <source>Align Camera to View</source>
+            <target state="translated">Caméra sur la vue</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.camera_to_view###description" translate="yes">
+            <source>Shortcut: Ctrl+Alt+Num0.</source>
+            <target state="translated">Raccourci : Ctrl+Alt+Num0.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.selected" translate="yes">
+            <source>Frame Selected</source>
+            <target state="translated">Cadrer la sélection</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.selected###description" translate="yes">
+            <source>Shortcut: Num..</source>
+            <target state="translated">Raccourci : Num..</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.all" translate="yes">
+            <source>Frame All</source>
+            <target state="translated">Cadrer tout</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.all###description" translate="yes">
+            <source>Shortcut: Home.</source>
+            <target state="translated">Raccourci : Home.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.local" translate="yes">
+            <source>Local View</source>
+            <target state="translated">Vue locale</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.local###description" translate="yes">
+            <source>Shortcut: Num/. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : Num/. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pie" translate="yes">
+            <source>View Pie</source>
+            <target state="translated">Menu circulaire Vue</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pie###description" translate="yes">
+            <source>Shortcut: `.</source>
+            <target state="translated">Raccourci : `.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.navigate" translate="yes">
+            <source>Walk / Fly</source>
+            <target state="translated">Marcher / Voler</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.navigate###description" translate="yes">
+            <source>Shortcut: Shift+`.</source>
+            <target state="translated">Raccourci : Shift+`.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.maximize" translate="yes">
+            <source>Maximize Area</source>
+            <target state="translated">Agrandir la zone</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.maximize###description" translate="yes">
+            <source>Shortcut: Ctrl+Space.</source>
+            <target state="translated">Raccourci : Ctrl+Space.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.fullscreen_area" translate="yes">
+            <source>Fullscreen Area</source>
+            <target state="translated">Zone en plein écran</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.fullscreen_area###description" translate="yes">
+            <source>Shortcut: Ctrl+Alt+Space.</source>
+            <target state="translated">Raccourci : Ctrl+Alt+Space.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.toolbar" translate="yes">
+            <source>Toolbar</source>
+            <target state="translated">Barre d’outils</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.toolbar###description" translate="yes">
+            <source>Shortcut: T. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : T. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.sidebar" translate="yes">
+            <source>Sidebar</source>
+            <target state="translated">Barre latérale</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.sidebar###description" translate="yes">
+            <source>Shortcut: N. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : N. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.gizmos" translate="yes">
+            <source>Gizmos</source>
+            <target state="translated">Gizmos</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.gizmos###description" translate="yes">
+            <source>Shortcut: Ctrl+`. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : Ctrl+`. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.overlays" translate="yes">
+            <source>Overlays</source>
+            <target state="translated">Superpositions</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.overlays###description" translate="yes">
+            <source>Shortcut: Shift+Alt+Z. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : Shift+Alt+Z. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.xray" translate="yes">
+            <source>X-Ray</source>
+            <target state="translated">Rayons X</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.xray###description" translate="yes">
+            <source>Shortcut: Alt+Z. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : Alt+Z. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_left" translate="yes">
+            <source>Orbit Left</source>
+            <target state="translated">Orbiter à gauche</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_left###description" translate="yes">
+            <source>Shortcut: Num4.</source>
+            <target state="translated">Raccourci : Num4.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_right" translate="yes">
+            <source>Orbit Right</source>
+            <target state="translated">Orbiter à droite</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_right###description" translate="yes">
+            <source>Shortcut: Num6.</source>
+            <target state="translated">Raccourci : Num6.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_up" translate="yes">
+            <source>Orbit Up</source>
+            <target state="translated">Orbiter vers le haut</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_up###description" translate="yes">
+            <source>Shortcut: Num8.</source>
+            <target state="translated">Raccourci : Num8.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_down" translate="yes">
+            <source>Orbit Down</source>
+            <target state="translated">Orbiter vers le bas</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_down###description" translate="yes">
+            <source>Shortcut: Num2.</source>
+            <target state="translated">Raccourci : Num2.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_180" translate="yes">
+            <source>Orbit 180°</source>
+            <target state="translated">Orbite 180°</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_180###description" translate="yes">
+            <source>Shortcut: Num9.</source>
+            <target state="translated">Raccourci : Num9.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.roll_left" translate="yes">
+            <source>Roll Left</source>
+            <target state="translated">Rouler à gauche</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.roll_left###description" translate="yes">
+            <source>Shortcut: Shift+Num4.</source>
+            <target state="translated">Raccourci : Shift+Num4.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.roll_right" translate="yes">
+            <source>Roll Right</source>
+            <target state="translated">Rouler à droite</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.roll_right###description" translate="yes">
+            <source>Shortcut: Shift+Num6.</source>
+            <target state="translated">Raccourci : Shift+Num6.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pan_left" translate="yes">
+            <source>Pan Left</source>
+            <target state="translated">Défiler à gauche</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pan_left###description" translate="yes">
+            <source>Shortcut: Ctrl+Num4.</source>
+            <target state="translated">Raccourci : Ctrl+Num4.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pan_right" translate="yes">
+            <source>Pan Right</source>
+            <target state="translated">Défiler à droite</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pan_right###description" translate="yes">
+            <source>Shortcut: Ctrl+Num6.</source>
+            <target state="translated">Raccourci : Ctrl+Num6.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pan_up" translate="yes">
+            <source>Pan Up</source>
+            <target state="translated">Défiler vers le haut</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pan_up###description" translate="yes">
+            <source>Shortcut: Ctrl+Num8.</source>
+            <target state="translated">Raccourci : Ctrl+Num8.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pan_down" translate="yes">
+            <source>Pan Down</source>
+            <target state="translated">Défiler vers le bas</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pan_down###description" translate="yes">
+            <source>Shortcut: Ctrl+Num2.</source>
+            <target state="translated">Raccourci : Ctrl+Num2.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.zoom_in" translate="yes">
+            <source>Zoom In</source>
+            <target state="translated">Zoom avant</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.zoom_in###description" translate="yes">
+            <source>Shortcut: Ctrl+=.</source>
+            <target state="translated">Raccourci : Ctrl+=.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.zoom_out" translate="yes">
+            <source>Zoom Out</source>
+            <target state="translated">Zoom arrière</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.zoom_out###description" translate="yes">
+            <source>Shortcut: Ctrl+Minus.</source>
+            <target state="translated">Raccourci : Ctrl+Minus.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.zoom_border" translate="yes">
+            <source>Zoom Border</source>
+            <target state="translated">Zoom sur zone</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.zoom_border###description" translate="yes">
+            <source>Shortcut: Shift+B.</source>
+            <target state="translated">Raccourci : Shift+B.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.clip_border" translate="yes">
+            <source>Clipping Region</source>
+            <target state="translated">Région de découpage</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.clip_border###description" translate="yes">
+            <source>Shortcut: Alt+B.</source>
+            <target state="translated">Raccourci : Alt+B.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.render_border" translate="yes">
+            <source>Render Region</source>
+            <target state="translated">Région de rendu</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.render_border###description" translate="yes">
+            <source>Shortcut: Ctrl+B.</source>
+            <target state="translated">Raccourci : Ctrl+B.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.clear_render_border" translate="yes">
+            <source>Clear Render Region</source>
+            <target state="translated">Effacer la région de rendu</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.clear_render_border###description" translate="yes">
+            <source>Shortcut: Ctrl+Alt+B.</source>
+            <target state="translated">Raccourci : Ctrl+Alt+B.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.object_as_camera" translate="yes">
+            <source>Active Object as Camera</source>
+            <target state="translated">Objet comme caméra</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.object_as_camera###description" translate="yes">
+            <source>Shortcut: Ctrl+Num0.</source>
+            <target state="translated">Raccourci : Ctrl+Num0.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.local_remove" translate="yes">
+            <source>Remove from Local View</source>
+            <target state="translated">Retirer de la vue locale</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.local_remove###description" translate="yes">
+            <source>Shortcut: Alt+Num/.</source>
+            <target state="translated">Raccourci : Alt+Num/.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.quad" translate="yes">
+            <source>Quad View</source>
+            <target state="translated">Vue quadruple</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.quad###description" translate="yes">
+            <source>Shortcut: Ctrl+Alt+Q.</source>
+            <target state="translated">Raccourci : Ctrl+Alt+Q.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___shade.pie" translate="yes">
+            <source>Shading Pie</source>
+            <target state="translated">Menu circulaire Ombrage</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___shade.pie###description" translate="yes">
+            <source>Shortcut: Z.</source>
+            <target state="translated">Raccourci : Z.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___shade.toggle_wireframe" translate="yes">
+            <source>Toggle Wireframe</source>
+            <target state="translated">Basculer filaire</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___shade.toggle_wireframe###description" translate="yes">
+            <source>Shortcut: Shift+Z.</source>
+            <target state="translated">Raccourci : Shift+Z.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___shade.wireframe" translate="yes">
+            <source>Wireframe</source>
+            <target state="translated">Filaire</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___shade.solid" translate="yes">
+            <source>Solid</source>
+            <target state="translated">Solide</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___shade.material" translate="yes">
+            <source>Material Preview</source>
+            <target state="translated">Aperçu du matériau</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___shade.rendered" translate="yes">
+            <source>Rendered</source>
+            <target state="translated">Rendu</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.extrude" translate="yes">
+            <source>Extrude</source>
+            <target state="translated">Extruder</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.extrude###description" translate="yes">
+            <source>Shortcut: E.</source>
+            <target state="translated">Raccourci : E.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.inset" translate="yes">
+            <source>Inset Faces</source>
+            <target state="translated">Incruster les faces</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.inset###description" translate="yes">
+            <source>Shortcut: I.</source>
+            <target state="translated">Raccourci : I.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.bevel" translate="yes">
+            <source>Bevel</source>
+            <target state="translated">Biseau</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.loopcut" translate="yes">
+            <source>Loop Cut</source>
+            <target state="translated">Coupe en boucle</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.loopcut###description" translate="yes">
+            <source>Shortcut: Ctrl+R.</source>
+            <target state="translated">Raccourci : Ctrl+R.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.knife" translate="yes">
+            <source>Knife</source>
+            <target state="translated">Couteau</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.knife###description" translate="yes">
+            <source>Shortcut: K.</source>
+            <target state="translated">Raccourci : K.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.fill" translate="yes">
+            <source>Fill (Make Edge/Face)</source>
+            <target state="translated">Remplir (arête/face)</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.fill###description" translate="yes">
+            <source>Shortcut: F.</source>
+            <target state="translated">Raccourci : F.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.merge" translate="yes">
+            <source>Merge</source>
+            <target state="translated">Fusionner</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.separate" translate="yes">
+            <source>Separate</source>
+            <target state="translated">Séparer</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.separate###description" translate="yes">
+            <source>Shortcut: P.</source>
+            <target state="translated">Raccourci : P.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.split" translate="yes">
+            <source>Split</source>
+            <target state="translated">Diviser</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.split###description" translate="yes">
+            <source>Shortcut: Y.</source>
+            <target state="translated">Raccourci : Y.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.rip" translate="yes">
+            <source>Rip</source>
+            <target state="translated">Déchirer</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.rip###description" translate="yes">
+            <source>Shortcut: V.</source>
+            <target state="translated">Raccourci : V.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.dissolve" translate="yes">
+            <source>Dissolve</source>
+            <target state="translated">Dissoudre</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.dissolve###description" translate="yes">
+            <source>Shortcut: Ctrl+X.</source>
+            <target state="translated">Raccourci : Ctrl+X.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.recalc_normals" translate="yes">
+            <source>Recalculate Normals</source>
+            <target state="translated">Recalculer les normales</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.recalc_normals###description" translate="yes">
+            <source>Shortcut: Shift+N.</source>
+            <target state="translated">Raccourci : Shift+N.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.subdivide" translate="yes">
+            <source>Subdivide</source>
+            <target state="translated">Subdiviser</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_edges" translate="yes">
+            <source>Edge Menu</source>
+            <target state="translated">Menu Arêtes</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_edges###description" translate="yes">
+            <source>Shortcut: Ctrl+E.</source>
+            <target state="translated">Raccourci : Ctrl+E.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_faces" translate="yes">
+            <source>Face Menu</source>
+            <target state="translated">Menu Faces</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_faces###description" translate="yes">
+            <source>Shortcut: Ctrl+F.</source>
+            <target state="translated">Raccourci : Ctrl+F.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_vertices" translate="yes">
+            <source>Vertex Menu</source>
+            <target state="translated">Menu Sommets</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_vertices###description" translate="yes">
+            <source>Shortcut: Ctrl+V.</source>
+            <target state="translated">Raccourci : Ctrl+V.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_split" translate="yes">
+            <source>Split Menu</source>
+            <target state="translated">Menu Diviser</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_split###description" translate="yes">
+            <source>Shortcut: Alt+M.</source>
+            <target state="translated">Raccourci : Alt+M.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_normals" translate="yes">
+            <source>Normals Menu</source>
+            <target state="translated">Menu Normales</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_normals###description" translate="yes">
+            <source>Shortcut: Alt+N.</source>
+            <target state="translated">Raccourci : Alt+N.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_extrude" translate="yes">
+            <source>Extrude Menu</source>
+            <target state="translated">Menu Extruder</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_extrude###description" translate="yes">
+            <source>Shortcut: Alt+E.</source>
+            <target state="translated">Raccourci : Alt+E.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_similar" translate="yes">
+            <source>Select Similar</source>
+            <target state="translated">Sélectionner similaires</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.uv_unwrap_menu" translate="yes">
+            <source>UV Unwrap Menu</source>
+            <target state="translated">Menu Dépliage UV</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.uv_unwrap_menu###description" translate="yes">
+            <source>Shortcut: U.</source>
+            <target state="translated">Raccourci : U.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.connect_path" translate="yes">
+            <source>Connect Vertex Path</source>
+            <target state="translated">Connecter le chemin de sommets</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.connect_path###description" translate="yes">
+            <source>Shortcut: J.</source>
+            <target state="translated">Raccourci : J.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.vertex_slide" translate="yes">
+            <source>Vertex Slide</source>
+            <target state="translated">Glisser le sommet</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.vertex_slide###description" translate="yes">
+            <source>Shortcut: Shift+V.</source>
+            <target state="translated">Raccourci : Shift+V.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.edge_crease" translate="yes">
+            <source>Edge Crease</source>
+            <target state="translated">Pli d'arête</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.edge_crease###description" translate="yes">
+            <source>Shortcut: Shift+E.</source>
+            <target state="translated">Raccourci : Shift+E.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.shrink_fatten" translate="yes">
+            <source>Shrink / Fatten</source>
+            <target state="translated">Rétrécir / Gonfler</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.to_sphere" translate="yes">
+            <source>To Sphere</source>
+            <target state="translated">Vers sphère</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.to_sphere###description" translate="yes">
+            <source>Shortcut: Shift+Alt+S.</source>
+            <target state="translated">Raccourci : Shift+Alt+S.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.shear" translate="yes">
+            <source>Shear</source>
+            <target state="translated">Cisailler</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.shear###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+Alt+S.</source>
+            <target state="translated">Raccourci : Ctrl+Shift+Alt+S.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.bend" translate="yes">
+            <source>Bend</source>
+            <target state="translated">Plier</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.bend###description" translate="yes">
+            <source>Shortcut: Shift+W.</source>
+            <target state="translated">Raccourci : Shift+W.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.triangulate" translate="yes">
+            <source>Triangulate Faces</source>
+            <target state="translated">Trianguler les faces</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.triangulate###description" translate="yes">
+            <source>Shortcut: Ctrl+T.</source>
+            <target state="translated">Raccourci : Ctrl+T.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.tris_to_quads" translate="yes">
+            <source>Tris to Quads</source>
+            <target state="translated">Triangles en quads</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.tris_to_quads###description" translate="yes">
+            <source>Shortcut: Alt+J.</source>
+            <target state="translated">Raccourci : Alt+J.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.offset_edge_loops" translate="yes">
+            <source>Offset Edge Loops</source>
+            <target state="translated">Décaler les boucles d'arêtes</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.offset_edge_loops###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+R.</source>
+            <target state="translated">Raccourci : Ctrl+Shift+R.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.bevel_vertices" translate="yes">
+            <source>Vertex Bevel</source>
+            <target state="translated">Biseau de sommets</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.bevel_vertices###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+B.</source>
+            <target state="translated">Raccourci : Ctrl+Shift+B.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_mirror" translate="yes">
+            <source>Select Mirror</source>
+            <target state="translated">Sélectionner en miroir</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_mirror###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+M.</source>
+            <target state="translated">Raccourci : Ctrl+Shift+M.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.merge_distance" translate="yes">
+            <source>Merge by Distance</source>
+            <target state="translated">Fusionner par distance</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.mark_seam" translate="yes">
+            <source>Mark Seam</source>
+            <target state="translated">Marquer la couture</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.mark_sharp" translate="yes">
+            <source>Mark Sharp</source>
+            <target state="translated">Marquer comme dures</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.flip_normals" translate="yes">
+            <source>Flip Normals</source>
+            <target state="translated">Inverser les normales</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.smooth_vertices" translate="yes">
+            <source>Smooth Vertices</source>
+            <target state="translated">Lisser les sommets</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.bridge_loops" translate="yes">
+            <source>Bridge Edge Loops</source>
+            <target state="translated">Relier les boucles d'arêtes</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.play" translate="yes">
+            <source>Play / Pause</source>
+            <target state="translated">Lire / Pause</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.play###description" translate="yes">
+            <source>Shortcut: Space. With the add-on the button shows the current state.</source>
+            <target state="translated">Raccourci : Space. Avec l'add-on, le bouton affiche l'état actuel.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.play_reverse" translate="yes">
+            <source>Play Reverse</source>
+            <target state="translated">Lire à l'envers</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.play_reverse###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+Space.</source>
+            <target state="translated">Raccourci : Ctrl+Shift+Space.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.start" translate="yes">
+            <source>Jump to Start</source>
+            <target state="translated">Aller au début</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.start###description" translate="yes">
+            <source>Shortcut: Shift+Left.</source>
+            <target state="translated">Raccourci : Shift+Left.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.end" translate="yes">
+            <source>Jump to End</source>
+            <target state="translated">Aller à la fin</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.end###description" translate="yes">
+            <source>Shortcut: Shift+Right.</source>
+            <target state="translated">Raccourci : Shift+Right.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.prev_frame" translate="yes">
+            <source>Previous Frame</source>
+            <target state="translated">Image précédente</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.prev_frame###description" translate="yes">
+            <source>Shortcut: Left.</source>
+            <target state="translated">Raccourci : Left.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.next_frame" translate="yes">
+            <source>Next Frame</source>
+            <target state="translated">Image suivante</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.next_frame###description" translate="yes">
+            <source>Shortcut: Right.</source>
+            <target state="translated">Raccourci : Right.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.prev_key" translate="yes">
+            <source>Previous Keyframe</source>
+            <target state="translated">Image clé précédente</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.prev_key###description" translate="yes">
+            <source>Blender 3.6: Down, 5.0+: Up.</source>
+            <target state="translated">Blender 3.6: Down, 5.0+: Up.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.next_key" translate="yes">
+            <source>Next Keyframe</source>
+            <target state="translated">Image clé suivante</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.next_key###description" translate="yes">
+            <source>Blender 3.6: Up, 5.0+: Down.</source>
+            <target state="translated">Blender 3.6: Up, 5.0+: Down.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.insert_key" translate="yes">
+            <source>Insert Keyframe</source>
+            <target state="translated">Insérer une image clé</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.insert_key_menu" translate="yes">
+            <source>Keyframe Menu</source>
+            <target state="translated">Menu Images clés</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.insert_key_menu###description" translate="yes">
+            <source>Blender 3.6: I, 4.1+: K.</source>
+            <target state="translated">Blender 3.6: I, 4.1+: K.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.delete_key" translate="yes">
+            <source>Delete Keyframe</source>
+            <target state="translated">Supprimer l'image clé</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.delete_key###description" translate="yes">
+            <source>Shortcut: Alt+I.</source>
+            <target state="translated">Raccourci : Alt+I.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.auto_key" translate="yes">
+            <source>Auto Keying</source>
+            <target state="translated">Insertion auto</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.keying_set" translate="yes">
+            <source>Keying Set Menu</source>
+            <target state="translated">Menu Jeu de clés</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.keying_set###description" translate="yes">
+            <source>Blender 3.6: Ctrl+Shift+Alt+I, 4.1+: Shift+K.</source>
+            <target state="translated">Blender 3.6: Ctrl+Shift+Alt+I, 4.1+: Shift+K.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.stop" translate="yes">
+            <source>Stop Playback</source>
+            <target state="translated">Arrêter la lecture</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.preview_range" translate="yes">
+            <source>Preview Range</source>
+            <target state="translated">Intervalle de prévisualisation</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.clear_preview_range" translate="yes">
+            <source>Clear Preview Range</source>
+            <target state="translated">Effacer l'intervalle de prévisualisation</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.set_start" translate="yes">
+            <source>Set Start Frame</source>
+            <target state="translated">Définir l'image de début</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.set_end" translate="yes">
+            <source>Set End Frame</source>
+            <target state="translated">Définir l'image de fin</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.marker_add" translate="yes">
+            <source>Add Marker</source>
+            <target state="translated">Ajouter un marqueur</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.marker_next" translate="yes">
+            <source>Next Marker</source>
+            <target state="translated">Marqueur suivant</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.marker_prev" translate="yes">
+            <source>Previous Marker</source>
+            <target state="translated">Marqueur précédent</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.image" translate="yes">
+            <source>Render Image</source>
+            <target state="translated">Rendu de l'image</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.image###description" translate="yes">
+            <source>Shortcut: F12.</source>
+            <target state="translated">Raccourci : F12.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.animation" translate="yes">
+            <source>Render Animation</source>
+            <target state="translated">Rendu de l'animation</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.animation###description" translate="yes">
+            <source>Shortcut: Ctrl+F12.</source>
+            <target state="translated">Raccourci : Ctrl+F12.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.view" translate="yes">
+            <source>View Render</source>
+            <target state="translated">Voir le rendu</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.view###description" translate="yes">
+            <source>Shortcut: F11.</source>
+            <target state="translated">Raccourci : F11.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.cancel" translate="yes">
+            <source>Cancel Render</source>
+            <target state="translated">Annuler le rendu</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.cancel###description" translate="yes">
+            <source>Shortcut: Esc.</source>
+            <target state="translated">Raccourci : Esc.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.viewport_image" translate="yes">
+            <source>Viewport Render Image</source>
+            <target state="translated">Rendu image de la vue</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.viewport_animation" translate="yes">
+            <source>Viewport Render Animation</source>
+            <target state="translated">Rendu animation de la vue</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___engine.eevee" translate="yes">
+            <source>EEVEE</source>
+            <target state="translated">EEVEE</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___engine.cycles" translate="yes">
+            <source>Cycles</source>
+            <target state="translated">Cycles</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___engine.workbench" translate="yes">
+            <source>Workbench</source>
+            <target state="translated">Workbench</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.play" translate="yes">
+            <source>Play Rendered Animation</source>
+            <target state="translated">Lire l'animation rendue</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.play###description" translate="yes">
+            <source>Shortcut: Ctrl+F11.</source>
+            <target state="translated">Raccourci : Ctrl+F11.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___ws.next" translate="yes">
+            <source>Next Workspace</source>
+            <target state="translated">Espace de travail suivant</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___ws.next###description" translate="yes">
+            <source>Shortcut: Ctrl+PageDown.</source>
+            <target state="translated">Raccourci : Ctrl+PageDown.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___ws.prev" translate="yes">
+            <source>Previous Workspace</source>
+            <target state="translated">Espace de travail précédent</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___ws.prev###description" translate="yes">
+            <source>Shortcut: Ctrl+PageUp.</source>
+            <target state="translated">Raccourci : Ctrl+PageUp.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.preferences" translate="yes">
+            <source>Preferences</source>
+            <target state="translated">Préférences</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.preferences###description" translate="yes">
+            <source>Blender 3.6: add-on only, 4.0+: Ctrl+,.</source>
+            <target state="translated">Blender 3.6: add-on uniquement, 4.0+: Ctrl+,.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.3d" translate="yes">
+            <source>3D Viewport</source>
+            <target state="translated">Vue 3D</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.3d###description" translate="yes">
+            <source>Shortcut: Shift+F5.</source>
+            <target state="translated">Raccourci : Shift+F5.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.node" translate="yes">
+            <source>Node Editor</source>
+            <target state="translated">Éditeur de nœuds</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.node###description" translate="yes">
+            <source>Shortcut: Shift+F3.</source>
+            <target state="translated">Raccourci : Shift+F3.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.outliner" translate="yes">
+            <source>Outliner</source>
+            <target state="translated">Synoptique</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.outliner###description" translate="yes">
+            <source>Shortcut: Shift+F9.</source>
+            <target state="translated">Raccourci : Shift+F9.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.properties" translate="yes">
+            <source>Properties</source>
+            <target state="translated">Propriétés</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.properties###description" translate="yes">
+            <source>Shortcut: Shift+F7.</source>
+            <target state="translated">Raccourci : Shift+F7.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.console" translate="yes">
+            <source>Python Console</source>
+            <target state="translated">Console Python</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.console###description" translate="yes">
+            <source>Shortcut: Shift+F4.</source>
+            <target state="translated">Raccourci : Shift+F4.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.text" translate="yes">
+            <source>Text Editor</source>
+            <target state="translated">Éditeur de texte</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.text###description" translate="yes">
+            <source>Shortcut: Shift+F11.</source>
+            <target state="translated">Raccourci : Shift+F11.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.dopesheet" translate="yes">
+            <source>Dope Sheet</source>
+            <target state="translated">Feuille d'exposition</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.dopesheet###description" translate="yes">
+            <source>Shortcut: Shift+F12.</source>
+            <target state="translated">Raccourci : Shift+F12.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.system_console" translate="yes">
+            <source>System Console</source>
+            <target state="translated">Console système</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.screenshot" translate="yes">
+            <source>Screenshot</source>
+            <target state="translated">Capture d'écran</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.reload_scripts" translate="yes">
+            <source>Reload Scripts</source>
+            <target state="translated">Recharger les scripts</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.graph" translate="yes">
+            <source>Graph Editor</source>
+            <target state="translated">Éditeur de graphes</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.graph###description" translate="yes">
+            <source>Shortcut: Shift+F6.</source>
+            <target state="translated">Raccourci : Shift+F6.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.image" translate="yes">
+            <source>Image Editor</source>
+            <target state="translated">Éditeur d’images</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.image###description" translate="yes">
+            <source>Shortcut: Shift+F10.</source>
+            <target state="translated">Raccourci : Shift+F10.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.sequencer" translate="yes">
+            <source>Video Sequencer</source>
+            <target state="translated">Séquenceur vidéo</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.sequencer###description" translate="yes">
+            <source>Shortcut: Shift+F8.</source>
+            <target state="translated">Raccourci : Shift+F8.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.file" translate="yes">
+            <source>File Browser</source>
+            <target state="translated">Navigateur de fichiers</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.file###description" translate="yes">
+            <source>Shortcut: Shift+F1.</source>
+            <target state="translated">Raccourci : Shift+F1.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.clip" translate="yes">
+            <source>Movie Clip Editor</source>
+            <target state="translated">Éditeur de clips vidéo</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.clip###description" translate="yes">
+            <source>Shortcut: Shift+F2.</source>
+            <target state="translated">Raccourci : Shift+F2.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.batch_rename" translate="yes">
+            <source>Batch Rename</source>
+            <target state="translated">Renommer en lot</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.batch_rename###description" translate="yes">
+            <source>Shortcut: Ctrl+F2.</source>
+            <target state="translated">Raccourci : Ctrl+F2.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.quit" translate="yes">
+            <source>Quit Blender</source>
+            <target state="translated">Quitter Blender</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.quit###description" translate="yes">
+            <source>Shortcut: Ctrl+Q.</source>
+            <target state="translated">Raccourci : Ctrl+Q.</target>
+          </trans-unit>
+        </group>
+        <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.OperatorCommand" translate="yes">
+          <source>Blender Operator</source>
+          <target state="translated">Opérateur Blender</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.OperatorCommand###description" translate="yes">
+          <source>Runs any Blender operator by its idname (Blender: right-click a button &gt; Copy Python Command). Needs the Instant Actions add-on.</source>
+          <target state="translated">Exécute n'importe quel opérateur Blender par son idname (Blender : clic droit sur un bouton &gt; Copy Python Command). Nécessite l'add-on Instant Actions.</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___#DynamicFolder" translate="yes">
+          <source>Dynamic Folder</source>
+          <target state="translated">Dossier dynamique</target>
+        </trans-unit>
+        <group id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand" />
+      </group>
+      <group id="@adjustments" />
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.ScenesFolder" translate="yes">
+        <source>Scenes</source>
+        <target state="translated">Scènes</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.ScenesFolder###description" translate="yes">
+        <source>Switch the scene of the Blender window. Needs the Instant Actions add-on.</source>
+        <target state="translated">Change la scène de la fenêtre Blender. Nécessite l'add-on Instant Actions.</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.CollectionsFolder" translate="yes">
+        <source>Collections</source>
+        <target state="translated">Collections</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.CollectionsFolder###description" translate="yes">
+        <source>Show or hide collections in the viewport. Needs the Instant Actions add-on.</source>
+        <target state="translated">Affiche ou masque les collections dans la vue. Nécessite l'add-on Instant Actions.</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.CamerasFolder" translate="yes">
+        <source>Cameras</source>
+        <target state="translated">Caméras</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.CamerasFolder###description" translate="yes">
+        <source>Make a camera the active scene camera and look through it. Needs the Instant Actions add-on.</source>
+        <target state="translated">Rend une caméra active et regarde à travers elle. Nécessite l'add-on Instant Actions.</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.WorkspacesFolder" translate="yes">
+        <source>Workspaces</source>
+        <target state="translated">Espaces de travail</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.WorkspacesFolder###description" translate="yes">
+        <source>Switch the workspace (Layout, Modeling, Shading...). Needs the Instant Actions add-on.</source>
+        <target state="translated">Change l'espace de travail (Layout, Modeling, Shading...). Nécessite l'add-on Instant Actions.</target>
+      </trans-unit>
+      <group id="@groups">
+        <trans-unit id="$InstantActionsBlender___GroupName___E0EBFC22C66E8F0B0004" translate="yes">
+          <source>File</source>
+          <target state="translated">Fichier</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___D2F519D83FC7BB110015" translate="yes">
+          <source>File (Blender add-on)</source>
+          <target state="translated">Fichier (add-on Blender)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___983AFF4B81BAB75D0004" translate="yes">
+          <source>Edit</source>
+          <target state="translated">Édition</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___6F1AC65EA8190A9F0015" translate="yes">
+          <source>Edit (Blender add-on)</source>
+          <target state="translated">Édition (add-on Blender)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___27AECE195C5E22F90005" translate="yes">
+          <source>Modes</source>
+          <target state="translated">Modes</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___9DCCF431036B8B430016" translate="yes">
+          <source>Modes (Blender add-on)</source>
+          <target state="translated">Modes (add-on Blender)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___19E5A80023C16B450007" translate="yes">
+          <source>Objects</source>
+          <target state="translated">Objets</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___B2DF824365EC9C370018" translate="yes">
+          <source>Objects (Blender add-on)</source>
+          <target state="translated">Objets (add-on Blender)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___AAA48CAC9D5674DD0014" translate="yes">
+          <source>Transform &amp; Snapping</source>
+          <target state="translated">Transformation et aimantation</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___62BABA76B87F351F0025" translate="yes">
+          <source>Transform &amp; Snapping (Blender add-on)</source>
+          <target state="translated">Transformation et aimantation (add-on Blender)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___B7D5DC8D7233CA020004" translate="yes">
+          <source>View</source>
+          <target state="translated">Vue</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___A1C89211C0F04ABF0007" translate="yes">
+          <source>Shading</source>
+          <target state="translated">Ombrage</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___CA61154F00FB661D0018" translate="yes">
+          <source>Shading (Blender add-on)</source>
+          <target state="translated">Ombrage (add-on Blender)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___A4397257E5B7E5D2000C" translate="yes">
+          <source>Mesh Editing</source>
+          <target state="translated">Édition de maillage</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___19A6E144A14ED15A001D" translate="yes">
+          <source>Mesh Editing (Blender add-on)</source>
+          <target state="translated">Édition de maillage (add-on Blender)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___0BA4734E3371D1650009" translate="yes">
+          <source>Animation</source>
+          <target state="translated">Animation</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___7D95BD1B0CC02417001A" translate="yes">
+          <source>Animation (Blender add-on)</source>
+          <target state="translated">Animation (add-on Blender)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___2390E4FBD070A5E10006" translate="yes">
+          <source>Render</source>
+          <target state="translated">Rendu</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___CCB8A8E9CFA3DDDB0017" translate="yes">
+          <source>Render (Blender add-on)</source>
+          <target state="translated">Rendu (add-on Blender)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___45C25E9E2FA8C6F60007" translate="yes">
+          <source>Windows</source>
+          <target state="translated">Fenêtres</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___08C3C925F1E517F60018" translate="yes">
+          <source>Windows (Blender add-on)</source>
+          <target state="translated">Fenêtres (add-on Blender)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___4B9ACF7622C84CAB000F" translate="yes">
+          <source>Instant Actions</source>
+          <target state="translated">Instant Actions</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___B222E03C377E4B05000F" translate="yes">
+          <source>Dynamic Folders</source>
+          <target state="translated">Dossiers dynamiques</target>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,1776 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff version="1.2">
+  <file original="$InstantActionsBlender___@general" source-language="en-US" target-language="zh-CN" datatype="plaintext">
+    <body>
+      <group id="@general">
+        <trans-unit id="$InstantActionsBlender___General___ResetDisplayNameTemplate" translate="yes">
+          <source>Reset %</source>
+          <target state="translated">重置 %</target>
+        </trans-unit>
+      </group>
+      <group id="@modes">
+        <trans-unit id="$InstantActionsBlender___ModeName___main" translate="yes">
+          <source>Main</source>
+          <target state="translated">主要</target>
+        </trans-unit>
+      </group>
+      <group id="@resources" />
+    </body>
+  </file>
+  <file original="$InstantActionsBlender___main" source-language="en-US" target-language="zh-CN" datatype="plaintext">
+    <body>
+      <group id="@commands">
+        <group id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand">
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.save" translate="yes">
+            <source>Save</source>
+            <target state="translated">保存</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.save###description" translate="yes">
+            <source>Shortcut: Ctrl+S.</source>
+            <target state="translated">快捷键: Ctrl+S.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.save_as" translate="yes">
+            <source>Save As</source>
+            <target state="translated">另存为</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.save_as###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+S.</source>
+            <target state="translated">快捷键: Ctrl+Shift+S.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.save_incremental" translate="yes">
+            <source>Save Incremental</source>
+            <target state="translated">增量保存</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.save_incremental###description" translate="yes">
+            <source>Blender 3.6: add-on only, 4.0+: Ctrl+Alt+S.</source>
+            <target state="translated">Blender 3.6: 仅插件, 4.0+: Ctrl+Alt+S.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.open" translate="yes">
+            <source>Open</source>
+            <target state="translated">打开</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.open###description" translate="yes">
+            <source>Shortcut: Ctrl+O.</source>
+            <target state="translated">快捷键: Ctrl+O.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.open_recent" translate="yes">
+            <source>Open Recent</source>
+            <target state="translated">打开最近</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.open_recent###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+O.</source>
+            <target state="translated">快捷键: Ctrl+Shift+O.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.new" translate="yes">
+            <source>New File</source>
+            <target state="translated">新建文件</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.new###description" translate="yes">
+            <source>Shortcut: Ctrl+N.</source>
+            <target state="translated">快捷键: Ctrl+N.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.import_fbx" translate="yes">
+            <source>Import FBX</source>
+            <target state="translated">导入 FBX</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.import_fbx###description" translate="yes">
+            <source>No default shortcut: needs the Instant Actions add-on.</source>
+            <target state="translated">无默认快捷键: 需要 Instant Actions 插件。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.import_gltf" translate="yes">
+            <source>Import glTF</source>
+            <target state="translated">导入 glTF</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.import_obj" translate="yes">
+            <source>Import OBJ</source>
+            <target state="translated">导入 OBJ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.export_fbx" translate="yes">
+            <source>Export FBX</source>
+            <target state="translated">导出 FBX</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.export_gltf" translate="yes">
+            <source>Export glTF</source>
+            <target state="translated">导出 glTF</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.export_obj" translate="yes">
+            <source>Export OBJ</source>
+            <target state="translated">导出 OBJ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.append" translate="yes">
+            <source>Append</source>
+            <target state="translated">追加</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.context_menu" translate="yes">
+            <source>File Context Menu</source>
+            <target state="translated">文件右键菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.context_menu###description" translate="yes">
+            <source>Shortcut: F4.</source>
+            <target state="translated">快捷键: F4.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___file.revert" translate="yes">
+            <source>Revert</source>
+            <target state="translated">恢复</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.undo" translate="yes">
+            <source>Undo</source>
+            <target state="translated">撤销</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.undo###description" translate="yes">
+            <source>Shortcut: Ctrl+Z.</source>
+            <target state="translated">快捷键: Ctrl+Z.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.redo" translate="yes">
+            <source>Redo</source>
+            <target state="translated">重做</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.redo###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+Z.</source>
+            <target state="translated">快捷键: Ctrl+Shift+Z.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.undo_history" translate="yes">
+            <source>Undo History</source>
+            <target state="translated">撤销历史</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.repeat_last" translate="yes">
+            <source>Repeat Last</source>
+            <target state="translated">重复上一步</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.repeat_last###description" translate="yes">
+            <source>Shortcut: Shift+R.</source>
+            <target state="translated">快捷键: Shift+R.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.adjust_last" translate="yes">
+            <source>Adjust Last Operation</source>
+            <target state="translated">调整上一步操作</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.adjust_last###description" translate="yes">
+            <source>Shortcut: F9.</source>
+            <target state="translated">快捷键: F9.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.search" translate="yes">
+            <source>Search</source>
+            <target state="translated">搜索</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.search###description" translate="yes">
+            <source>Shortcut: F3.</source>
+            <target state="translated">快捷键: F3.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.quick_favorites" translate="yes">
+            <source>Quick Favorites</source>
+            <target state="translated">快速收藏夹</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.quick_favorites###description" translate="yes">
+            <source>Shortcut: Q.</source>
+            <target state="translated">快捷键: Q.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.rename" translate="yes">
+            <source>Rename Active</source>
+            <target state="translated">重命名活动项</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___edit.rename###description" translate="yes">
+            <source>Shortcut: F2.</source>
+            <target state="translated">快捷键: F2.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.toggle_edit" translate="yes">
+            <source>Object / Edit</source>
+            <target state="translated">物体 / 编辑</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.toggle_edit###description" translate="yes">
+            <source>Shortcut: Tab. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: Tab. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.pie" translate="yes">
+            <source>Mode Pie</source>
+            <target state="translated">模式饼菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.pie###description" translate="yes">
+            <source>Shortcut: Ctrl+Tab.</source>
+            <target state="translated">快捷键: Ctrl+Tab.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.object" translate="yes">
+            <source>Object Mode</source>
+            <target state="translated">物体模式</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.object###description" translate="yes">
+            <source>No default shortcut: needs the Instant Actions add-on. With the add-on the button shows the current state.</source>
+            <target state="translated">无默认快捷键: 需要 Instant Actions 插件。 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.edit" translate="yes">
+            <source>Edit Mode</source>
+            <target state="translated">编辑模式</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.sculpt" translate="yes">
+            <source>Sculpt Mode</source>
+            <target state="translated">雕刻模式</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.weight_paint" translate="yes">
+            <source>Weight Paint</source>
+            <target state="translated">权重绘制</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mode.texture_paint" translate="yes">
+            <source>Texture Paint</source>
+            <target state="translated">纹理绘制</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_vertex" translate="yes">
+            <source>Vertex Select</source>
+            <target state="translated">顶点选择</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_vertex###description" translate="yes">
+            <source>Shortcut: 1. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: 1. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_edge" translate="yes">
+            <source>Edge Select</source>
+            <target state="translated">边选择</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_edge###description" translate="yes">
+            <source>Shortcut: 2. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: 2. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_face" translate="yes">
+            <source>Face Select</source>
+            <target state="translated">面选择</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_face###description" translate="yes">
+            <source>Shortcut: 3. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: 3. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_all" translate="yes">
+            <source>Select All</source>
+            <target state="translated">全选</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_all###description" translate="yes">
+            <source>Shortcut: A.</source>
+            <target state="translated">快捷键: A.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_none" translate="yes">
+            <source>Select None</source>
+            <target state="translated">取消选择</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_none###description" translate="yes">
+            <source>Shortcut: Alt+A.</source>
+            <target state="translated">快捷键: Alt+A.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_invert" translate="yes">
+            <source>Invert Selection</source>
+            <target state="translated">反选</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_invert###description" translate="yes">
+            <source>Shortcut: Ctrl+I.</source>
+            <target state="translated">快捷键: Ctrl+I.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_tool" translate="yes">
+            <source>Select Box Tool</source>
+            <target state="translated">框选工具</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_tool###description" translate="yes">
+            <source>Shortcut: W. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: W. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.duplicate" translate="yes">
+            <source>Duplicate</source>
+            <target state="translated">复制</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.duplicate###description" translate="yes">
+            <source>Shortcut: Shift+D.</source>
+            <target state="translated">快捷键: Shift+D.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.duplicate_linked" translate="yes">
+            <source>Duplicate Linked</source>
+            <target state="translated">关联复制</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.duplicate_linked###description" translate="yes">
+            <source>Shortcut: Alt+D.</source>
+            <target state="translated">快捷键: Alt+D.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.delete" translate="yes">
+            <source>Delete</source>
+            <target state="translated">删除</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.delete###description" translate="yes">
+            <source>Shortcut: Delete.</source>
+            <target state="translated">快捷键: Delete.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.hide" translate="yes">
+            <source>Hide Selected</source>
+            <target state="translated">隐藏选中项</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.hide###description" translate="yes">
+            <source>Shortcut: H.</source>
+            <target state="translated">快捷键: H.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.unhide" translate="yes">
+            <source>Reveal Hidden</source>
+            <target state="translated">显示隐藏项</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.unhide###description" translate="yes">
+            <source>Shortcut: Alt+H.</source>
+            <target state="translated">快捷键: Alt+H.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.hide_unselected" translate="yes">
+            <source>Hide Unselected</source>
+            <target state="translated">隐藏未选项</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.hide_unselected###description" translate="yes">
+            <source>Shortcut: Shift+H.</source>
+            <target state="translated">快捷键: Shift+H.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.join" translate="yes">
+            <source>Join</source>
+            <target state="translated">合并</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.join###description" translate="yes">
+            <source>Shortcut: Ctrl+J.</source>
+            <target state="translated">快捷键: Ctrl+J.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.parent" translate="yes">
+            <source>Set Parent</source>
+            <target state="translated">设置父级</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.parent###description" translate="yes">
+            <source>Shortcut: Ctrl+P.</source>
+            <target state="translated">快捷键: Ctrl+P.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.clear_parent" translate="yes">
+            <source>Clear Parent</source>
+            <target state="translated">清空父级</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.clear_parent###description" translate="yes">
+            <source>Shortcut: Alt+P.</source>
+            <target state="translated">快捷键: Alt+P.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.move_to_collection" translate="yes">
+            <source>Move to Collection</source>
+            <target state="translated">移动到集合</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.move_to_collection###description" translate="yes">
+            <source>Shortcut: M.</source>
+            <target state="translated">快捷键: M.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.apply_menu" translate="yes">
+            <source>Apply Menu</source>
+            <target state="translated">应用菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.apply_menu###description" translate="yes">
+            <source>Shortcut: Ctrl+A.</source>
+            <target state="translated">快捷键: Ctrl+A.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.add_menu" translate="yes">
+            <source>Add Menu</source>
+            <target state="translated">添加菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.add_menu###description" translate="yes">
+            <source>Shortcut: Shift+A.</source>
+            <target state="translated">快捷键: Shift+A.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.shade_smooth" translate="yes">
+            <source>Shade Smooth</source>
+            <target state="translated">平滑着色</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.shade_flat" translate="yes">
+            <source>Shade Flat</source>
+            <target state="translated">平直着色</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.origin_geometry" translate="yes">
+            <source>Origin to Geometry</source>
+            <target state="translated">原点 -&gt; 几何中心</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___add.cube" translate="yes">
+            <source>Add Cube</source>
+            <target state="translated">添加立方体</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___add.camera" translate="yes">
+            <source>Add Camera</source>
+            <target state="translated">添加摄像机</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___add.light" translate="yes">
+            <source>Add Light</source>
+            <target state="translated">添加灯光</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_grouped" translate="yes">
+            <source>Select Grouped</source>
+            <target state="translated">按组选择</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_grouped###description" translate="yes">
+            <source>Shortcut: Shift+G.</source>
+            <target state="translated">快捷键: Shift+G.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_linked_menu" translate="yes">
+            <source>Select Linked</source>
+            <target state="translated">选择相连</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_linked_menu###description" translate="yes">
+            <source>Shortcut: Shift+L.</source>
+            <target state="translated">快捷键: Shift+L.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_more" translate="yes">
+            <source>Select More</source>
+            <target state="translated">扩展选择</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_more###description" translate="yes">
+            <source>Shortcut: Ctrl+NumPlus.</source>
+            <target state="translated">快捷键: Ctrl+NumPlus.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_less" translate="yes">
+            <source>Select Less</source>
+            <target state="translated">缩减选择</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_less###description" translate="yes">
+            <source>Shortcut: Ctrl+NumMinus.</source>
+            <target state="translated">快捷键: Ctrl+NumMinus.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_parent" translate="yes">
+            <source>Select Parent</source>
+            <target state="translated">选择父级</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_parent###description" translate="yes">
+            <source>Shortcut: [.</source>
+            <target state="translated">快捷键: [.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_child" translate="yes">
+            <source>Select Child</source>
+            <target state="translated">选择子级</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.select_child###description" translate="yes">
+            <source>Shortcut: ].</source>
+            <target state="translated">快捷键: ].</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.make_links" translate="yes">
+            <source>Make Links</source>
+            <target state="translated">生成关联</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.make_links###description" translate="yes">
+            <source>Shortcut: Ctrl+L.</source>
+            <target state="translated">快捷键: Ctrl+L.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.link_to_collection" translate="yes">
+            <source>Link to Collection</source>
+            <target state="translated">关联到集合</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.link_to_collection###description" translate="yes">
+            <source>Shortcut: Shift+M.</source>
+            <target state="translated">快捷键: Shift+M.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.new_collection" translate="yes">
+            <source>New Collection</source>
+            <target state="translated">新建集合</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.new_collection###description" translate="yes">
+            <source>Shortcut: Ctrl+G.</source>
+            <target state="translated">快捷键: Ctrl+G.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.mirror" translate="yes">
+            <source>Mirror</source>
+            <target state="translated">镜像</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.mirror###description" translate="yes">
+            <source>Shortcut: Ctrl+M.</source>
+            <target state="translated">快捷键: Ctrl+M.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.subdiv_1" translate="yes">
+            <source>Subdivision Level 1</source>
+            <target state="translated">细分 1</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.subdiv_1###description" translate="yes">
+            <source>Shortcut: Ctrl+1.</source>
+            <target state="translated">快捷键: Ctrl+1.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.subdiv_2" translate="yes">
+            <source>Subdivision Level 2</source>
+            <target state="translated">细分 2</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.subdiv_2###description" translate="yes">
+            <source>Shortcut: Ctrl+2.</source>
+            <target state="translated">快捷键: Ctrl+2.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.subdiv_3" translate="yes">
+            <source>Subdivision Level 3</source>
+            <target state="translated">细分 3</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.subdiv_3###description" translate="yes">
+            <source>Shortcut: Ctrl+3.</source>
+            <target state="translated">快捷键: Ctrl+3.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.transfer_mode" translate="yes">
+            <source>Transfer Mode</source>
+            <target state="translated">传递模式</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___obj.transfer_mode###description" translate="yes">
+            <source>Shortcut: Alt+Q.</source>
+            <target state="translated">快捷键: Alt+Q.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.move" translate="yes">
+            <source>Move</source>
+            <target state="translated">移动</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.move###description" translate="yes">
+            <source>Shortcut: G.</source>
+            <target state="translated">快捷键: G.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.rotate" translate="yes">
+            <source>Rotate</source>
+            <target state="translated">旋转</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.rotate###description" translate="yes">
+            <source>Shortcut: R.</source>
+            <target state="translated">快捷键: R.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.scale" translate="yes">
+            <source>Scale</source>
+            <target state="translated">缩放</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.scale###description" translate="yes">
+            <source>Shortcut: S.</source>
+            <target state="translated">快捷键: S.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.clear_location" translate="yes">
+            <source>Clear Location</source>
+            <target state="translated">清除位置</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.clear_location###description" translate="yes">
+            <source>Shortcut: Alt+G.</source>
+            <target state="translated">快捷键: Alt+G.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.clear_rotation" translate="yes">
+            <source>Clear Rotation</source>
+            <target state="translated">清除旋转</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.clear_rotation###description" translate="yes">
+            <source>Shortcut: Alt+R.</source>
+            <target state="translated">快捷键: Alt+R.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.clear_scale" translate="yes">
+            <source>Clear Scale</source>
+            <target state="translated">清除缩放</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.clear_scale###description" translate="yes">
+            <source>Shortcut: Alt+S.</source>
+            <target state="translated">快捷键: Alt+S.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tool.move" translate="yes">
+            <source>Move Tool</source>
+            <target state="translated">移动工具</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tool.rotate" translate="yes">
+            <source>Rotate Tool</source>
+            <target state="translated">旋转工具</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tool.scale" translate="yes">
+            <source>Scale Tool</source>
+            <target state="translated">缩放工具</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tool.transform" translate="yes">
+            <source>Transform Tool</source>
+            <target state="translated">变换工具</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tool.toolbar_popup" translate="yes">
+            <source>Toolbar Popup</source>
+            <target state="translated">工具栏弹窗</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tool.toolbar_popup###description" translate="yes">
+            <source>Shortcut: Shift+Space.</source>
+            <target state="translated">快捷键: Shift+Space.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___snap.toggle" translate="yes">
+            <source>Snapping</source>
+            <target state="translated">吸附</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___snap.toggle###description" translate="yes">
+            <source>Shortcut: Shift+Tab. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: Shift+Tab. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___snap.panel" translate="yes">
+            <source>Snapping Panel</source>
+            <target state="translated">吸附面板</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___snap.panel###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+Tab.</source>
+            <target state="translated">快捷键: Ctrl+Shift+Tab.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___snap.pie" translate="yes">
+            <source>Snap Pie</source>
+            <target state="translated">吸附饼菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___snap.pie###description" translate="yes">
+            <source>Shortcut: Shift+S.</source>
+            <target state="translated">快捷键: Shift+S.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___prop.toggle" translate="yes">
+            <source>Proportional Editing</source>
+            <target state="translated">衰减编辑</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___prop.toggle###description" translate="yes">
+            <source>Shortcut: O. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: O. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___pivot.pie" translate="yes">
+            <source>Pivot Point Pie</source>
+            <target state="translated">轴心点饼菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___pivot.pie###description" translate="yes">
+            <source>Shortcut: ..</source>
+            <target state="translated">快捷键: ..</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___orient.pie" translate="yes">
+            <source>Orientation Pie</source>
+            <target state="translated">坐标系饼菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___orient.pie###description" translate="yes">
+            <source>Shortcut: ,.</source>
+            <target state="translated">快捷键: ,.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.affect_origins" translate="yes">
+            <source>Affect Only Origins</source>
+            <target state="translated">仅影响原点</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.affect_origins###description" translate="yes">
+            <source>Shortcut: Ctrl+.. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: Ctrl+.. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___cursor.to_selected" translate="yes">
+            <source>Cursor to Selected</source>
+            <target state="translated">游标 -&gt; 选中项</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___cursor.to_origin" translate="yes">
+            <source>Cursor to World Origin</source>
+            <target state="translated">游标 -&gt; 世界原点</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tr.selection_to_cursor" translate="yes">
+            <source>Selection to Cursor</source>
+            <target state="translated">选中项 -&gt; 游标</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___prop.falloff_pie" translate="yes">
+            <source>Proportional Falloff Pie</source>
+            <target state="translated">衰减饼菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___prop.falloff_pie###description" translate="yes">
+            <source>Shortcut: Shift+O.</source>
+            <target state="translated">快捷键: Shift+O.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___prop.connected" translate="yes">
+            <source>Proportional Connected Only</source>
+            <target state="translated">衰减: 仅相连</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___prop.connected###description" translate="yes">
+            <source>Shortcut: Alt+O. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: Alt+O. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tool.fallback_pie" translate="yes">
+            <source>Tool Fallback Pie</source>
+            <target state="translated">后备工具饼菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___tool.fallback_pie###description" translate="yes">
+            <source>Shortcut: Alt+W.</source>
+            <target state="translated">快捷键: Alt+W.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.front" translate="yes">
+            <source>Front</source>
+            <target state="translated">前视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.front###description" translate="yes">
+            <source>Shortcut: Num1.</source>
+            <target state="translated">快捷键: Num1.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.back" translate="yes">
+            <source>Back</source>
+            <target state="translated">后视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.back###description" translate="yes">
+            <source>Shortcut: Ctrl+Num1.</source>
+            <target state="translated">快捷键: Ctrl+Num1.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.right" translate="yes">
+            <source>Right</source>
+            <target state="translated">右视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.right###description" translate="yes">
+            <source>Shortcut: Num3.</source>
+            <target state="translated">快捷键: Num3.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.left" translate="yes">
+            <source>Left</source>
+            <target state="translated">左视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.left###description" translate="yes">
+            <source>Shortcut: Ctrl+Num3.</source>
+            <target state="translated">快捷键: Ctrl+Num3.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.top" translate="yes">
+            <source>Top</source>
+            <target state="translated">顶视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.top###description" translate="yes">
+            <source>Shortcut: Num7.</source>
+            <target state="translated">快捷键: Num7.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.bottom" translate="yes">
+            <source>Bottom</source>
+            <target state="translated">底视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.bottom###description" translate="yes">
+            <source>Shortcut: Ctrl+Num7.</source>
+            <target state="translated">快捷键: Ctrl+Num7.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.persp" translate="yes">
+            <source>Perspective / Ortho</source>
+            <target state="translated">透视 / 正交</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.persp###description" translate="yes">
+            <source>Shortcut: Num5. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: Num5. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.camera" translate="yes">
+            <source>Camera View</source>
+            <target state="translated">摄像机视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.camera###description" translate="yes">
+            <source>Shortcut: Num0. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: Num0. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.camera_to_view" translate="yes">
+            <source>Align Camera to View</source>
+            <target state="translated">摄像机对齐视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.camera_to_view###description" translate="yes">
+            <source>Shortcut: Ctrl+Alt+Num0.</source>
+            <target state="translated">快捷键: Ctrl+Alt+Num0.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.selected" translate="yes">
+            <source>Frame Selected</source>
+            <target state="translated">框显所选</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.selected###description" translate="yes">
+            <source>Shortcut: Num..</source>
+            <target state="translated">快捷键: Num..</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.all" translate="yes">
+            <source>Frame All</source>
+            <target state="translated">框显全部</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.all###description" translate="yes">
+            <source>Shortcut: Home.</source>
+            <target state="translated">快捷键: Home.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.local" translate="yes">
+            <source>Local View</source>
+            <target state="translated">局部视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.local###description" translate="yes">
+            <source>Shortcut: Num/. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: Num/. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pie" translate="yes">
+            <source>View Pie</source>
+            <target state="translated">视图饼菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pie###description" translate="yes">
+            <source>Shortcut: `.</source>
+            <target state="translated">快捷键: `.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.navigate" translate="yes">
+            <source>Walk / Fly</source>
+            <target state="translated">行走 / 飞行</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.navigate###description" translate="yes">
+            <source>Shortcut: Shift+`.</source>
+            <target state="translated">快捷键: Shift+`.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.maximize" translate="yes">
+            <source>Maximize Area</source>
+            <target state="translated">最大化区域</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.maximize###description" translate="yes">
+            <source>Shortcut: Ctrl+Space.</source>
+            <target state="translated">快捷键: Ctrl+Space.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.fullscreen_area" translate="yes">
+            <source>Fullscreen Area</source>
+            <target state="translated">全屏区域</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.fullscreen_area###description" translate="yes">
+            <source>Shortcut: Ctrl+Alt+Space.</source>
+            <target state="translated">快捷键: Ctrl+Alt+Space.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.toolbar" translate="yes">
+            <source>Toolbar</source>
+            <target state="translated">工具栏</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.toolbar###description" translate="yes">
+            <source>Shortcut: T. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: T. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.sidebar" translate="yes">
+            <source>Sidebar</source>
+            <target state="translated">侧栏</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.sidebar###description" translate="yes">
+            <source>Shortcut: N. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: N. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.gizmos" translate="yes">
+            <source>Gizmos</source>
+            <target state="translated">操控器</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.gizmos###description" translate="yes">
+            <source>Shortcut: Ctrl+`. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: Ctrl+`. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.overlays" translate="yes">
+            <source>Overlays</source>
+            <target state="translated">叠加层</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.overlays###description" translate="yes">
+            <source>Shortcut: Shift+Alt+Z. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: Shift+Alt+Z. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.xray" translate="yes">
+            <source>X-Ray</source>
+            <target state="translated">透视模式</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.xray###description" translate="yes">
+            <source>Shortcut: Alt+Z. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: Alt+Z. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_left" translate="yes">
+            <source>Orbit Left</source>
+            <target state="translated">向左环绕</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_left###description" translate="yes">
+            <source>Shortcut: Num4.</source>
+            <target state="translated">快捷键: Num4.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_right" translate="yes">
+            <source>Orbit Right</source>
+            <target state="translated">向右环绕</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_right###description" translate="yes">
+            <source>Shortcut: Num6.</source>
+            <target state="translated">快捷键: Num6.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_up" translate="yes">
+            <source>Orbit Up</source>
+            <target state="translated">向上环绕</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_up###description" translate="yes">
+            <source>Shortcut: Num8.</source>
+            <target state="translated">快捷键: Num8.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_down" translate="yes">
+            <source>Orbit Down</source>
+            <target state="translated">向下环绕</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_down###description" translate="yes">
+            <source>Shortcut: Num2.</source>
+            <target state="translated">快捷键: Num2.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_180" translate="yes">
+            <source>Orbit 180°</source>
+            <target state="translated">环绕 180°</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.orbit_180###description" translate="yes">
+            <source>Shortcut: Num9.</source>
+            <target state="translated">快捷键: Num9.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.roll_left" translate="yes">
+            <source>Roll Left</source>
+            <target state="translated">向左滚转</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.roll_left###description" translate="yes">
+            <source>Shortcut: Shift+Num4.</source>
+            <target state="translated">快捷键: Shift+Num4.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.roll_right" translate="yes">
+            <source>Roll Right</source>
+            <target state="translated">向右滚转</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.roll_right###description" translate="yes">
+            <source>Shortcut: Shift+Num6.</source>
+            <target state="translated">快捷键: Shift+Num6.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pan_left" translate="yes">
+            <source>Pan Left</source>
+            <target state="translated">向左平移</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pan_left###description" translate="yes">
+            <source>Shortcut: Ctrl+Num4.</source>
+            <target state="translated">快捷键: Ctrl+Num4.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pan_right" translate="yes">
+            <source>Pan Right</source>
+            <target state="translated">向右平移</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pan_right###description" translate="yes">
+            <source>Shortcut: Ctrl+Num6.</source>
+            <target state="translated">快捷键: Ctrl+Num6.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pan_up" translate="yes">
+            <source>Pan Up</source>
+            <target state="translated">向上平移</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pan_up###description" translate="yes">
+            <source>Shortcut: Ctrl+Num8.</source>
+            <target state="translated">快捷键: Ctrl+Num8.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pan_down" translate="yes">
+            <source>Pan Down</source>
+            <target state="translated">向下平移</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.pan_down###description" translate="yes">
+            <source>Shortcut: Ctrl+Num2.</source>
+            <target state="translated">快捷键: Ctrl+Num2.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.zoom_in" translate="yes">
+            <source>Zoom In</source>
+            <target state="translated">放大</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.zoom_in###description" translate="yes">
+            <source>Shortcut: Ctrl+=.</source>
+            <target state="translated">快捷键: Ctrl+=.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.zoom_out" translate="yes">
+            <source>Zoom Out</source>
+            <target state="translated">缩小</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.zoom_out###description" translate="yes">
+            <source>Shortcut: Ctrl+Minus.</source>
+            <target state="translated">快捷键: Ctrl+Minus.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.zoom_border" translate="yes">
+            <source>Zoom Border</source>
+            <target state="translated">框选缩放</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.zoom_border###description" translate="yes">
+            <source>Shortcut: Shift+B.</source>
+            <target state="translated">快捷键: Shift+B.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.clip_border" translate="yes">
+            <source>Clipping Region</source>
+            <target state="translated">裁剪区域</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.clip_border###description" translate="yes">
+            <source>Shortcut: Alt+B.</source>
+            <target state="translated">快捷键: Alt+B.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.render_border" translate="yes">
+            <source>Render Region</source>
+            <target state="translated">渲染区域</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.render_border###description" translate="yes">
+            <source>Shortcut: Ctrl+B.</source>
+            <target state="translated">快捷键: Ctrl+B.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.clear_render_border" translate="yes">
+            <source>Clear Render Region</source>
+            <target state="translated">清除渲染区域</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.clear_render_border###description" translate="yes">
+            <source>Shortcut: Ctrl+Alt+B.</source>
+            <target state="translated">快捷键: Ctrl+Alt+B.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.object_as_camera" translate="yes">
+            <source>Active Object as Camera</source>
+            <target state="translated">物体作为摄像机</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.object_as_camera###description" translate="yes">
+            <source>Shortcut: Ctrl+Num0.</source>
+            <target state="translated">快捷键: Ctrl+Num0.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.local_remove" translate="yes">
+            <source>Remove from Local View</source>
+            <target state="translated">从局部视图移除</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.local_remove###description" translate="yes">
+            <source>Shortcut: Alt+Num/.</source>
+            <target state="translated">快捷键: Alt+Num/.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.quad" translate="yes">
+            <source>Quad View</source>
+            <target state="translated">四格视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___view.quad###description" translate="yes">
+            <source>Shortcut: Ctrl+Alt+Q.</source>
+            <target state="translated">快捷键: Ctrl+Alt+Q.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___shade.pie" translate="yes">
+            <source>Shading Pie</source>
+            <target state="translated">着色饼菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___shade.pie###description" translate="yes">
+            <source>Shortcut: Z.</source>
+            <target state="translated">快捷键: Z.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___shade.toggle_wireframe" translate="yes">
+            <source>Toggle Wireframe</source>
+            <target state="translated">切换线框</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___shade.toggle_wireframe###description" translate="yes">
+            <source>Shortcut: Shift+Z.</source>
+            <target state="translated">快捷键: Shift+Z.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___shade.wireframe" translate="yes">
+            <source>Wireframe</source>
+            <target state="translated">线框</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___shade.solid" translate="yes">
+            <source>Solid</source>
+            <target state="translated">实体</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___shade.material" translate="yes">
+            <source>Material Preview</source>
+            <target state="translated">材质预览</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___shade.rendered" translate="yes">
+            <source>Rendered</source>
+            <target state="translated">渲染</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.extrude" translate="yes">
+            <source>Extrude</source>
+            <target state="translated">挤出</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.extrude###description" translate="yes">
+            <source>Shortcut: E.</source>
+            <target state="translated">快捷键: E.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.inset" translate="yes">
+            <source>Inset Faces</source>
+            <target state="translated">内插面</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.inset###description" translate="yes">
+            <source>Shortcut: I.</source>
+            <target state="translated">快捷键: I.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.bevel" translate="yes">
+            <source>Bevel</source>
+            <target state="translated">倒角</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.loopcut" translate="yes">
+            <source>Loop Cut</source>
+            <target state="translated">环切</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.loopcut###description" translate="yes">
+            <source>Shortcut: Ctrl+R.</source>
+            <target state="translated">快捷键: Ctrl+R.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.knife" translate="yes">
+            <source>Knife</source>
+            <target state="translated">切割</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.knife###description" translate="yes">
+            <source>Shortcut: K.</source>
+            <target state="translated">快捷键: K.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.fill" translate="yes">
+            <source>Fill (Make Edge/Face)</source>
+            <target state="translated">填充 (创建边/面)</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.fill###description" translate="yes">
+            <source>Shortcut: F.</source>
+            <target state="translated">快捷键: F.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.merge" translate="yes">
+            <source>Merge</source>
+            <target state="translated">合并</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.separate" translate="yes">
+            <source>Separate</source>
+            <target state="translated">分离</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.separate###description" translate="yes">
+            <source>Shortcut: P.</source>
+            <target state="translated">快捷键: P.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.split" translate="yes">
+            <source>Split</source>
+            <target state="translated">拆分</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.split###description" translate="yes">
+            <source>Shortcut: Y.</source>
+            <target state="translated">快捷键: Y.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.rip" translate="yes">
+            <source>Rip</source>
+            <target state="translated">断离</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.rip###description" translate="yes">
+            <source>Shortcut: V.</source>
+            <target state="translated">快捷键: V.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.dissolve" translate="yes">
+            <source>Dissolve</source>
+            <target state="translated">融并</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.dissolve###description" translate="yes">
+            <source>Shortcut: Ctrl+X.</source>
+            <target state="translated">快捷键: Ctrl+X.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.recalc_normals" translate="yes">
+            <source>Recalculate Normals</source>
+            <target state="translated">重新计算法线</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.recalc_normals###description" translate="yes">
+            <source>Shortcut: Shift+N.</source>
+            <target state="translated">快捷键: Shift+N.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.subdivide" translate="yes">
+            <source>Subdivide</source>
+            <target state="translated">细分</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_edges" translate="yes">
+            <source>Edge Menu</source>
+            <target state="translated">边菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_edges###description" translate="yes">
+            <source>Shortcut: Ctrl+E.</source>
+            <target state="translated">快捷键: Ctrl+E.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_faces" translate="yes">
+            <source>Face Menu</source>
+            <target state="translated">面菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_faces###description" translate="yes">
+            <source>Shortcut: Ctrl+F.</source>
+            <target state="translated">快捷键: Ctrl+F.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_vertices" translate="yes">
+            <source>Vertex Menu</source>
+            <target state="translated">顶点菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_vertices###description" translate="yes">
+            <source>Shortcut: Ctrl+V.</source>
+            <target state="translated">快捷键: Ctrl+V.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_split" translate="yes">
+            <source>Split Menu</source>
+            <target state="translated">拆分菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_split###description" translate="yes">
+            <source>Shortcut: Alt+M.</source>
+            <target state="translated">快捷键: Alt+M.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_normals" translate="yes">
+            <source>Normals Menu</source>
+            <target state="translated">法向菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_normals###description" translate="yes">
+            <source>Shortcut: Alt+N.</source>
+            <target state="translated">快捷键: Alt+N.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_extrude" translate="yes">
+            <source>Extrude Menu</source>
+            <target state="translated">挤出菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.menu_extrude###description" translate="yes">
+            <source>Shortcut: Alt+E.</source>
+            <target state="translated">快捷键: Alt+E.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_similar" translate="yes">
+            <source>Select Similar</source>
+            <target state="translated">选择相似</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.uv_unwrap_menu" translate="yes">
+            <source>UV Unwrap Menu</source>
+            <target state="translated">UV 展开菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.uv_unwrap_menu###description" translate="yes">
+            <source>Shortcut: U.</source>
+            <target state="translated">快捷键: U.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.connect_path" translate="yes">
+            <source>Connect Vertex Path</source>
+            <target state="translated">连接顶点路径</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.connect_path###description" translate="yes">
+            <source>Shortcut: J.</source>
+            <target state="translated">快捷键: J.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.vertex_slide" translate="yes">
+            <source>Vertex Slide</source>
+            <target state="translated">顶点滑移</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.vertex_slide###description" translate="yes">
+            <source>Shortcut: Shift+V.</source>
+            <target state="translated">快捷键: Shift+V.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.edge_crease" translate="yes">
+            <source>Edge Crease</source>
+            <target state="translated">边线折痕</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.edge_crease###description" translate="yes">
+            <source>Shortcut: Shift+E.</source>
+            <target state="translated">快捷键: Shift+E.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.shrink_fatten" translate="yes">
+            <source>Shrink / Fatten</source>
+            <target state="translated">缩放 / 膨胀</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.to_sphere" translate="yes">
+            <source>To Sphere</source>
+            <target state="translated">球形化</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.to_sphere###description" translate="yes">
+            <source>Shortcut: Shift+Alt+S.</source>
+            <target state="translated">快捷键: Shift+Alt+S.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.shear" translate="yes">
+            <source>Shear</source>
+            <target state="translated">切变</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.shear###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+Alt+S.</source>
+            <target state="translated">快捷键: Ctrl+Shift+Alt+S.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.bend" translate="yes">
+            <source>Bend</source>
+            <target state="translated">弯曲</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.bend###description" translate="yes">
+            <source>Shortcut: Shift+W.</source>
+            <target state="translated">快捷键: Shift+W.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.triangulate" translate="yes">
+            <source>Triangulate Faces</source>
+            <target state="translated">面三角化</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.triangulate###description" translate="yes">
+            <source>Shortcut: Ctrl+T.</source>
+            <target state="translated">快捷键: Ctrl+T.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.tris_to_quads" translate="yes">
+            <source>Tris to Quads</source>
+            <target state="translated">三角面转四边面</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.tris_to_quads###description" translate="yes">
+            <source>Shortcut: Alt+J.</source>
+            <target state="translated">快捷键: Alt+J.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.offset_edge_loops" translate="yes">
+            <source>Offset Edge Loops</source>
+            <target state="translated">偏移循环边</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.offset_edge_loops###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+R.</source>
+            <target state="translated">快捷键: Ctrl+Shift+R.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.bevel_vertices" translate="yes">
+            <source>Vertex Bevel</source>
+            <target state="translated">顶点倒角</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.bevel_vertices###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+B.</source>
+            <target state="translated">快捷键: Ctrl+Shift+B.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_mirror" translate="yes">
+            <source>Select Mirror</source>
+            <target state="translated">选择镜像</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.select_mirror###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+M.</source>
+            <target state="translated">快捷键: Ctrl+Shift+M.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.merge_distance" translate="yes">
+            <source>Merge by Distance</source>
+            <target state="translated">按间距合并</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.mark_seam" translate="yes">
+            <source>Mark Seam</source>
+            <target state="translated">标记缝合边</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.mark_sharp" translate="yes">
+            <source>Mark Sharp</source>
+            <target state="translated">标记锐边</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.flip_normals" translate="yes">
+            <source>Flip Normals</source>
+            <target state="translated">翻转法线</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.smooth_vertices" translate="yes">
+            <source>Smooth Vertices</source>
+            <target state="translated">平滑顶点</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___mesh.bridge_loops" translate="yes">
+            <source>Bridge Edge Loops</source>
+            <target state="translated">桥接循环边</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.play" translate="yes">
+            <source>Play / Pause</source>
+            <target state="translated">播放 / 暂停</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.play###description" translate="yes">
+            <source>Shortcut: Space. With the add-on the button shows the current state.</source>
+            <target state="translated">快捷键: Space. 安装插件后，按钮会显示当前状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.play_reverse" translate="yes">
+            <source>Play Reverse</source>
+            <target state="translated">倒放</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.play_reverse###description" translate="yes">
+            <source>Shortcut: Ctrl+Shift+Space.</source>
+            <target state="translated">快捷键: Ctrl+Shift+Space.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.start" translate="yes">
+            <source>Jump to Start</source>
+            <target state="translated">跳到起点</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.start###description" translate="yes">
+            <source>Shortcut: Shift+Left.</source>
+            <target state="translated">快捷键: Shift+Left.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.end" translate="yes">
+            <source>Jump to End</source>
+            <target state="translated">跳到终点</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.end###description" translate="yes">
+            <source>Shortcut: Shift+Right.</source>
+            <target state="translated">快捷键: Shift+Right.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.prev_frame" translate="yes">
+            <source>Previous Frame</source>
+            <target state="translated">上一帧</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.prev_frame###description" translate="yes">
+            <source>Shortcut: Left.</source>
+            <target state="translated">快捷键: Left.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.next_frame" translate="yes">
+            <source>Next Frame</source>
+            <target state="translated">下一帧</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.next_frame###description" translate="yes">
+            <source>Shortcut: Right.</source>
+            <target state="translated">快捷键: Right.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.prev_key" translate="yes">
+            <source>Previous Keyframe</source>
+            <target state="translated">上一关键帧</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.prev_key###description" translate="yes">
+            <source>Blender 3.6: Down, 5.0+: Up.</source>
+            <target state="translated">Blender 3.6: Down, 5.0+: Up.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.next_key" translate="yes">
+            <source>Next Keyframe</source>
+            <target state="translated">下一关键帧</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.next_key###description" translate="yes">
+            <source>Blender 3.6: Up, 5.0+: Down.</source>
+            <target state="translated">Blender 3.6: Up, 5.0+: Down.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.insert_key" translate="yes">
+            <source>Insert Keyframe</source>
+            <target state="translated">插入关键帧</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.insert_key_menu" translate="yes">
+            <source>Keyframe Menu</source>
+            <target state="translated">关键帧菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.insert_key_menu###description" translate="yes">
+            <source>Blender 3.6: I, 4.1+: K.</source>
+            <target state="translated">Blender 3.6: I, 4.1+: K.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.delete_key" translate="yes">
+            <source>Delete Keyframe</source>
+            <target state="translated">删除关键帧</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.delete_key###description" translate="yes">
+            <source>Shortcut: Alt+I.</source>
+            <target state="translated">快捷键: Alt+I.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.auto_key" translate="yes">
+            <source>Auto Keying</source>
+            <target state="translated">自动插帧</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.keying_set" translate="yes">
+            <source>Keying Set Menu</source>
+            <target state="translated">插帧集菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.keying_set###description" translate="yes">
+            <source>Blender 3.6: Ctrl+Shift+Alt+I, 4.1+: Shift+K.</source>
+            <target state="translated">Blender 3.6: Ctrl+Shift+Alt+I, 4.1+: Shift+K.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.stop" translate="yes">
+            <source>Stop Playback</source>
+            <target state="translated">停止播放</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.preview_range" translate="yes">
+            <source>Preview Range</source>
+            <target state="translated">预览范围</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.clear_preview_range" translate="yes">
+            <source>Clear Preview Range</source>
+            <target state="translated">清除预览范围</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.set_start" translate="yes">
+            <source>Set Start Frame</source>
+            <target state="translated">设置起始帧</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.set_end" translate="yes">
+            <source>Set End Frame</source>
+            <target state="translated">设置结束帧</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.marker_add" translate="yes">
+            <source>Add Marker</source>
+            <target state="translated">添加标记</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.marker_next" translate="yes">
+            <source>Next Marker</source>
+            <target state="translated">下一个标记点</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___anim.marker_prev" translate="yes">
+            <source>Previous Marker</source>
+            <target state="translated">上一个标记点</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.image" translate="yes">
+            <source>Render Image</source>
+            <target state="translated">渲染图像</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.image###description" translate="yes">
+            <source>Shortcut: F12.</source>
+            <target state="translated">快捷键: F12.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.animation" translate="yes">
+            <source>Render Animation</source>
+            <target state="translated">渲染动画</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.animation###description" translate="yes">
+            <source>Shortcut: Ctrl+F12.</source>
+            <target state="translated">快捷键: Ctrl+F12.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.view" translate="yes">
+            <source>View Render</source>
+            <target state="translated">查看渲染</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.view###description" translate="yes">
+            <source>Shortcut: F11.</source>
+            <target state="translated">快捷键: F11.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.cancel" translate="yes">
+            <source>Cancel Render</source>
+            <target state="translated">取消渲染</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.cancel###description" translate="yes">
+            <source>Shortcut: Esc.</source>
+            <target state="translated">快捷键: Esc.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.viewport_image" translate="yes">
+            <source>Viewport Render Image</source>
+            <target state="translated">视图渲染图像</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.viewport_animation" translate="yes">
+            <source>Viewport Render Animation</source>
+            <target state="translated">视图渲染动画</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___engine.eevee" translate="yes">
+            <source>EEVEE</source>
+            <target state="translated">EEVEE</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___engine.cycles" translate="yes">
+            <source>Cycles</source>
+            <target state="translated">Cycles</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___engine.workbench" translate="yes">
+            <source>Workbench</source>
+            <target state="translated">工作台</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.play" translate="yes">
+            <source>Play Rendered Animation</source>
+            <target state="translated">播放渲染动画</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___render.play###description" translate="yes">
+            <source>Shortcut: Ctrl+F11.</source>
+            <target state="translated">快捷键: Ctrl+F11.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___ws.next" translate="yes">
+            <source>Next Workspace</source>
+            <target state="translated">下一个工作区</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___ws.next###description" translate="yes">
+            <source>Shortcut: Ctrl+PageDown.</source>
+            <target state="translated">快捷键: Ctrl+PageDown.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___ws.prev" translate="yes">
+            <source>Previous Workspace</source>
+            <target state="translated">上一个工作区</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___ws.prev###description" translate="yes">
+            <source>Shortcut: Ctrl+PageUp.</source>
+            <target state="translated">快捷键: Ctrl+PageUp.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.preferences" translate="yes">
+            <source>Preferences</source>
+            <target state="translated">偏好设置</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.preferences###description" translate="yes">
+            <source>Blender 3.6: add-on only, 4.0+: Ctrl+,.</source>
+            <target state="translated">Blender 3.6: 仅插件, 4.0+: Ctrl+,.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.3d" translate="yes">
+            <source>3D Viewport</source>
+            <target state="translated">3D 视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.3d###description" translate="yes">
+            <source>Shortcut: Shift+F5.</source>
+            <target state="translated">快捷键: Shift+F5.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.node" translate="yes">
+            <source>Node Editor</source>
+            <target state="translated">节点编辑器</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.node###description" translate="yes">
+            <source>Shortcut: Shift+F3.</source>
+            <target state="translated">快捷键: Shift+F3.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.outliner" translate="yes">
+            <source>Outliner</source>
+            <target state="translated">大纲视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.outliner###description" translate="yes">
+            <source>Shortcut: Shift+F9.</source>
+            <target state="translated">快捷键: Shift+F9.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.properties" translate="yes">
+            <source>Properties</source>
+            <target state="translated">属性</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.properties###description" translate="yes">
+            <source>Shortcut: Shift+F7.</source>
+            <target state="translated">快捷键: Shift+F7.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.console" translate="yes">
+            <source>Python Console</source>
+            <target state="translated">Python 控制台</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.console###description" translate="yes">
+            <source>Shortcut: Shift+F4.</source>
+            <target state="translated">快捷键: Shift+F4.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.text" translate="yes">
+            <source>Text Editor</source>
+            <target state="translated">文本编辑器</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.text###description" translate="yes">
+            <source>Shortcut: Shift+F11.</source>
+            <target state="translated">快捷键: Shift+F11.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.dopesheet" translate="yes">
+            <source>Dope Sheet</source>
+            <target state="translated">动画摄影表</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.dopesheet###description" translate="yes">
+            <source>Shortcut: Shift+F12.</source>
+            <target state="translated">快捷键: Shift+F12.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.system_console" translate="yes">
+            <source>System Console</source>
+            <target state="translated">系统控制台</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.screenshot" translate="yes">
+            <source>Screenshot</source>
+            <target state="translated">屏幕截图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.reload_scripts" translate="yes">
+            <source>Reload Scripts</source>
+            <target state="translated">重载脚本</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.graph" translate="yes">
+            <source>Graph Editor</source>
+            <target state="translated">曲线编辑器</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.graph###description" translate="yes">
+            <source>Shortcut: Shift+F6.</source>
+            <target state="translated">快捷键: Shift+F6.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.image" translate="yes">
+            <source>Image Editor</source>
+            <target state="translated">图像编辑器</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.image###description" translate="yes">
+            <source>Shortcut: Shift+F10.</source>
+            <target state="translated">快捷键: Shift+F10.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.sequencer" translate="yes">
+            <source>Video Sequencer</source>
+            <target state="translated">视频序列编辑器</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.sequencer###description" translate="yes">
+            <source>Shortcut: Shift+F8.</source>
+            <target state="translated">快捷键: Shift+F8.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.file" translate="yes">
+            <source>File Browser</source>
+            <target state="translated">文件浏览器</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.file###description" translate="yes">
+            <source>Shortcut: Shift+F1.</source>
+            <target state="translated">快捷键: Shift+F1.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.clip" translate="yes">
+            <source>Movie Clip Editor</source>
+            <target state="translated">影片剪辑编辑器</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___editor.clip###description" translate="yes">
+            <source>Shortcut: Shift+F2.</source>
+            <target state="translated">快捷键: Shift+F2.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.batch_rename" translate="yes">
+            <source>Batch Rename</source>
+            <target state="translated">批量重命名</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.batch_rename###description" translate="yes">
+            <source>Shortcut: Ctrl+F2.</source>
+            <target state="translated">快捷键: Ctrl+F2.</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.quit" translate="yes">
+            <source>Quit Blender</source>
+            <target state="translated">退出 Blender</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand___win.quit###description" translate="yes">
+            <source>Shortcut: Ctrl+Q.</source>
+            <target state="translated">快捷键: Ctrl+Q.</target>
+          </trans-unit>
+        </group>
+        <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.OperatorCommand" translate="yes">
+          <source>Blender Operator</source>
+          <target state="translated">Blender 操作符</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.OperatorCommand###description" translate="yes">
+          <source>Runs any Blender operator by its idname (Blender: right-click a button &gt; Copy Python Command). Needs the Instant Actions add-on.</source>
+          <target state="translated">按 idname 运行任意 Blender 操作符 (Blender: 右键单击按钮 &gt; Copy Python Command)。需要 Instant Actions 插件。</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___#DynamicFolder" translate="yes">
+          <source>Dynamic Folder</source>
+          <target state="translated">动态文件夹</target>
+        </trans-unit>
+        <group id="$InstantActionsBlender___Loupedeck.InstantActionsBlenderPlugin.BlenderActionCommand" />
+      </group>
+      <group id="@adjustments" />
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.ScenesFolder" translate="yes">
+        <source>Scenes</source>
+        <target state="translated">场景</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.ScenesFolder###description" translate="yes">
+        <source>Switch the scene of the Blender window. Needs the Instant Actions add-on.</source>
+        <target state="translated">切换 Blender 窗口的场景。 需要 Instant Actions 插件。</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.CollectionsFolder" translate="yes">
+        <source>Collections</source>
+        <target state="translated">集合</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.CollectionsFolder###description" translate="yes">
+        <source>Show or hide collections in the viewport. Needs the Instant Actions add-on.</source>
+        <target state="translated">在视图中显示或隐藏集合。 需要 Instant Actions 插件。</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.CamerasFolder" translate="yes">
+        <source>Cameras</source>
+        <target state="translated">摄像机</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.CamerasFolder###description" translate="yes">
+        <source>Make a camera the active scene camera and look through it. Needs the Instant Actions add-on.</source>
+        <target state="translated">将摄像机设为场景活动摄像机并通过它观察。 需要 Instant Actions 插件。</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.WorkspacesFolder" translate="yes">
+        <source>Workspaces</source>
+        <target state="translated">工作区</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsBlender___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsBlenderPlugin.WorkspacesFolder###description" translate="yes">
+        <source>Switch the workspace (Layout, Modeling, Shading...). Needs the Instant Actions add-on.</source>
+        <target state="translated">切换工作区 (Layout、Modeling、Shading...)。 需要 Instant Actions 插件。</target>
+      </trans-unit>
+      <group id="@groups">
+        <trans-unit id="$InstantActionsBlender___GroupName___E0EBFC22C66E8F0B0004" translate="yes">
+          <source>File</source>
+          <target state="translated">文件</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___D2F519D83FC7BB110015" translate="yes">
+          <source>File (Blender add-on)</source>
+          <target state="translated">文件 (Blender 插件)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___983AFF4B81BAB75D0004" translate="yes">
+          <source>Edit</source>
+          <target state="translated">编辑</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___6F1AC65EA8190A9F0015" translate="yes">
+          <source>Edit (Blender add-on)</source>
+          <target state="translated">编辑 (Blender 插件)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___27AECE195C5E22F90005" translate="yes">
+          <source>Modes</source>
+          <target state="translated">模式</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___9DCCF431036B8B430016" translate="yes">
+          <source>Modes (Blender add-on)</source>
+          <target state="translated">模式 (Blender 插件)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___19E5A80023C16B450007" translate="yes">
+          <source>Objects</source>
+          <target state="translated">物体</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___B2DF824365EC9C370018" translate="yes">
+          <source>Objects (Blender add-on)</source>
+          <target state="translated">物体 (Blender 插件)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___AAA48CAC9D5674DD0014" translate="yes">
+          <source>Transform &amp; Snapping</source>
+          <target state="translated">变换与吸附</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___62BABA76B87F351F0025" translate="yes">
+          <source>Transform &amp; Snapping (Blender add-on)</source>
+          <target state="translated">变换与吸附 (Blender 插件)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___B7D5DC8D7233CA020004" translate="yes">
+          <source>View</source>
+          <target state="translated">视图</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___A1C89211C0F04ABF0007" translate="yes">
+          <source>Shading</source>
+          <target state="translated">着色方式</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___CA61154F00FB661D0018" translate="yes">
+          <source>Shading (Blender add-on)</source>
+          <target state="translated">着色方式 (Blender 插件)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___A4397257E5B7E5D2000C" translate="yes">
+          <source>Mesh Editing</source>
+          <target state="translated">网格编辑</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___19A6E144A14ED15A001D" translate="yes">
+          <source>Mesh Editing (Blender add-on)</source>
+          <target state="translated">网格编辑 (Blender 插件)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___0BA4734E3371D1650009" translate="yes">
+          <source>Animation</source>
+          <target state="translated">动画</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___7D95BD1B0CC02417001A" translate="yes">
+          <source>Animation (Blender add-on)</source>
+          <target state="translated">动画 (Blender 插件)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___2390E4FBD070A5E10006" translate="yes">
+          <source>Render</source>
+          <target state="translated">渲染</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___CCB8A8E9CFA3DDDB0017" translate="yes">
+          <source>Render (Blender add-on)</source>
+          <target state="translated">渲染 (Blender 插件)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___45C25E9E2FA8C6F60007" translate="yes">
+          <source>Windows</source>
+          <target state="translated">窗口</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___08C3C925F1E517F60018" translate="yes">
+          <source>Windows (Blender add-on)</source>
+          <target state="translated">窗口 (Blender 插件)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___4B9ACF7622C84CAB000F" translate="yes">
+          <source>Instant Actions</source>
+          <target state="translated">Instant Actions</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsBlender___GroupName___B222E03C377E4B05000F" translate="yes">
+          <source>Dynamic Folders</source>
+          <target state="translated">动态文件夹</target>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>
