@@ -20,6 +20,8 @@ namespace Loupedeck.InstantActionsBlenderPlugin
     //    Taken from the default keymaps of Blender 3.6 - 5.3. Used when the add-on is not installed.
     //  * Interactive: menus, pies and modal tools that follow the mouse. While Blender is in front
     //    they are started with the shortcut (natural position), otherwise through the add-on.
+    //    Not set where the same key does something else in another mode (Ctrl+B is Bevel in Edit
+    //    Mode, Alt+S is Clear Scale in Object Mode...): there the add-on goes first.
     internal sealed record CatalogAction(
         String Id,
         String Name,
@@ -71,6 +73,9 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             new CatalogAction("file.export_obj", "Export OBJ", File, "file-export", "-"),
             new CatalogAction("file.append", "Append", File, "link-plus", "-"),
 
+            new CatalogAction("file.context_menu", "File Context Menu", File, "menu-2", "F4", Interactive: true),
+            new CatalogAction("file.revert", "Revert", File, "restore", "-"),
+
             // --- Edit ---
             new CatalogAction("edit.undo", "Undo", Edit, "arrow-back-up", "Ctrl+Z"),
             new CatalogAction("edit.redo", "Redo", Edit, "arrow-forward-up", "Ctrl+Shift+Z"),
@@ -117,6 +122,21 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             new CatalogAction("add.camera", "Add Camera", Objects, "camera-plus", "-"),
             new CatalogAction("add.light", "Add Light", Objects, "bulb", "-"),
 
+            new CatalogAction("obj.select_grouped", "Select Grouped", Objects, "users-group", "Shift+G"),
+            new CatalogAction("obj.select_linked_menu", "Select Linked", Objects, "link", "Shift+L"),
+            new CatalogAction("obj.select_more", "Select More", Objects, "circle-plus", "Ctrl+NumPlus"),
+            new CatalogAction("obj.select_less", "Select Less", Objects, "circle-minus", "Ctrl+NumMinus"),
+            new CatalogAction("obj.select_parent", "Select Parent", Objects, "arrow-bar-to-up", "["),
+            new CatalogAction("obj.select_child", "Select Child", Objects, "arrow-bar-to-down", "]"),
+            new CatalogAction("obj.make_links", "Make Links", Objects, "link-plus", "Ctrl+L"),
+            new CatalogAction("obj.link_to_collection", "Link to Collection", Objects, "folder-plus", "Shift+M", Interactive: true),
+            new CatalogAction("obj.new_collection", "New Collection", Objects, "folder-plus", "Ctrl+G"),
+            new CatalogAction("obj.mirror", "Mirror", Objects, "flip-horizontal", "Ctrl+M", Interactive: true),
+            new CatalogAction("obj.subdiv_1", "Subdivision Level 1", Objects, "grid-dots", "Ctrl+1"),
+            new CatalogAction("obj.subdiv_2", "Subdivision Level 2", Objects, "grid-dots", "Ctrl+2"),
+            new CatalogAction("obj.subdiv_3", "Subdivision Level 3", Objects, "grid-dots", "Ctrl+3"),
+            new CatalogAction("obj.transfer_mode", "Transfer Mode", Objects, "transfer", "Alt+Q", Interactive: true),
+
             // --- Transform and snapping ---
             new CatalogAction("tr.move", "Move", Transform, "arrows-move", "G", Interactive: true),
             new CatalogAction("tr.rotate", "Rotate", Transform, "rotate-clockwise", "R", Interactive: true),
@@ -135,6 +155,14 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             new CatalogAction("prop.toggle", "Proportional Editing", Transform, "circle-dot", "O", StateKind.Checked),
             new CatalogAction("pivot.pie", "Pivot Point Pie", Transform, "focus-2", ".", Interactive: true),
             new CatalogAction("orient.pie", "Orientation Pie", Transform, "compass", ",", Interactive: true),
+
+            new CatalogAction("tr.affect_origins", "Affect Only Origins", Transform, "focus-2", "Ctrl+.", StateKind.Checked),
+            new CatalogAction("cursor.to_selected", "Cursor to Selected", Transform, "current-location", "-"),
+            new CatalogAction("cursor.to_origin", "Cursor to World Origin", Transform, "target", "-"),
+            new CatalogAction("tr.selection_to_cursor", "Selection to Cursor", Transform, "target-arrow", "-"),
+            new CatalogAction("prop.falloff_pie", "Proportional Falloff Pie", Transform, "chart-donut", "Shift+O", Interactive: true),
+            new CatalogAction("prop.connected", "Proportional Connected Only", Transform, "circles-relation", "Alt+O", StateKind.Checked),
+            new CatalogAction("tool.fallback_pie", "Tool Fallback Pie", Transform, "chart-pie-4", "Alt+W", Interactive: true),
 
             // --- View ---
             new CatalogAction("view.front", "Front", View, "arrow-big-up", "Num1"),
@@ -158,6 +186,27 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             new CatalogAction("view.gizmos", "Gizmos", View, "axis-x", "Ctrl+`", StateKind.Checked),
             new CatalogAction("view.overlays", "Overlays", View, "stack-2", "Shift+Alt+Z", StateKind.Checked),
             new CatalogAction("view.xray", "X-Ray", View, "box-model", "Alt+Z", StateKind.Checked),
+
+            new CatalogAction("view.orbit_left", "Orbit Left", View, "arrow-rotary-left", "Num4"),
+            new CatalogAction("view.orbit_right", "Orbit Right", View, "arrow-rotary-right", "Num6"),
+            new CatalogAction("view.orbit_up", "Orbit Up", View, "arrow-rotary-first-right", "Num8"),
+            new CatalogAction("view.orbit_down", "Orbit Down", View, "arrow-rotary-last-right", "Num2"),
+            new CatalogAction("view.orbit_180", "Orbit 180°", View, "rotate-360", "Num9"),
+            new CatalogAction("view.roll_left", "Roll Left", View, "rotate", "Shift+Num4"),
+            new CatalogAction("view.roll_right", "Roll Right", View, "rotate-clockwise-2", "Shift+Num6"),
+            new CatalogAction("view.pan_left", "Pan Left", View, "arrow-left", "Ctrl+Num4"),
+            new CatalogAction("view.pan_right", "Pan Right", View, "arrow-right", "Ctrl+Num6"),
+            new CatalogAction("view.pan_up", "Pan Up", View, "arrow-up", "Ctrl+Num8"),
+            new CatalogAction("view.pan_down", "Pan Down", View, "arrow-down", "Ctrl+Num2"),
+            new CatalogAction("view.zoom_in", "Zoom In", View, "zoom-in", "Ctrl+="),
+            new CatalogAction("view.zoom_out", "Zoom Out", View, "zoom-out", "Ctrl+Minus"),
+            new CatalogAction("view.zoom_border", "Zoom Border", View, "zoom-in-area", "Shift+B", Interactive: true),
+            new CatalogAction("view.clip_border", "Clipping Region", View, "crop", "Alt+B", Interactive: true),
+            new CatalogAction("view.render_border", "Render Region", View, "frame", "Ctrl+B"),
+            new CatalogAction("view.clear_render_border", "Clear Render Region", View, "frame-off", "Ctrl+Alt+B"),
+            new CatalogAction("view.object_as_camera", "Active Object as Camera", View, "camera-up", "Ctrl+Num0"),
+            new CatalogAction("view.local_remove", "Remove from Local View", View, "focus-auto", "Alt+Num/"),
+            new CatalogAction("view.quad", "Quad View", View, "layout-grid", "Ctrl+Alt+Q"),
 
             // --- Shading ---
             new CatalogAction("shade.pie", "Shading Pie", Shading, "chart-pie-3", "Z", Interactive: true),
@@ -183,6 +232,33 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             new CatalogAction("mesh.select_linked", "Select Linked", Mesh, "link", "Ctrl+L"),
             new CatalogAction("mesh.subdivide", "Subdivide", Mesh, "grid-3x3", "-"),
 
+            new CatalogAction("mesh.menu_edges", "Edge Menu", Mesh, "line", "Ctrl+E", Interactive: true),
+            new CatalogAction("mesh.menu_faces", "Face Menu", Mesh, "square", "Ctrl+F", Interactive: true),
+            new CatalogAction("mesh.menu_vertices", "Vertex Menu", Mesh, "point", "Ctrl+V"),
+            new CatalogAction("mesh.menu_split", "Split Menu", Mesh, "arrows-split-2", "Alt+M", Interactive: true),
+            new CatalogAction("mesh.menu_normals", "Normals Menu", Mesh, "arrows-up", "Alt+N", Interactive: true),
+            new CatalogAction("mesh.menu_extrude", "Extrude Menu", Mesh, "arrow-bar-up", "Alt+E", Interactive: true),
+            new CatalogAction("mesh.select_similar", "Select Similar", Mesh, "copy-check", "Shift+G"),
+            new CatalogAction("mesh.uv_unwrap_menu", "UV Unwrap Menu", Mesh, "map", "U", Interactive: true),
+            new CatalogAction("mesh.connect_path", "Connect Vertex Path", Mesh, "line-dashed", "J"),
+            new CatalogAction("mesh.vertex_slide", "Vertex Slide", Mesh, "arrows-horizontal", "Shift+V", Interactive: true),
+            new CatalogAction("mesh.edge_crease", "Edge Crease", Mesh, "wave-saw-tool", "Shift+E", Interactive: true),
+            new CatalogAction("mesh.shrink_fatten", "Shrink / Fatten", Mesh, "arrows-diagonal-minimize", "Alt+S"),
+            new CatalogAction("mesh.to_sphere", "To Sphere", Mesh, "sphere", "Shift+Alt+S", Interactive: true),
+            new CatalogAction("mesh.shear", "Shear", Mesh, "italic", "Ctrl+Shift+Alt+S", Interactive: true),
+            new CatalogAction("mesh.bend", "Bend", Mesh, "vector-spline", "Shift+W", Interactive: true),
+            new CatalogAction("mesh.triangulate", "Triangulate Faces", Mesh, "triangle", "Ctrl+T"),
+            new CatalogAction("mesh.tris_to_quads", "Tris to Quads", Mesh, "square-rotated", "Alt+J"),
+            new CatalogAction("mesh.offset_edge_loops", "Offset Edge Loops", Mesh, "slice", "Ctrl+Shift+R", Interactive: true),
+            new CatalogAction("mesh.bevel_vertices", "Vertex Bevel", Mesh, "border-radius", "Ctrl+Shift+B", Interactive: true),
+            new CatalogAction("mesh.select_mirror", "Select Mirror", Mesh, "flip-vertical", "Ctrl+Shift+M"),
+            new CatalogAction("mesh.merge_distance", "Merge by Distance", Mesh, "arrows-minimize", "-"),
+            new CatalogAction("mesh.mark_seam", "Mark Seam", Mesh, "needle-thread", "-"),
+            new CatalogAction("mesh.mark_sharp", "Mark Sharp", Mesh, "triangle-inverted", "-"),
+            new CatalogAction("mesh.flip_normals", "Flip Normals", Mesh, "arrows-down-up", "-"),
+            new CatalogAction("mesh.smooth_vertices", "Smooth Vertices", Mesh, "wave-sine", "-"),
+            new CatalogAction("mesh.bridge_loops", "Bridge Edge Loops", Mesh, "building-bridge", "-"),
+
             // --- Animation ---
             new CatalogAction("anim.play", "Play / Pause", Animation, "player-play", "Space", StateKind.Play),
             new CatalogAction("anim.play_reverse", "Play Reverse", Animation, "player-track-prev", "Ctrl+Shift+Space"),
@@ -197,6 +273,16 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             new CatalogAction("anim.delete_key", "Delete Keyframe", Animation, "key-off", "Alt+I", Interactive: true),
             new CatalogAction("anim.auto_key", "Auto Keying", Animation, "record-mail", "-", StateKind.Record),
 
+            new CatalogAction("anim.keying_set", "Keying Set Menu", Animation, "keyframes", "Ctrl+Shift+Alt+I;4.1=Shift+K"),
+            new CatalogAction("anim.stop", "Stop Playback", Animation, "player-stop", "-"),
+            new CatalogAction("anim.preview_range", "Preview Range", Animation, "brackets-contain", "-", StateKind.Checked),
+            new CatalogAction("anim.clear_preview_range", "Clear Preview Range", Animation, "brackets-contain-end", "-"),
+            new CatalogAction("anim.set_start", "Set Start Frame", Animation, "arrow-bar-to-left", "-"),
+            new CatalogAction("anim.set_end", "Set End Frame", Animation, "arrow-bar-to-right", "-"),
+            new CatalogAction("anim.marker_add", "Add Marker", Animation, "bookmark-plus", "-"),
+            new CatalogAction("anim.marker_next", "Next Marker", Animation, "bookmark", "-"),
+            new CatalogAction("anim.marker_prev", "Previous Marker", Animation, "bookmarks", "-"),
+
             // --- Render ---
             new CatalogAction("render.image", "Render Image", Render, "photo", "F12"),
             new CatalogAction("render.animation", "Render Animation", Render, "movie", "Ctrl+F12"),
@@ -207,6 +293,8 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             new CatalogAction("engine.eevee", "EEVEE", Render, "bolt", "-", StateKind.Checked),
             new CatalogAction("engine.cycles", "Cycles", Render, "sparkles", "-", StateKind.Checked),
             new CatalogAction("engine.workbench", "Workbench", Render, "tools", "-", StateKind.Checked),
+
+            new CatalogAction("render.play", "Play Rendered Animation", Render, "player-play", "Ctrl+F11"),
 
             // --- Windows and editors ---
             new CatalogAction("ws.next", "Next Workspace", Windows, "layout-columns", "Ctrl+PageDown"),
@@ -222,6 +310,13 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             new CatalogAction("win.system_console", "System Console", Windows, "terminal", "-"),
             new CatalogAction("win.screenshot", "Screenshot", Windows, "screenshot", "-"),
             new CatalogAction("win.reload_scripts", "Reload Scripts", Windows, "refresh", "-"),
+            new CatalogAction("editor.graph", "Graph Editor", Windows, "chart-line", "Shift+F6"),
+            new CatalogAction("editor.image", "Image Editor", Windows, "photo-edit", "Shift+F10"),
+            new CatalogAction("editor.sequencer", "Video Sequencer", Windows, "movie", "Shift+F8"),
+            new CatalogAction("editor.file", "File Browser", Windows, "folders", "Shift+F1"),
+            new CatalogAction("editor.clip", "Movie Clip Editor", Windows, "video", "Shift+F2"),
+            new CatalogAction("win.batch_rename", "Batch Rename", Windows, "forms", "Ctrl+F2", Interactive: true),
+            new CatalogAction("win.quit", "Quit Blender", Windows, "power", "Ctrl+Q", Interactive: true),
         };
 
         private static readonly Dictionary<String, CatalogAction> ById = All.ToDictionary(a => a.Id);

@@ -38,6 +38,13 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             ["Num9"] = VirtualKeyCode.NumPad9,
             ["Num."] = VirtualKeyCode.Decimal,
             ["Num/"] = VirtualKeyCode.Divide,
+            ["NumPlus"] = VirtualKeyCode.Add,
+            ["NumMinus"] = VirtualKeyCode.Subtract,
+            ["["] = VirtualKeyCode.Oem4,
+            ["]"] = VirtualKeyCode.Oem6,
+            ["/"] = VirtualKeyCode.Oem2,
+            ["="] = VirtualKeyCode.Equals,
+            ["Minus"] = VirtualKeyCode.Minus, // "-" alone means "no shortcut"
         };
 
         // Picks the shortcut of a spec for a Blender version (null = none).

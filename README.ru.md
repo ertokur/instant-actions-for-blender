@@ -92,7 +92,7 @@ logiplugintool install ..\InstantActionsBlender.lplug4
 3. **All Actions → Installed Plugins → Instant Actions for Blender** → перетащите действия на кольцо.
 
 ## Стандартные действия
-Около 145 действий в 11 группах: **File** (Save, Save As, Save Incremental, Open, Open Recent, New, импорт/экспорт FBX,
+Около 230 действий в 11 группах, например: **File** (Save, Save As, Save Incremental, Open, Open Recent, New, импорт/экспорт FBX,
 glTF и OBJ, Append), **Edit** (Undo, Redo, Undo History, Repeat Last, Adjust Last Operation, Search, Quick Favorites,
 Rename), **Modes** (Object/Edit, круговое меню режимов, Object/Edit/Sculpt/Weight Paint/Texture Paint, выделение
 вершин/рёбер/граней), **Objects** (выделить всё/снять/инвертировать, инструмент Select Box, Duplicate, Duplicate Linked,
@@ -110,7 +110,21 @@ Python Console/Text Editor/Dope Sheet, системная консоль, скр
 
 Сочетания по умолчанию взяты из стандартных раскладок Blender 3.6 – 5.3; плагин выбирает их по версии запущенного
 Blender (например, Insert Keyframe до 4.1 — `I` с меню, с 4.1 — `I` сразу и `K` для меню, а стрелки следующего/
-предыдущего ключа в 5.0 поменялись местами). У каждого действия своя иконка ([Tabler Icons](https://tabler.io/icons), MIT).
+предыдущего ключа в 5.0 поменялись местами). У каждого действия своя иконка ([Tabler Icons](https://tabler.io/icons), MIT);
+Options+ раскрашивает иконки под свою светлую или тёмную тему, плагин добавляет только цвета состояний.
+
+Ещё: выделение (Select Grouped/Linked/More/Less, родитель/потомок), Make Links, Link to Collection, Mirror, уровни
+Subdivision 1–3, Transfer Mode, Affect Only Origins, привязка 3D-курсора, круговое меню спада пропорционального
+редактирования, меню меша (Edge, Face, Vertex, Split, Normals, Extrude, Select Similar, UV Unwrap), Vertex Slide,
+Edge Crease, Shrink/Fatten, To Sphere, Shear, Bend, Triangulate, Tris to Quads, Offset Edge Loops, Vertex Bevel,
+Merge by Distance, швы и острые рёбра, Flip Normals, Bridge Edge Loops, вращение/наклон/сдвиг вида с цифровой
+клавиатуры и масштаб, области масштаба/отсечения/рендера, Quad View, меню Keying Set, диапазон предпросмотра,
+начальный/конечный кадр, маркеры, Play Rendered Animation, другие редакторы, Batch Rename, Revert и Quit.
+
+Действия, у которых нет сочетания клавиш ни в одной версии Blender, вынесены в отдельные группы «(Blender add-on)».
+Если нажатое действие не может выполниться (нет аддона и нет сочетания или оно недоступно в текущем режиме),
+появляется уведомление Windows. Там, где та же клавиша в другом режиме делает другое (`Ctrl+B` — Bevel в Edit Mode),
+действие сначала выполняется через аддон.
 
 С аддоном:
 * **Живое состояние на кнопках** — режим, режим выделения, активный инструмент, привязка, пропорциональное

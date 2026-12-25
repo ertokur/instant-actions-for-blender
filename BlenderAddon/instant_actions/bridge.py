@@ -301,6 +301,9 @@ def _handle(request):
     return {"ok": False, "error": "unknown command"}
 
 
+_reply_lock = threading.Lock()
+
+
 def pump():
     """Executes queued requests on the main thread. Registered as a bpy.app.timers function."""
     deadline = time.monotonic() + 0.02
@@ -309,6 +312,10 @@ def pump():
             request, reply = _requests.get_nowait()
         except queue.Empty:
             break
+        with _reply_lock:
+            if reply["abandoned"]:
+                continue  # the client gave up waiting (and may have sent the shortcut instead)
+            reply["started"] = True
         try:
             reply["response"] = _handle(request)
         except Exception as ex:
@@ -345,12 +352,17 @@ def _connection(conn):
             if not hmac.compare_digest(str(request.get("token", "")), _state["token"]):
                 response = {"ok": False, "error": "bad token"}
             else:
-                reply = {"done": threading.Event(), "response": None}
+                reply = {"done": threading.Event(), "response": None, "started": False, "abandoned": False}
                 _requests.put((request, reply))
                 if reply["done"].wait(REQUEST_TIMEOUT):
                     response = reply["response"]
                 else:
-                    response = {"ok": False, "error": "busy"}
+                    with _reply_lock:
+                        started = reply["started"]
+                        reply["abandoned"] = not started
+                    # Started: a slow action (a heavy modifier, say) is still running, so do not let the
+                    # client run it a second time. Not started: Blender is blocked; it is dropped.
+                    response = {"ok": True, "executed": True, "slow": True} if started else {"ok": False, "error": "busy"}
             conn.sendall((json.dumps(response) + "\n").encode("utf-8"))
         except (OSError, ValueError):
             pass

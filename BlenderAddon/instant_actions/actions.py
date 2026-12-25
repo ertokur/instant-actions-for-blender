@@ -7,6 +7,7 @@ answered with "unknown", and the Logi plugin then sends the default keyboard sho
 """
 
 import ast
+import math
 import os
 import re
 
@@ -245,6 +246,50 @@ def add_menu():
 
 # --------------------------------------------------------------------------- the catalog
 
+def link_to_collection():
+    if hasattr(bpy.types, "OBJECT_MT_link_to_collection"):
+        return menu("OBJECT_MT_link_to_collection")  # Blender 5.0+
+    return call("object.link_to_collection", "view3d", invoke=True)
+
+
+def orbit(idname, **props):
+    """view_orbit/view_roll are cancelled in camera view; the keys leave camera view first, so do the same."""
+    space = space3d()
+    rv3d = space.region_3d if space else None
+    if rv3d is not None and rv3d.view_perspective == "CAMERA" and not space.lock_camera:
+        rv3d.view_perspective = "PERSP"
+    return call(idname, "view3d", **props)
+
+
+def subdivision(level):
+    return call("object.subdivision_set", "view3d", level=level, relative=False)
+
+
+def clear_preview_range():
+    scene = bpy.context.scene
+    scene.use_preview_range = False
+    scene.frame_preview_start, scene.frame_preview_end = scene.frame_start, scene.frame_end
+    return True
+
+
+def set_frame_bound(start):
+    scene = bpy.context.scene
+    frame = scene.frame_current
+    if start:
+        scene.frame_start = frame
+        scene.frame_end = max(scene.frame_end, frame)
+    else:
+        scene.frame_end = frame
+        scene.frame_start = min(scene.frame_start, frame)
+    return True
+
+
+def add_marker():
+    scene = bpy.context.scene
+    scene.timeline_markers.new("F_%02d" % scene.frame_current, frame=scene.frame_current)
+    return True
+
+
 V = "view3d"
 W = "window"
 
@@ -408,6 +453,89 @@ ACTIONS = {
     "win.system_console": lambda: call("wm.console_toggle", W),
     "win.screenshot": lambda: call("screen.screenshot", W, invoke=True),
     "win.reload_scripts": reload_scripts,
+
+    # 2026-12-25 batch
+    "obj.select_grouped": lambda: call("object.select_grouped", V, invoke=True),
+    "obj.select_linked_menu": lambda: call("object.select_linked", V, invoke=True),
+    "obj.select_more": lambda: by_mode("object.select_more", "mesh.select_more")(),
+    "obj.select_less": lambda: by_mode("object.select_less", "mesh.select_less")(),
+    "obj.select_parent": lambda: call("object.select_hierarchy", V, direction="PARENT", extend=False),
+    "obj.select_child": lambda: call("object.select_hierarchy", V, direction="CHILD", extend=False),
+    "obj.make_links": lambda: menu("VIEW3D_MT_make_links"),
+    "obj.link_to_collection": lambda: link_to_collection(),
+    "obj.new_collection": lambda: call("collection.create", V),
+    "obj.mirror": lambda: call("transform.mirror", V, invoke=True),
+    "obj.subdiv_1": lambda: subdivision(1),
+    "obj.subdiv_2": lambda: subdivision(2),
+    "obj.subdiv_3": lambda: subdivision(3),
+    "obj.transfer_mode": lambda: call("object.transfer_mode", V, invoke=True),
+    "tr.affect_origins": lambda: toggle(tool_settings(), "use_transform_data_origin"),
+    "cursor.to_selected": lambda: call("view3d.snap_cursor_to_selected", V),
+    "cursor.to_origin": lambda: call("view3d.snap_cursor_to_center", V),
+    "tr.selection_to_cursor": lambda: call("view3d.snap_selected_to_cursor", V, use_offset=False),
+    "prop.falloff_pie": lambda: pie("VIEW3D_MT_proportional_editing_falloff_pie"),
+    "prop.connected": lambda: toggle(tool_settings(), "use_proportional_connected"),
+    "tool.fallback_pie": lambda: call("wm.toolbar_fallback_pie", V, invoke=True),
+    "mesh.menu_edges": lambda: menu("VIEW3D_MT_edit_mesh_edges"),
+    "mesh.menu_faces": lambda: menu("VIEW3D_MT_edit_mesh_faces"),
+    "mesh.menu_vertices": lambda: menu("VIEW3D_MT_edit_mesh_vertices"),
+    "mesh.menu_split": lambda: menu("VIEW3D_MT_edit_mesh_split"),
+    "mesh.menu_normals": lambda: menu("VIEW3D_MT_edit_mesh_normals"),
+    "mesh.menu_extrude": lambda: menu("VIEW3D_MT_edit_mesh_extrude"),
+    "mesh.select_similar": lambda: menu("VIEW3D_MT_edit_mesh_select_similar"),
+    "mesh.uv_unwrap_menu": lambda: menu("VIEW3D_MT_uv_map"),
+    "mesh.connect_path": lambda: call("mesh.vert_connect_path", V),
+    "mesh.vertex_slide": lambda: call("transform.vert_slide", V, invoke=True),
+    "mesh.edge_crease": lambda: call("transform.edge_crease", V, invoke=True),
+    "mesh.shrink_fatten": lambda: call("transform.shrink_fatten", V, invoke=True),
+    "mesh.to_sphere": lambda: call("transform.tosphere", V, invoke=True),
+    "mesh.shear": lambda: call("transform.shear", V, invoke=True),
+    "mesh.bend": lambda: call("transform.bend", V, invoke=True),
+    "mesh.triangulate": lambda: call("mesh.quads_convert_to_tris", V, quad_method="BEAUTY", ngon_method="BEAUTY"),
+    "mesh.tris_to_quads": lambda: call("mesh.tris_convert_to_quads", V),
+    "mesh.offset_edge_loops": lambda: call("mesh.offset_edge_loops_slide", V, invoke=True),
+    "mesh.bevel_vertices": lambda: call("mesh.bevel", V, invoke=True, affect="VERTICES"),
+    "mesh.select_mirror": lambda: call("mesh.select_mirror", V),
+    "mesh.merge_distance": lambda: call("mesh.remove_doubles", V),
+    "mesh.mark_seam": lambda: call("mesh.mark_seam", V, clear=False),
+    "mesh.mark_sharp": lambda: call("mesh.mark_sharp", V),
+    "mesh.flip_normals": lambda: call("mesh.flip_normals", V),
+    "mesh.smooth_vertices": lambda: call("mesh.vertices_smooth", V),
+    "mesh.bridge_loops": lambda: call("mesh.bridge_edge_loops", V),
+    "view.orbit_left": lambda: orbit("view3d.view_orbit", type="ORBITLEFT"),
+    "view.orbit_right": lambda: orbit("view3d.view_orbit", type="ORBITRIGHT"),
+    "view.orbit_up": lambda: orbit("view3d.view_orbit", type="ORBITUP"),
+    "view.orbit_down": lambda: orbit("view3d.view_orbit", type="ORBITDOWN"),
+    "view.orbit_180": lambda: orbit("view3d.view_orbit", type="ORBITRIGHT", angle=math.pi),
+    "view.roll_left": lambda: orbit("view3d.view_roll", type="LEFT"),
+    "view.roll_right": lambda: orbit("view3d.view_roll", type="RIGHT"),
+    "view.pan_left": lambda: call("view3d.view_pan", V, type="PANLEFT"),
+    "view.pan_right": lambda: call("view3d.view_pan", V, type="PANRIGHT"),
+    "view.pan_up": lambda: call("view3d.view_pan", V, type="PANUP"),
+    "view.pan_down": lambda: call("view3d.view_pan", V, type="PANDOWN"),
+    "view.zoom_in": lambda: call("view3d.zoom", V, delta=1),
+    "view.zoom_out": lambda: call("view3d.zoom", V, delta=-1),
+    "view.zoom_border": lambda: call("view3d.zoom_border", V, invoke=True),
+    "view.clip_border": lambda: call("view3d.clip_border", V, invoke=True),
+    "view.render_border": lambda: call("view3d.render_border", V, invoke=True),
+    "view.clear_render_border": lambda: call("view3d.clear_render_border", V),
+    "view.object_as_camera": lambda: call("view3d.object_as_camera", V),
+    "view.local_remove": lambda: call("view3d.localview_remove_from", V),
+    "view.quad": lambda: call("screen.region_quadview", V),
+    "anim.keying_set": lambda: call("anim.keying_set_active_set", V, invoke=True),
+    "anim.stop": lambda: call("screen.animation_cancel", W, restore_frame=True),
+    "anim.preview_range": lambda: toggle(bpy.context.scene, "use_preview_range"),
+    "anim.clear_preview_range": lambda: clear_preview_range(),
+    "anim.set_start": lambda: set_frame_bound(start=True),
+    "anim.set_end": lambda: set_frame_bound(start=False),
+    "anim.marker_add": lambda: add_marker(),
+    "anim.marker_next": lambda: call("screen.marker_jump", W, next=True),
+    "anim.marker_prev": lambda: call("screen.marker_jump", W, next=False),
+    "render.play": lambda: call("render.play_rendered_anim", W),
+    "win.batch_rename": lambda: call("wm.batch_rename", W, invoke=True),
+    "file.context_menu": lambda: menu("TOPBAR_MT_file_context_menu", W),
+    "file.revert": lambda: call("wm.revert_mainfile", W, invoke=True),
+    "win.quit": lambda: call("wm.quit_blender", W, invoke=True),
 }
 
 
@@ -485,6 +613,12 @@ def checked_ids():
 
         if ts.use_snap:
             add("snap.toggle")
+        if ts.use_transform_data_origin:
+            add("tr.affect_origins")
+        if ts.use_proportional_connected:
+            add("prop.connected")
+        if scene.use_preview_range:
+            add("anim.preview_range")
         if (ts.use_proportional_edit_objects if current == "OBJECT" else ts.use_proportional_edit):
             add("prop.toggle")
         if ts.use_keyframe_insert_auto:

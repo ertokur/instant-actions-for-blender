@@ -92,7 +92,7 @@ logiplugintool install ..\InstantActionsBlender.lplug4
 3. **All Actions → Installed Plugins → Instant Actions for Blender** → drag actions onto the ring.
 
 ## Standard actions
-About 145 actions in 11 groups: **File** (Save, Save As, Save Incremental, Open, Open Recent, New, Import/Export FBX,
+About 230 actions in 11 groups, for example: **File** (Save, Save As, Save Incremental, Open, Open Recent, New, Import/Export FBX,
 glTF and OBJ, Append), **Edit** (Undo, Redo, Undo History, Repeat Last, Adjust Last Operation, Search, Quick Favorites,
 Rename), **Modes** (Object/Edit, Mode Pie, Object/Edit/Sculpt/Weight Paint/Texture Paint, vertex/edge/face select),
 **Objects** (select all/none/invert, Select Box tool, Duplicate, Duplicate Linked, Delete, hide/reveal, Join, parenting,
@@ -109,7 +109,20 @@ System Console, Screenshot, Reload Scripts).
 
 The default shortcuts come from the default keymaps of Blender 3.6 – 5.3; the plugin picks them by the version of the
 running Blender (for example Insert Keyframe is `I` with a menu before 4.1, `I` directly and `K` for the menu from 4.1,
-and the next/previous keyframe arrows swapped in 5.0). Each action has its own icon ([Tabler Icons](https://tabler.io/icons), MIT).
+and the next/previous keyframe arrows swapped in 5.0). Each action has its own icon ([Tabler Icons](https://tabler.io/icons), MIT);
+Options+ colours the icons for its light or dark theme, the plugin only adds state colours.
+
+Also: selection (Select Grouped/Linked/More/Less, parent/child), Make Links, Link to Collection, Mirror, Subdivision
+levels 1–3, Transfer Mode, Affect Only Origins, 3D cursor snapping, proportional falloff pie, mesh menus (Edge, Face,
+Vertex, Split, Normals, Extrude, Select Similar, UV Unwrap), Vertex Slide, Edge Crease, Shrink/Fatten, To Sphere, Shear,
+Bend, Triangulate, Tris to Quads, Offset Edge Loops, Vertex Bevel, Merge by Distance, seams and sharp edges, Flip Normals,
+Bridge Edge Loops, numpad orbit/roll/pan and zoom, zoom/clipping/render regions, Quad View, Keying Set menu, preview
+range, start/end frame, markers, Play Rendered Animation, more editors, Batch Rename, Revert and Quit.
+
+Actions that have no default shortcut in any Blender version are listed in separate "(Blender add-on)" groups.
+Pressing an action that cannot run (no add-on and no shortcut, or not available in the current mode) shows a Windows
+notification. Where the same key does something else in another mode (`Ctrl+B` is Bevel in Edit Mode), the add-on
+runs the action first.
 
 With the add-on:
 * **Live state on the buttons** — mode, selection mode, active tool, snapping, proportional editing, perspective/ortho,
