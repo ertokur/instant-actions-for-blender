@@ -11,9 +11,9 @@ pluginFileName: InstantActionsBlenderPlugin.dll
 
 version: 1.0.0
 
-author: pault
+author: Erbol Tokur
 
-copyright: Copyright (c) 2026 pault. MIT License.
+copyright: Copyright (c) 2026 Erbol Tokur. MIT License.
 
 pluginFolderWin: bin
 

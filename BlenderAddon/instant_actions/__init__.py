@@ -11,7 +11,7 @@ Works as a legacy add-on (Blender 3.6+, bl_info) and as an extension (Blender 4.
 
 bl_info = {
     "name": "Instant Actions",
-    "author": "pault",
+    "author": "Erbol Tokur",
     "version": (1, 0, 0),
     "blender": (3, 6, 0),
     "location": "Logitech Actions Ring (Logi Options+)",

@@ -8,11 +8,13 @@ namespace Loupedeck.InstantActionsBlenderPlugin
     // Draws a Tabler outline icon (embedded in the assembly, MIT licence) in a given colour.
     internal static class IconRenderer
     {
-        public const String Normal = "#E8EAED";
+        // The colour of the standard Logi Options+ symbols. Such icons stay vector images, so that
+        // Options+ can recolour them for its light and dark themes.
+        public const String Normal = "#E2E2E2";
         public const String Active = "#3DA9FC";
         public const String Warning = "#FFB020";
         public const String Danger = "#FF5C5C";
-        public const String Dim = "#6B7078";
+        public const String Dim = "#8A9099";
 
         private static readonly Assembly Assembly = typeof(IconRenderer).Assembly;
         private static readonly ConcurrentDictionary<String, String> Svgs = new ConcurrentDictionary<String, String>();
@@ -24,27 +26,27 @@ namespace Loupedeck.InstantActionsBlenderPlugin
 
         private static BitmapImage Draw(String icon, String color, PluginImageSize size)
         {
-            var px = size switch
-            {
-                PluginImageSize.Width60 => 60,
-                PluginImageSize.Width116 => 116,
-                PluginImageSize.Width90 => 90,
-                _ => 80,
-            };
-            var glyphPx = (Int32)(px * 0.64);
-
-            var svg = (LoadSvg(icon) ?? LoadSvg("point") ?? "")
-                .Replace("stroke=\"currentColor\"", $"stroke=\"{color}\"")
-                .Replace("width=\"24\"", $"width=\"{glyphPx}\"")
-                .Replace("height=\"24\"", $"height=\"{glyphPx}\"");
-
             try
             {
-                var glyph = BitmapImage.FromSvg(svg);
+                if (color == Normal)
+                {
+                    var symbol = LoadSvg(icon) ?? LoadSvg("point") ?? "";
+                    return BitmapImage.FromSvg(symbol.Replace("stroke=\"currentColor\"", $"stroke=\"{Normal}\""));
+                }
+
                 using var builder = new BitmapBuilder(size);
                 builder.Clear(BitmapColor.Transparent);
-                var offset = (builder.Width - glyphPx) / 2;
-                builder.DrawImage(glyph, offset, offset);
+
+                var glyphPx = (Int32)(builder.Width * 0.64);
+                var svg = (LoadSvg(icon) ?? LoadSvg("point") ?? "")
+                    .Replace("stroke=\"currentColor\"", $"stroke=\"{color}\"")
+                    .Replace("width=\"24\"", $"width=\"{glyphPx}\"")
+                    .Replace("height=\"24\"", $"height=\"{glyphPx}\"");
+
+                // FromSvg returns a vector image, which BitmapBuilder cannot draw: rasterize it first.
+                using var vector = BitmapImage.FromSvg(svg);
+                using var glyph = BitmapImage.FromBase64String(vector.ToBitmapBase64String(glyphPx));
+                builder.DrawImage(glyph, (builder.Width - glyph.Width) / 2, (builder.Height - glyph.Height) / 2);
                 return builder.ToImage();
             }
             catch (Exception ex)

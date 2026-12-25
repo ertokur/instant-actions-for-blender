@@ -33,6 +33,11 @@ namespace Loupedeck.InstantActionsBlenderPlugin
         public String ShortcutFor(BlenderVersion version) => Shortcut.ForVersion(this.Keys, version);
 
         public Boolean NeedsAddon(BlenderVersion version) => this.AddonOnly || this.ShortcutFor(version) == null;
+
+        // Actions without a default shortcut in any Blender version are listed apart from the others.
+        public Boolean AddonOnlyEverywhere => this.AddonOnly || this.Keys.Split(';').All(k => (k.Contains('=') ? k[(k.IndexOf('=') + 1)..] : k) == "-");
+
+        public String DisplayGroup => this.AddonOnlyEverywhere ? $"{this.Group} (Blender add-on)" : this.Group;
     }
 
     internal static class BlenderCatalog

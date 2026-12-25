@@ -14,7 +14,10 @@ namespace Loupedeck.InstantActionsBlenderPlugin
     // open at the mouse cursor like a key press would.
     public class BlenderActionCommand : PluginDynamicCommand
     {
+        private static readonly TimeSpan HintInterval = TimeSpan.FromSeconds(5);
+
         private BlenderVersion _version = BlenderVersion.Default;
+        private DateTime _lastHint = DateTime.MinValue;
 
         public BlenderActionCommand()
             : base()
@@ -24,7 +27,7 @@ namespace Loupedeck.InstantActionsBlenderPlugin
 
             foreach (var action in BlenderCatalog.All)
             {
-                var parameter = this.AddParameter(action.Id, action.Name, action.Group);
+                var parameter = this.AddParameter(action.Id, action.Name, action.DisplayGroup);
                 parameter.Description = Describe(action);
             }
         }
@@ -104,7 +107,11 @@ namespace Loupedeck.InstantActionsBlenderPlugin
                 color = IconRenderer.Dim;
             }
 
-            return IconRenderer.Render(icon, color, imageSize) ?? base.GetCommandImage(actionParameter, imageSize);
+            // Without a state to show, Options+ draws the symbol from package/actionsymbols itself,
+            // in the colours of its current theme, like the standard actions.
+            return color == IconRenderer.Normal
+                ? base.GetCommandImage(actionParameter, imageSize)
+                : IconRenderer.Render(icon, color, imageSize) ?? base.GetCommandImage(actionParameter, imageSize);
         }
 
         private async Task RunAsync(CatalogAction action)
@@ -117,7 +124,13 @@ namespace Loupedeck.InstantActionsBlenderPlugin
                     return;
                 }
 
-                this._version = bridge.CurrentBlenderVersion();
+                var version = bridge.CurrentBlenderVersion();
+                if (!version.Equals(this._version))
+                {
+                    this._version = version;
+                    this.ActionImageChanged(); // shortcuts (and so the grey icons) differ between versions
+                }
+
                 var shortcut = action.ShortcutFor(this._version);
                 var inFront = bridge.IsBlenderInFront();
 
@@ -140,6 +153,10 @@ namespace Loupedeck.InstantActionsBlenderPlugin
                 {
                     this.SendShortcut(action, shortcut);
                 }
+                else
+                {
+                    this.ShowHint(action);
+                }
             }
             catch (Exception ex)
             {
@@ -151,7 +168,8 @@ namespace Loupedeck.InstantActionsBlenderPlugin
         {
             if (shortcut == null)
             {
-                PluginLog.Warning($"'{action.Name}' has no default shortcut in Blender {this._version}; install the Instant Actions add-on to use it.");
+                PluginLog.Info($"'{action.Name}' has no default shortcut in Blender {this._version} and did not run through the add-on.");
+                this.ShowHint(action);
                 return;
             }
 
@@ -163,6 +181,22 @@ namespace Loupedeck.InstantActionsBlenderPlugin
 
             PluginLog.Verbose($"Sending {shortcut} for '{action.Id}' (Blender {this._version})");
             this.Plugin.ClientApplication.SendKeyboardShortcut(key, modifiers);
+        }
+
+        // Tells the user why nothing happened (a Windows notification).
+        private void ShowHint(CatalogAction action)
+        {
+            var now = DateTime.UtcNow;
+            if (now - this._lastHint < HintInterval)
+            {
+                return;
+            }
+
+            this._lastHint = now;
+            var text = this.Bridge?.Status.Connected == true
+                ? "This action is not available in Blender right now (for example in this mode or editor)."
+                : "Install the Instant Actions add-on in Blender to use this action.";
+            this.NativeApi?.GetNativeGui()?.ShowBalloonTip(action.Name, text, BalloonTipIcon.Info);
         }
 
         private void OnStatusChanged()
