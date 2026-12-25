@@ -163,5 +163,6 @@ The add-on is GPL-3.0-or-later because Blender add-ons use Blender's GPL Python 
 
 ## Trademarks
 This is an independent project, not affiliated with or endorsed by the Blender Foundation or Logitech.
-Blender is a registered trademark of the Blender Foundation. Logitech, Logi, MX, Options+ and Actions Ring are
+Blender and the Blender logo are trademarks of the Blender Foundation; the logo is used unmodified in the plugin icon
+to show that the plugin works with Blender. This project is not affiliated with or endorsed by the Blender Foundation. Logitech, Logi, MX, Options+ and Actions Ring are
 trademarks of Logitech.

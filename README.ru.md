@@ -165,5 +165,6 @@ BlenderAddon/instant_actions/   аддон / extension Blender (Python, Blender 
 
 ## Товарные знаки
 Это независимый проект, не связанный с Blender Foundation и Logitech и не одобренный ими.
-Blender — зарегистрированный товарный знак Blender Foundation. Logitech, Logi, MX, Options+ и Actions Ring — товарные
+Blender и логотип Blender — товарные знаки Blender Foundation; логотип без изменений используется в иконке плагина,
+чтобы показать, что плагин работает с Blender. Проект не связан с Blender Foundation и не одобрен ею. Logitech, Logi, MX, Options+ и Actions Ring — товарные
 знаки Logitech.
