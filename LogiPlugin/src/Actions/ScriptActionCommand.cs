@@ -78,7 +78,7 @@ namespace Loupedeck.InstantActionsBlenderPlugin
                 this.RemoveAllParameters();
                 foreach (var action in bridge.GetActions())
                 {
-                    this.AddParameter(action.Id, action.Name, String.IsNullOrEmpty(action.Group) ? "Scripts" : action.Group);
+                    this.AddParameter(action.Id, action.Name, String.IsNullOrEmpty(action.Group) ? this.Plugin.Localize("Scripts") : action.Group);
                 }
 
                 this.ParametersChanged();

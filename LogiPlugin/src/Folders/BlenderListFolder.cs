@@ -40,6 +40,7 @@ namespace Loupedeck.InstantActionsBlenderPlugin
                 bridge.FoldersChanged += this.OnFoldersChanged;
             }
 
+            this.Plugin.Localization.LanguageChanged += this.OnLanguageChanged;
             this.Rebuild();
             return true;
         }
@@ -52,12 +53,13 @@ namespace Loupedeck.InstantActionsBlenderPlugin
                 bridge.FoldersChanged -= this.OnFoldersChanged;
             }
 
+            this.Plugin.Localization.LanguageChanged -= this.OnLanguageChanged;
             return true;
         }
 
         public override PluginDynamicFolderNavigation GetNavigationArea(DeviceType deviceType) => PluginDynamicFolderNavigation.ButtonArea;
 
-        public override String GetButtonDisplayName(PluginImageSize imageSize) => this.DisplayName;
+        public override String GetButtonDisplayName(PluginImageSize imageSize) => this.Plugin.Localize(this.DisplayName);
 
         public override BitmapImage GetButtonImage(PluginImageSize imageSize) => IconRenderer.Render(this.Icon, IconRenderer.Normal, imageSize);
 
@@ -73,7 +75,7 @@ namespace Loupedeck.InstantActionsBlenderPlugin
                 return item.Name;
             }
 
-            return this.Bridge?.Status.Connected == true ? "Nothing here" : "Add-on needed";
+            return this.Plugin.Localize(this.Bridge?.Status.Connected == true ? "Nothing here" : "Add-on needed");
         }
 
         public override BitmapImage GetCommandImage(String actionParameter, PluginImageSize imageSize)
@@ -95,6 +97,8 @@ namespace Loupedeck.InstantActionsBlenderPlugin
                 _ = this.Bridge?.TryRunFolderItemAsync(this.ItemKind, item.Name);
             }
         }
+
+        private void OnLanguageChanged(Object sender, LanguageChangedEventArgs e) => this.OnFoldersChanged();
 
         private void OnFoldersChanged()
         {

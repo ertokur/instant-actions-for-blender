@@ -43,6 +43,7 @@ namespace Loupedeck.InstantActionsBlenderPlugin
                 this._version = bridge.CurrentBlenderVersion();
             }
 
+            this.Plugin.Localization.LanguageChanged += this.OnLanguageChanged;
             return true;
         }
 
@@ -54,6 +55,7 @@ namespace Loupedeck.InstantActionsBlenderPlugin
                 bridge.StatusChanged -= this.OnStatusChanged;
             }
 
+            this.Plugin.Localization.LanguageChanged -= this.OnLanguageChanged;
             return true;
         }
 
@@ -72,7 +74,7 @@ namespace Loupedeck.InstantActionsBlenderPlugin
                 return actionParameter;
             }
 
-            return action.State == StateKind.Play && this.Bridge?.Status.IsChecked(action.Id) == true ? "Pause" : action.Name;
+            return action.State == StateKind.Play && this.Bridge?.Status.IsChecked(action.Id) == true ? this.Plugin.Localize("Pause") : this.Plugin.Localize(action.Name);
         }
 
         protected override BitmapImage GetCommandImage(String actionParameter, PluginImageSize imageSize)
@@ -196,8 +198,10 @@ namespace Loupedeck.InstantActionsBlenderPlugin
             var text = this.Bridge?.Status.Connected == true
                 ? "This action is not available in Blender right now (for example in this mode or editor)."
                 : "Install the Instant Actions add-on in Blender to use this action.";
-            this.NativeApi?.GetNativeGui()?.ShowBalloonTip(action.Name, text, BalloonTipIcon.Info);
+            this.NativeApi?.GetNativeGui()?.ShowBalloonTip(this.Plugin.Localize(action.Name), this.Plugin.Localize(text), BalloonTipIcon.Info);
         }
+
+        private void OnLanguageChanged(Object sender, LanguageChangedEventArgs e) => this.ActionImageChanged();
 
         private void OnStatusChanged()
         {

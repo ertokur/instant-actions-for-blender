@@ -1,0 +1,288 @@
+en	ru	de	fr	es	pt	ja	ko	zh
+3D Viewport	3D-вьюпорт	3D-Ansicht	Vue 3D	Vista 3D	Janela 3D	3Dビューポート	3D 뷰포트	3D 视图
+Active Object as Camera	Объект как камера	Objekt als Kamera	Objet comme caméra	Objeto como cámara	Objeto como câmera	オブジェクトをカメラに	오브젝트를 카메라로	物体作为摄像机
+Add Camera	Добавить камеру	Kamera hinzufügen	Ajouter une caméra	Agregar cámara	Adicionar câmera	カメラを追加	카메라 추가	添加摄像机
+Add Cube	Добавить куб	Würfel hinzufügen	Ajouter un cube	Agregar cubo	Adicionar cubo	立方体を追加	큐브 추가	添加立方体
+Add Light	Добавить свет	Licht hinzufügen	Ajouter une lumière	Agregar luz	Adicionar luz	ライトを追加	라이트 추가	添加灯光
+Add Marker	Добавить маркер	Marker hinzufügen	Ajouter un marqueur	Agregar marcador	Adicionar marcador	マーカーを追加	마커 추가	添加标记
+Add Menu	Меню Add	Menü Hinzufügen	Menu Ajouter	Menú Agregar	Menu Adicionar	追加メニュー	추가 메뉴	添加菜单
+Adjust Last Operation	Настроить последнюю операцию	Letzte Operation anpassen	Ajuster la dernière opération	Ajustar última operación	Ajustar última operação	最後の操作を調整	마지막 작업 조정	调整上一步操作
+Affect Only Origins	Только ориджины	Nur Ursprünge	Origines uniquement	Solo orígenes	Apenas origens	原点のみ	오리진만	仅影响原点
+Align Camera to View	Камеру по виду	Kamera an Ansicht	Caméra sur la vue	Cámara a la vista	Câmera para a vista	カメラを視点に合わせる	카메라를 뷰에 정렬	摄像机对齐视图
+Animation	Анимация	Animation	Animation	Animación	Animação	アニメーション	애니메이션	动画
+Append	Присоединить	Anhängen	Ajouter	Anexar	Anexar	アペンド	어펜드	追加
+Apply Menu	Меню Apply	Menü Anwenden	Menu Appliquer	Menú Aplicar	Menu Aplicar	適用メニュー	적용 메뉴	应用菜单
+Auto Keying	Автоключи	Auto-Keying	Insertion auto	Claves automáticas	Chaves automáticas	自動キー挿入	자동 키잉	自动插帧
+Back	Сзади	Hinten	Arrière	Posterior	Trás	後	뒤쪽	后视图
+Batch Rename	Пакетное переименование	Stapel-Umbenennung	Renommer en lot	Renombrar en lote	Renomear em lote	名前を一括変更	일괄 이름 바꾸기	批量重命名
+Bend	Изогнуть	Biegen	Plier	Doblar	Curvar	ベンド	굽히기	弯曲
+Bevel	Фаска	Abschrägen	Biseau	Biselar	Chanfrar	ベベル	베벨	倒角
+Bottom	Снизу	Unten	Dessous	Inferior	Base	下	아래쪽	底视图
+Bridge Edge Loops	Мост между петлями	Kantenschleifen überbrücken	Relier les boucles d'arêtes	Puentear bucles	Interligar anéis	辺ループのブリッジ	에지 루프 브릿지	桥接循环边
+Camera View	Вид камеры	Kameraansicht	Vue caméra	Vista de cámara	Vista da câmera	カメラビュー	카메라 뷰	摄像机视图
+Cancel Render	Отменить рендер	Rendern abbrechen	Annuler le rendu	Cancelar render	Cancelar render	レンダーを中止	렌더 취소	取消渲染
+Clear Location	Сбросить положение	Position zurücksetzen	Réinitialiser la position	Borrar posición	Limpar posição	位置をクリア	위치 지우기	清除位置
+Clear Parent	Снять родителя	Elternteil lösen	Effacer le parent	Quitar padre	Limpar pai	ペアレントをクリア	부모 지우기	清空父级
+Clear Preview Range	Сбросить диапазон предпросмотра	Vorschaubereich löschen	Effacer l'intervalle de prévisualisation	Borrar rango de vista previa	Limpar intervalo de pré-visualização	プレビュー範囲をクリア	미리보기 범위 지우기	清除预览范围
+Clear Render Region	Сбросить область рендера	Renderbereich löschen	Effacer la région de rendu	Borrar región de render	Limpar região de render	レンダー領域をクリア	렌더 영역 지우기	清除渲染区域
+Clear Rotation	Сбросить вращение	Drehung zurücksetzen	Réinitialiser la rotation	Borrar rotación	Limpar rotação	回転をクリア	회전 지우기	清除旋转
+Clear Scale	Сбросить масштаб	Skalierung zurücksetzen	Réinitialiser l'échelle	Borrar escala	Limpar escala	スケールをクリア	스케일 지우기	清除缩放
+Clipping Region	Область отсечения	Clipping-Bereich	Région de découpage	Región de recorte	Região de recorte	クリッピング領域	클리핑 영역	裁剪区域
+Connect Vertex Path	Соединить вершины	Eckpunktpfad verbinden	Connecter le chemin de sommets	Conectar trayectoria	Conectar caminho de vértices	頂点の経路を連結	버텍스 경로 연결	连接顶点路径
+Cursor to Selected	Курсор к выделенному	Cursor zur Auswahl	Curseur sur la sélection	Cursor a selección	Cursor para a seleção	カーソル → 選択物	커서를 선택으로	游标 -> 选中项
+Cursor to World Origin	Курсор в центр мира	Cursor zum Ursprung	Curseur à l'origine	Cursor al origen	Cursor para a origem	カーソル → 原点	커서를 원점으로	游标 -> 世界原点
+Cycles	Cycles	Cycles	Cycles	Cycles	Cycles	Cycles	Cycles	Cycles
+Delete	Удалить	Löschen	Supprimer	Eliminar	Apagar	削除	삭제	删除
+Delete Keyframe	Удалить ключ	Schlüsselbild löschen	Supprimer l'image clé	Borrar clave	Apagar quadro-chave	キーフレームを削除	키프레임 삭제	删除关键帧
+Dissolve	Растворить	Auflösen	Dissoudre	Disolver	Dissolver	溶解	디졸브	融并
+Dope Sheet	Dope Sheet	Dope Sheet	Feuille d'exposition	Planilla de tiempos	Tabela de animação	ドープシート	도프 시트	动画摄影表
+Duplicate	Дублировать	Duplizieren	Dupliquer	Duplicar	Duplicar	複製	복제	复制
+Duplicate Linked	Связанный дубликат	Verknüpft duplizieren	Dupliquer avec lien	Duplicar vinculado	Duplicar vinculado	リンク複製	연결된 복제	关联复制
+EEVEE	EEVEE	EEVEE	EEVEE	EEVEE	EEVEE	EEVEE	EEVEE	EEVEE
+Edge Crease	Складка рёбер	Kantenfalte	Pli d'arête	Pliegue de bordes	Vinco de arestas	辺のクリース	에지 크리스	边线折痕
+Edge Menu	Меню рёбер	Kanten-Menü	Menu Arêtes	Menú Bordes	Menu Arestas	辺メニュー	에지 메뉴	边菜单
+Edge Select	Выделение рёбер	Kantenauswahl	Sélection d'arêtes	Seleccionar bordes	Seleção de arestas	辺選択	에지 선택	边选择
+Edit	Правка	Bearbeiten	Édition	Editar	Editar	編集	편집	编辑
+Edit Mode	Режим правки	Bearbeitungsmodus	Mode édition	Modo Edición	Modo de edição	編集モード	편집 모드	编辑模式
+Export FBX	Экспорт FBX	FBX exportieren	Exporter FBX	Exportar FBX	Exportar FBX	FBXをエクスポート	FBX 내보내기	导出 FBX
+Export OBJ	Экспорт OBJ	OBJ exportieren	Exporter OBJ	Exportar OBJ	Exportar OBJ	OBJをエクスポート	OBJ 내보내기	导出 OBJ
+Export glTF	Экспорт glTF	glTF exportieren	Exporter glTF	Exportar glTF	Exportar glTF	glTFをエクスポート	glTF 내보내기	导出 glTF
+Extrude	Экструдировать	Extrudieren	Extruder	Extruir	Extrudar	押し出し	돌출	挤出
+Extrude Menu	Меню экструзии	Extrudieren-Menü	Menu Extruder	Menú Extruir	Menu Extrusão	押し出しメニュー	돌출 메뉴	挤出菜单
+Face Menu	Меню граней	Flächen-Menü	Menu Faces	Menú Caras	Menu Faces	面メニュー	페이스 메뉴	面菜单
+Face Select	Выделение граней	Flächenauswahl	Sélection de faces	Seleccionar caras	Seleção de faces	面選択	페이스 선택	面选择
+File	Файл	Datei	Fichier	Archivo	Arquivo	ファイル	파일	文件
+File Browser	Браузер файлов	Dateibrowser	Navigateur de fichiers	Explorador de archivos	Navegador de arquivos	ファイルブラウザー	파일 브라우저	文件浏览器
+File Context Menu	Контекстное меню файла	Datei-Kontextmenü	Menu contextuel Fichier	Menú contextual Archivo	Menu de contexto Arquivo	ファイルコンテキストメニュー	파일 컨텍스트 메뉴	文件右键菜单
+Fill (Make Edge/Face)	Заполнить (ребро/грань)	Füllen (Kante/Fläche)	Remplir (arête/face)	Rellenar (borde/cara)	Preencher (aresta/face)	辺/面を作成	에지/페이스 만들기	填充 (创建边/面)
+Flip Normals	Развернуть нормали	Normalen umkehren	Inverser les normales	Invertir normales	Inverter normais	法線を反転	노멀 뒤집기	翻转法线
+Frame All	Кадрировать всё	Alles einrahmen	Cadrer tout	Encuadrar todo	Enquadrar tudo	すべて表示	모두 프레임	框显全部
+Frame Selected	Кадрировать выделенное	Auswahl einrahmen	Cadrer la sélection	Encuadrar selección	Enquadrar seleção	選択をフレームイン	선택 항목 프레임	框显所选
+Front	Спереди	Vorne	Devant	Frontal	Frente	前	앞쪽	前视图
+Fullscreen Area	Область во весь экран	Bereich als Vollbild	Zone en plein écran	Área a pantalla completa	Área em tela cheia	エリアを全画面	영역 전체 화면	全屏区域
+Gizmos	Гизмо	Gizmos	Gizmos	Manipuladores	Gizmos	ギズモ	기즈모	操控器
+Graph Editor	Редактор графов	Graph-Editor	Éditeur de graphes	Editor de curvas	Editor de gráficos	グラフエディター	그래프 에디터	曲线编辑器
+Hide Selected	Скрыть выделенное	Auswahl verbergen	Cacher la sélection	Ocultar selección	Ocultar seleção	選択物を隠す	선택 항목 숨기기	隐藏选中项
+Hide Unselected	Скрыть невыделенное	Nicht Ausgewählte verbergen	Cacher non sélectionnés	Ocultar no seleccionado	Ocultar não selecionados	非選択物を隠す	비선택 항목 숨기기	隐藏未选项
+Image Editor	Редактор изображений	Bildeditor	Éditeur d’images	Editor de imágenes	Editor de imagens	画像エディター	이미지 에디터	图像编辑器
+Import FBX	Импорт FBX	FBX importieren	Importer FBX	Importar FBX	Importar FBX	FBXをインポート	FBX 가져오기	导入 FBX
+Import OBJ	Импорт OBJ	OBJ importieren	Importer OBJ	Importar OBJ	Importar OBJ	OBJをインポート	OBJ 가져오기	导入 OBJ
+Import glTF	Импорт glTF	glTF importieren	Importer glTF	Importar glTF	Importar glTF	glTFをインポート	glTF 가져오기	导入 glTF
+Insert Keyframe	Вставить ключ	Schlüsselbild einfügen	Insérer une image clé	Insertar clave	Inserir quadro-chave	キーフレームを挿入	키프레임 삽입	插入关键帧
+Inset Faces	Вставить грани	Flächen einfügen	Incruster les faces	Incrustar caras	Inserir faces	面を差し込む	페이스 인셋	内插面
+Invert Selection	Инвертировать выделение	Auswahl umkehren	Inverser la sélection	Invertir selección	Inverter seleção	選択を反転	선택 반전	反选
+Join	Объединить	Vereinen	Joindre	Unir	Unir	統合	합치기	合并
+Jump to End	В конец	Zum Ende	Aller à la fin	Ir al final	Ir para o fim	終了へジャンプ	끝으로 이동	跳到终点
+Jump to Start	В начало	Zum Anfang	Aller au début	Ir al inicio	Ir para o início	開始へジャンプ	시작으로 이동	跳到起点
+Keyframe Menu	Меню ключей	Schlüsselbild-Menü	Menu Images clés	Menú Claves	Menu Quadros-chave	キーフレームメニュー	키프레임 메뉴	关键帧菜单
+Keying Set Menu	Меню набора ключей	Keying-Set-Menü	Menu Jeu de clés	Menú Conjunto de claves	Menu Conjunto de chaves	キーイングセットメニュー	키잉 세트 메뉴	插帧集菜单
+Knife	Нож	Messer	Couteau	Cuchillo	Faca	ナイフ	나이프	切割
+Left	Слева	Links	Gauche	Izquierda	Esquerda	左	왼쪽	左视图
+Link to Collection	Связать с коллекцией	Mit Sammlung verknüpfen	Lier à une collection	Vincular a colección	Vincular à coleção	コレクションにリンク	컬렉션에 연결	关联到集合
+Local View	Локальный вид	Lokale Ansicht	Vue locale	Vista local	Vista local	ローカルビュー	로컬 뷰	局部视图
+Loop Cut	Разрез петлёй	Schleifenschnitt	Coupe en boucle	Corte en bucle	Corte em anel	ループカット	루프 컷	环切
+Make Links	Создать связи	Verknüpfen	Créer des liens	Crear vínculos	Criar vínculos	リンクを作成	링크 만들기	生成关联
+Mark Seam	Пометить шов	Naht markieren	Marquer la couture	Marcar costura	Marcar costura	シームをマーク	심 마크	标记缝合边
+Mark Sharp	Пометить острым	Scharf markieren	Marquer comme dures	Marcar como definido	Marcar como ressalto	シャープをマーク	샤프 마크	标记锐边
+Material Preview	Предпросмотр материала	Material-Vorschau	Aperçu du matériau	Vista previa de material	Pré-visualização de material	マテリアルプレビュー	머티리얼 미리보기	材质预览
+Maximize Area	Развернуть область	Bereich maximieren	Agrandir la zone	Maximizar área	Maximizar área	エリアを最大化	영역 최대화	最大化区域
+Merge	Слить	Zusammenführen	Fusionner	Fusionar	Fundir	マージ	병합	合并
+Merge by Distance	Объединить по расстоянию	Nach Abstand zusammenführen	Fusionner par distance	Fusionar por distancia	Fundir por distância	距離でマージ	거리로 병합	按间距合并
+Mesh Editing	Редактирование меша	Mesh-Bearbeitung	Édition de maillage	Edición de malla	Edição de malha	メッシュ編集	메시 편집	网格编辑
+Mirror	Отразить	Spiegeln	Miroir	Reflejar	Espelhar	ミラー	미러	镜像
+Mode Pie	Круговое меню режимов	Modus-Kreismenü	Menu circulaire Modes	Menú circular Modos	Menu circular Modos	モードパイ	모드 파이	模式饼菜单
+Modes	Режимы	Modi	Modes	Modos	Modos	モード	모드	模式
+Move	Переместить	Verschieben	Déplacer	Mover	Mover	移動	이동	移动
+Move Tool	Инструмент Move	Werkzeug Verschieben	Outil Déplacer	Herramienta Mover	Ferramenta Mover	移動ツール	이동 툴	移动工具
+Move to Collection	Переместить в коллекцию	In Sammlung verschieben	Déplacer vers collection	Mover a colección	Mover para coleção	コレクションに移動	컬렉션으로 이동	移动到集合
+Movie Clip Editor	Редактор видеоклипов	Movie-Clip-Editor	Éditeur de clips vidéo	Editor de clips	Editor de clipes	動画クリップエディター	무비 클립 에디터	影片剪辑编辑器
+New Collection	Новая коллекция	Neue Sammlung	Nouvelle collection	Nueva colección	Nova coleção	新規コレクション	새 컬렉션	新建集合
+New File	Создать файл	Neue Datei	Nouveau fichier	Nuevo archivo	Novo arquivo	新規ファイル	새 파일	新建文件
+Next Frame	Следующий кадр	Nächstes Bild	Image suivante	Fotograma siguiente	Próximo quadro	次のフレーム	다음 프레임	下一帧
+Next Keyframe	Следующий ключ	Nächstes Schlüsselbild	Image clé suivante	Clave siguiente	Próximo quadro-chave	次のキーフレーム	다음 키프레임	下一关键帧
+Next Marker	Следующий маркер	Nächster Marker	Marqueur suivant	Marcador siguiente	Próximo marcador	次のマーカー	다음 마커	下一个标记点
+Next Workspace	След. рабочее пространство	Nächster Arbeitsbereich	Espace de travail suivant	Espacio de trabajo siguiente	Próximo espaço de trabalho	次のワークスペース	다음 작업 공간	下一个工作区
+Node Editor	Нодовый редактор	Knoteneditor	Éditeur de nœuds	Editor de nodos	Editor de nós	ノードエディター	노드 에디터	节点编辑器
+Normals Menu	Меню нормалей	Normalen-Menü	Menu Normales	Menú Normales	Menu Normais	法線メニュー	노멀 메뉴	法向菜单
+Object / Edit	Объект / Правка	Objekt / Bearbeiten	Objet / Édition	Objeto / Edición	Objeto / Edição	オブジェクト / 編集	오브젝트 / 편집	物体 / 编辑
+Object Mode	Режим объектов	Objektmodus	Mode objet	Modo Objeto	Modo de objeto	オブジェクトモード	오브젝트 모드	物体模式
+Objects	Объекты	Objekte	Objets	Objetos	Objetos	オブジェクト	오브젝트	物体
+Offset Edge Loops	Смещённые петли рёбер	Kantenschleifen versetzen	Décaler les boucles d'arêtes	Desplazar bucles de bordes	Deslocar anéis de arestas	辺ループのオフセット	에지 루프 오프셋	偏移循环边
+Open	Открыть	Öffnen	Ouvrir	Abrir	Abrir	開く	열기	打开
+Open Recent	Недавние	Zuletzt geöffnet	Ouvrir récent	Abrir reciente	Abrir recente	最近使用したファイル	최근 파일 열기	打开最近
+Orbit 180°	Орбита 180°	180° drehen	Orbite 180°	Orbitar 180°	Orbitar 180°	180°回転	180° 오비트	环绕 180°
+Orbit Down	Орбита вниз	Nach unten drehen	Orbiter vers le bas	Orbitar abajo	Orbitar para baixo	下に回転	아래로 오비트	向下环绕
+Orbit Left	Орбита влево	Nach links drehen	Orbiter à gauche	Orbitar izquierda	Orbitar à esquerda	左に回転	왼쪽으로 오비트	向左环绕
+Orbit Right	Орбита вправо	Nach rechts drehen	Orbiter à droite	Orbitar derecha	Orbitar à direita	右に回転	오른쪽으로 오비트	向右环绕
+Orbit Up	Орбита вверх	Nach oben drehen	Orbiter vers le haut	Orbitar arriba	Orbitar para cima	上に回転	위로 오비트	向上环绕
+Orientation Pie	Круговое меню ориентации	Orientierungs-Kreismenü	Menu circulaire Orientation	Menú circular Orientación	Menu circular Orientação	座標系パイ	방향 파이	坐标系饼菜单
+Origin to Geometry	Ориджин к геометрии	Ursprung zur Geometrie	Origine sur la géométrie	Origen a geometría	Origem para geometria	原点をジオメトリへ	오리진을 지오메트리로	原点 -> 几何中心
+Outliner	Аутлайнер	Outliner	Synoptique	Outliner	Outliner	アウトライナー	아웃라이너	大纲视图
+Overlays	Наложения	Overlays	Superpositions	Superposiciones	Sobreposições	オーバーレイ	오버레이	叠加层
+Pan Down	Сдвиг вниз	Nach unten schwenken	Défiler vers le bas	Desplazar abajo	Deslocar para baixo	下に移動	아래로 팬	向下平移
+Pan Left	Сдвиг влево	Nach links schwenken	Défiler à gauche	Desplazar izquierda	Deslocar à esquerda	左に移動	왼쪽으로 팬	向左平移
+Pan Right	Сдвиг вправо	Nach rechts schwenken	Défiler à droite	Desplazar derecha	Deslocar à direita	右に移動	오른쪽으로 팬	向右平移
+Pan Up	Сдвиг вверх	Nach oben schwenken	Défiler vers le haut	Desplazar arriba	Deslocar para cima	上に移動	위로 팬	向上平移
+Perspective / Ortho	Перспектива / Орто	Perspektive / Ortho	Perspective / Ortho	Perspectiva / Orto	Perspectiva / Orto	透視 / 平行投影	원근 / 직교	透视 / 正交
+Pivot Point Pie	Круговое меню опорной точки	Drehpunkt-Kreismenü	Menu circulaire Pivot	Menú circular Pivote	Menu circular Pivô	ピボットポイントパイ	피벗 포인트 파이	轴心点饼菜单
+Play / Pause	Воспр. / Пауза	Abspielen / Pause	Lire / Pause	Reproducir / Pausa	Reproduzir / Pausar	再生 / 一時停止	재생 / 일시정지	播放 / 暂停
+Play Rendered Animation	Просмотр отрендеренной анимации	Gerenderte Animation abspielen	Lire l'animation rendue	Reproducir animación	Reproduzir animação renderizada	レンダリングしたアニメーションを再生	렌더된 애니메이션 재생	播放渲染动画
+Play Reverse	Воспр. назад	Rückwärts abspielen	Lire à l'envers	Reproducir al revés	Reproduzir ao contrário	逆再生	역재생	倒放
+Preferences	Настройки	Einstellungen	Préférences	Preferencias	Preferências	プリファレンス	환경 설정	偏好设置
+Preview Range	Диапазон предпросмотра	Vorschaubereich	Intervalle de prévisualisation	Rango de vista previa	Intervalo de pré-visualização	プレビュー範囲	미리보기 범위	预览范围
+Previous Frame	Предыдущий кадр	Vorheriges Bild	Image précédente	Fotograma anterior	Quadro anterior	前のフレーム	이전 프레임	上一帧
+Previous Keyframe	Предыдущий ключ	Vorheriges Schlüsselbild	Image clé précédente	Clave anterior	Quadro-chave anterior	前のキーフレーム	이전 키프레임	上一关键帧
+Previous Marker	Предыдущий маркер	Vorheriger Marker	Marqueur précédent	Marcador anterior	Marcador anterior	前のマーカー	이전 마커	上一个标记点
+Previous Workspace	Пред. рабочее пространство	Vorheriger Arbeitsbereich	Espace de travail précédent	Espacio de trabajo anterior	Espaço de trabalho anterior	前のワークスペース	이전 작업 공간	上一个工作区
+Properties	Свойства	Eigenschaften	Propriétés	Propiedades	Propriedades	プロパティ	속성	属性
+Proportional Connected Only	Пропорц.: только связанные	Proportional: nur verbundene	Proportionnel : connecté	Proporcional: solo conectado	Proporcional: só conectados	プロポーショナル: 接続のみ	비례: 연결만	衰减: 仅相连
+Proportional Editing	Пропорциональное редактирование	Proportionales Bearbeiten	Édition proportionnelle	Edición proporcional	Edição proporcional	プロポーショナル編集	비례 편집	衰减编辑
+Proportional Falloff Pie	Круговое меню спада	Abnahme-Kreismenü	Menu circulaire Atténuation	Menú circular Atenuación	Menu circular Decaimento	減衰タイプパイ	감쇠 파이	衰减饼菜单
+Python Console	Консоль Python	Python-Konsole	Console Python	Consola de Python	Console Python	Pythonコンソール	Python 콘솔	Python 控制台
+Quad View	Четыре вида	Vierfach-Ansicht	Vue quadruple	Vista cuádruple	Vista quádrupla	四分割表示	쿼드 뷰	四格视图
+Quick Favorites	Избранное	Schnellfavoriten	Favoris rapides	Favoritos rápidos	Favoritos rápidos	クイックお気に入り	빠른 즐겨찾기	快速收藏夹
+Quit Blender	Выйти из Blender	Blender beenden	Quitter Blender	Salir de Blender	Sair do Blender	Blenderを終了	Blender 종료	退出 Blender
+Recalculate Normals	Пересчитать нормали	Normalen neu berechnen	Recalculer les normales	Recalcular normales	Recalcular normais	法線を再計算	노멀 재계산	重新计算法线
+Redo	Повторить	Wiederherstellen	Refaire	Rehacer	Refazer	やり直す	다시 실행	重做
+Reload Scripts	Перезагрузить скрипты	Skripte neu laden	Recharger les scripts	Recargar scripts	Recarregar scripts	スクリプトを再読み込み	스크립트 다시 로드	重载脚本
+Remove from Local View	Убрать из локального вида	Aus lokaler Ansicht entfernen	Retirer de la vue locale	Quitar de vista local	Remover da vista local	ローカルビューから除外	로컬 뷰에서 제거	从局部视图移除
+Rename Active	Переименовать активный	Aktives umbenennen	Renommer l'actif	Renombrar activo	Renomear ativo	アクティブの名前を変更	활성 이름 바꾸기	重命名活动项
+Render	Рендер	Rendern	Rendu	Render	Renderização	レンダー	렌더	渲染
+Render Animation	Рендер анимации	Animation rendern	Rendu de l'animation	Renderizar animación	Renderizar animação	アニメーションをレンダー	애니메이션 렌더	渲染动画
+Render Image	Рендер изображения	Bild rendern	Rendu de l'image	Renderizar imagen	Renderizar imagem	画像をレンダー	이미지 렌더	渲染图像
+Render Region	Область рендера	Renderbereich	Région de rendu	Región de render	Região de render	レンダー領域	렌더 영역	渲染区域
+Rendered	Рендер	Gerendert	Rendu	Renderizado	Renderizado	レンダー	렌더링	渲染
+Repeat Last	Повторить последнее	Letztes wiederholen	Répéter la dernière	Repetir último	Repetir último	操作を繰り返す	마지막 반복	重复上一步
+Reveal Hidden	Показать скрытое	Verborgene zeigen	Révéler les cachés	Mostrar ocultos	Revelar ocultos	隠したものを表示	숨긴 항목 보이기	显示隐藏项
+Revert	Вернуть сохранённое	Zurücksetzen	Rétablir	Revertir	Reverter	元に戻す (再読込)	되돌리기	恢复
+Right	Справа	Rechts	Droite	Derecha	Direita	右	오른쪽	右视图
+Rip	Разорвать	Aufreißen	Déchirer	Rasgar	Rasgar	切り裂き	떼어내기	断离
+Roll Left	Наклон влево	Nach links rollen	Rouler à gauche	Girar a la izquierda	Rolar à esquerda	左にロール	왼쪽으로 롤	向左滚转
+Roll Right	Наклон вправо	Nach rechts rollen	Rouler à droite	Girar a la derecha	Rolar à direita	右にロール	오른쪽으로 롤	向右滚转
+Rotate	Вращать	Drehen	Rotation	Rotar	Rotacionar	回転	회전	旋转
+Rotate Tool	Инструмент Rotate	Werkzeug Drehen	Outil Rotation	Herramienta Rotar	Ferramenta Rotacionar	回転ツール	회전 툴	旋转工具
+Save	Сохранить	Speichern	Enregistrer	Guardar	Salvar	保存	저장	保存
+Save As	Сохранить как	Speichern unter	Enregistrer sous	Guardar como	Salvar como	名前を付けて保存	다른 이름으로 저장	另存为
+Save Incremental	Сохранить с номером	Inkrementell speichern	Enregistrer incrémental	Guardar incremental	Salvar incremental	番号を増やして保存	증분 저장	增量保存
+Scale	Масштаб	Skalieren	Échelle	Escalar	Escalar	スケール	스케일	缩放
+Scale Tool	Инструмент Scale	Werkzeug Skalieren	Outil Échelle	Herramienta Escalar	Ferramenta Escalar	スケールツール	스케일 툴	缩放工具
+Screenshot	Снимок экрана	Bildschirmfoto	Capture d'écran	Captura de pantalla	Captura de tela	スクリーンショット	스크린샷	屏幕截图
+Sculpt Mode	Режим скульптинга	Sculpt-Modus	Mode sculpture	Modo Esculpir	Modo de escultura	スカルプトモード	스컬프트 모드	雕刻模式
+Search	Поиск	Suchen	Rechercher	Buscar	Pesquisar	検索	검색	搜索
+Select All	Выделить всё	Alle auswählen	Tout sélectionner	Seleccionar todo	Selecionar tudo	すべて選択	모두 선택	全选
+Select Box Tool	Инструмент выделения	Auswahlrahmen-Werkzeug	Outil Sélection rectangle	Herramienta Selección	Ferramenta Seleção	ボックス選択ツール	박스 선택 툴	框选工具
+Select Child	Выделить потомка	Kind auswählen	Sélectionner l'enfant	Seleccionar hijo	Selecionar filho	子を選択	자식 선택	选择子级
+Select Grouped	Выделить по группе	Gruppiert auswählen	Sélectionner groupés	Seleccionar agrupados	Selecionar agrupados	グループで選択	그룹으로 선택	按组选择
+Select Less	Сузить выделение	Weniger auswählen	Sélectionner moins	Reducir selección	Selecionar menos	選択を縮小	선택 축소	缩减选择
+Select Linked	Выделить связанные	Verknüpfte auswählen	Sélectionner liés	Seleccionar vinculados	Selecionar vinculados	リンク選択	연결된 항목 선택	选择相连
+Select Mirror	Выделить зеркально	Gespiegelt auswählen	Sélectionner en miroir	Seleccionar simétrico	Selecionar espelhado	ミラー選択	미러 선택	选择镜像
+Select More	Расширить выделение	Mehr auswählen	Sélectionner plus	Expandir selección	Selecionar mais	選択を拡大	선택 확장	扩展选择
+Select None	Снять выделение	Nichts auswählen	Ne rien sélectionner	No seleccionar nada	Não selecionar nada	選択解除	선택 해제	取消选择
+Select Parent	Выделить родителя	Elternteil auswählen	Sélectionner le parent	Seleccionar padre	Selecionar pai	親を選択	부모 선택	选择父级
+Select Similar	Выделить похожие	Ähnliche auswählen	Sélectionner similaires	Seleccionar similares	Selecionar similares	類似選択	유사 항목 선택	选择相似
+Selection to Cursor	Выделенное к курсору	Auswahl zum Cursor	Sélection sur le curseur	Selección al cursor	Seleção para o cursor	選択物 → カーソル	선택을 커서로	选中项 -> 游标
+Separate	Отделить	Trennen	Séparer	Separar	Separar	分離	분리	分离
+Set End Frame	Конечный кадр	Endbild setzen	Définir l'image de fin	Fotograma final	Definir quadro final	終了フレームを設定	종료 프레임 설정	设置结束帧
+Set Parent	Назначить родителя	Elternteil setzen	Définir le parent	Emparentar	Definir pai	親子付け	부모 설정	设置父级
+Set Start Frame	Начальный кадр	Startbild setzen	Définir l'image de début	Fotograma inicial	Definir quadro inicial	開始フレームを設定	시작 프레임 설정	设置起始帧
+Shade Flat	Плоское затенение	Flach schattieren	Ombrage plat	Sombreado plano	Sombreamento plano	フラットシェード	플랫 셰이드	平直着色
+Shade Smooth	Гладкое затенение	Glatt schattieren	Ombrage lisse	Sombreado suave	Sombreamento suave	スムーズシェード	스무스 셰이드	平滑着色
+Shading	Шейдинг	Schattierung	Ombrage	Sombreado	Sombreamento	シェーディング	셰이딩	着色方式
+Shading Pie	Круговое меню шейдинга	Schattierungs-Kreismenü	Menu circulaire Ombrage	Menú circular Sombreado	Menu circular Sombreamento	シェーディングパイ	셰이딩 파이	着色饼菜单
+Shear	Скос	Scheren	Cisailler	Sesgar	Cisalhar	せん断	시어	切变
+Shrink / Fatten	Сжать / Раздуть	Schrumpfen / Aufblähen	Rétrécir / Gonfler	Encoger / Engordar	Encolher / Inflar	収縮 / 膨張	수축 / 팽창	缩放 / 膨胀
+Sidebar	Боковая панель	Seitenleiste	Barre latérale	Barra lateral	Barra lateral	サイドバー	사이드바	侧栏
+Smooth Vertices	Сгладить вершины	Eckpunkte glätten	Lisser les sommets	Suavizar vértices	Suavizar vértices	頂点をスムーズ	버텍스 스무스	平滑顶点
+Snap Pie	Круговое меню привязки	Einrast-Kreismenü	Menu circulaire Aimantation	Menú circular Adherencia	Menu circular Encaixe	スナップパイ	스냅 파이	吸附饼菜单
+Snapping	Привязка	Einrasten	Aimantation	Adherencia	Encaixe	スナップ	스냅	吸附
+Snapping Panel	Панель привязки	Einrast-Panel	Panneau Aimantation	Panel Adherencia	Painel Encaixe	スナップパネル	스냅 패널	吸附面板
+Solid	Сплошной	Solide	Solide	Sólido	Sólido	ソリッド	솔리드	实体
+Split	Разделить	Teilen	Diviser	Dividir	Dividir	分割	분할	拆分
+Split Menu	Меню разделения	Teilen-Menü	Menu Diviser	Menú Dividir	Menu Dividir	分割メニュー	분할 메뉴	拆分菜单
+Stop Playback	Остановить воспр.	Wiedergabe stoppen	Arrêter la lecture	Detener reproducción	Parar reprodução	再生を停止	재생 중지	停止播放
+Subdivide	Подразделить	Unterteilen	Subdiviser	Subdividir	Subdividir	細分化	세분화	细分
+Subdivision Level 1	Subdivision 1	Subdivision 1	Subdivision 1	Subdivisión 1	Subdivisão 1	サブディビジョン 1	서브디비전 1	细分 1
+Subdivision Level 2	Subdivision 2	Subdivision 2	Subdivision 2	Subdivisión 2	Subdivisão 2	サブディビジョン 2	서브디비전 2	细分 2
+Subdivision Level 3	Subdivision 3	Subdivision 3	Subdivision 3	Subdivisión 3	Subdivisão 3	サブディビジョン 3	서브디비전 3	细分 3
+System Console	Системная консоль	Systemkonsole	Console système	Consola del sistema	Console do sistema	システムコンソール	시스템 콘솔	系统控制台
+Text Editor	Текстовый редактор	Texteditor	Éditeur de texte	Editor de texto	Editor de texto	テキストエディター	텍스트 에디터	文本编辑器
+Texture Paint	Рисование текстур	Texturmalerei	Peinture de texture	Pintar texturas	Pintura de textura	テクスチャペイント	텍스처 페인트	纹理绘制
+To Sphere	В сферу	Zur Kugel	Vers sphère	Esferizar	Para esfera	球状に変形	구체로	球形化
+Toggle Wireframe	Каркас вкл/выкл	Drahtgitter umschalten	Basculer filaire	Alternar estructura	Alternar aramado	ワイヤーフレーム切替	와이어프레임 전환	切换线框
+Tool Fallback Pie	Круговое меню запасного инструмента	Fallback-Werkzeug-Kreismenü	Menu circulaire Outil de repli	Menú circular Herramienta alternativa	Menu circular Ferramenta reserva	フォールバックツールパイ	대체 툴 파이	后备工具饼菜单
+Toolbar	Панель инструментов	Symbolleiste	Barre d’outils	Barra de herramientas	Barra de ferramentas	ツールバー	툴바	工具栏
+Toolbar Popup	Всплывающие инструменты	Werkzeug-Popup	Outils en popup	Herramientas emergentes	Ferramentas em popup	ツールバーポップアップ	툴바 팝업	工具栏弹窗
+Top	Сверху	Oben	Dessus	Superior	Topo	上	위쪽	顶视图
+Transfer Mode	Передать режим	Modus übertragen	Transférer le mode	Transferir modo	Transferir modo	モードを転送	모드 전송	传递模式
+Transform & Snapping	Трансформация и привязка	Transformieren & Einrasten	Transformation et aimantation	Transformar y adherencia	Transformar e encaixe	トランスフォームとスナップ	트랜스폼 및 스냅	变换与吸附
+Transform Tool	Инструмент Transform	Werkzeug Transformieren	Outil Transformer	Herramienta Transformar	Ferramenta Transformar	トランスフォームツール	트랜스폼 툴	变换工具
+Triangulate Faces	Триангулировать	Flächen triangulieren	Trianguler les faces	Triangular caras	Triangular faces	面を三角化	페이스 삼각화	面三角化
+Tris to Quads	Треугольники в четырёхугольники	Dreiecke zu Vierecken	Triangles en quads	Triángulos a cuadriláteros	Triângulos em quads	三角面を四角面に	삼각형을 사각형으로	三角面转四边面
+UV Unwrap Menu	Меню UV-развёртки	UV-Abwicklungs-Menü	Menu Dépliage UV	Menú Desplegar UV	Menu Desdobrar UV	UV展開メニュー	UV 펼치기 메뉴	UV 展开菜单
+Undo	Отменить	Rückgängig	Annuler	Deshacer	Desfazer	元に戻す	실행 취소	撤销
+Undo History	История действий	Rückgängig-Verlauf	Historique d'annulation	Historial de acciones	Histórico de ações	操作履歴	실행 취소 기록	撤销历史
+Vertex Bevel	Фаска вершин	Eckpunkt-Fase	Biseau de sommets	Biselar vértices	Chanfro de vértices	頂点ベベル	버텍스 베벨	顶点倒角
+Vertex Menu	Меню вершин	Eckpunkt-Menü	Menu Sommets	Menú Vértices	Menu Vértices	頂点メニュー	버텍스 메뉴	顶点菜单
+Vertex Select	Выделение вершин	Eckpunktauswahl	Sélection de sommets	Seleccionar vértices	Seleção de vértices	頂点選択	버텍스 선택	顶点选择
+Vertex Slide	Скольжение вершины	Eckpunkt gleiten	Glisser le sommet	Deslizar vértices	Deslizar vértices	頂点スライド	버텍스 슬라이드	顶点滑移
+Video Sequencer	Видеосеквенсор	Videosequenzer	Séquenceur vidéo	Editor de video	Sequenciador de vídeo	ビデオシーケンサー	비디오 시퀀서	视频序列编辑器
+View	Вид	Ansicht	Vue	Vista	Vista	ビュー	뷰	视图
+View Pie	Круговое меню вида	Ansichts-Kreismenü	Menu circulaire Vue	Menú circular Vista	Menu circular Vista	ビューパイ	뷰 파이	视图饼菜单
+View Render	Показать рендер	Render anzeigen	Voir le rendu	Ver render	Ver render	レンダー画像を表示	렌더 보기	查看渲染
+Viewport Render Animation	Рендер анимации вьюпорта	Viewport-Animation rendern	Rendu animation de la vue	Render de animación de vista	Render de animação da janela	ビューポートでアニメーションをレンダー	뷰포트 애니메이션 렌더	视图渲染动画
+Viewport Render Image	Рендер кадра вьюпорта	Viewport-Bild rendern	Rendu image de la vue	Render de imagen de vista	Render de imagem da janela	ビューポートで画像をレンダー	뷰포트 이미지 렌더	视图渲染图像
+Walk / Fly	Прогулка / Полёт	Gehen / Fliegen	Marcher / Voler	Caminar / Volar	Andar / Voar	ウォーク / フライ	걷기 / 날기	行走 / 飞行
+Weight Paint	Рисование весов	Gewichtsmalerei	Peinture de poids	Pintar influencias	Pintura de pesos	ウェイトペイント	웨이트 페인트	权重绘制
+Windows	Окна	Fenster	Fenêtres	Ventanas	Janelas	ウィンドウ	창	窗口
+Wireframe	Каркас	Drahtgitter	Filaire	Alámbrico	Aramado	ワイヤーフレーム	와이어프레임	线框
+Workbench	Workbench	Workbench	Workbench	Workbench	Workbench	Workbench	Workbench	工作台
+X-Ray	Рентген	Röntgen	Rayons X	Rayos X	Raio-X	透過	엑스레이	透视模式
+Zoom Border	Масштаб по рамке	Rahmen-Zoom	Zoom sur zone	Zoom por región	Zoom por região	ボーダーズーム	영역 확대	框选缩放
+Zoom In	Приблизить	Vergrößern	Zoom avant	Acercar	Aproximar	ズームイン	확대	放大
+Zoom Out	Отдалить	Verkleinern	Zoom arrière	Alejar	Afastar	ズームアウト	축소	缩小
+(Blender add-on)	(аддон Blender)	(Blender-Add-on)	(add-on Blender)	(complemento de Blender)	(add-on do Blender)	(Blender アドオン)	(Blender 애드온)	(Blender 插件)
+Pause	Пауза	Pause	Pause	Pausa	Pausar	一時停止	일시정지	暂停
+Blender Action	Действие Blender	Blender-Aktion	Action Blender	Acción de Blender	Ação do Blender	Blender アクション	Blender 액션	Blender 操作
+Blender Operator	Оператор Blender	Blender-Operator	Opérateur Blender	Operador de Blender	Operador do Blender	Blender オペレーター	Blender 오퍼레이터	Blender 操作符
+Script	Скрипт	Skript	Script	Script	Script	スクリプト	스크립트	脚本
+Scripts	Скрипты	Skripte	Scripts	Scripts	Scripts	スクリプト	스크립트	脚本
+Instant Actions	Instant Actions	Instant Actions	Instant Actions	Instant Actions	Instant Actions	Instant Actions	Instant Actions	Instant Actions
+Dynamic Folders	Динамические папки	Dynamische Ordner	Dossiers dynamiques	Carpetas dinámicas	Pastas dinâmicas	ダイナミックフォルダー	동적 폴더	动态文件夹
+Dynamic Folder	Динамическая папка	Dynamischer Ordner	Dossier dynamique	Carpeta dinámica	Pasta dinâmica	ダイナミックフォルダー	동적 폴더	动态文件夹
+Reset %	Сбросить %	% zurücksetzen	Réinitialiser %	Restablecer %	Redefinir %	% をリセット	% 리셋	重置 %
+Main	Основной	Haupt	Principal	Principal	Principal	メイン	기본	主要
+Scenes	Сцены	Szenen	Scènes	Escenas	Cenas	シーン	씬	场景
+Collections	Коллекции	Sammlungen	Collections	Colecciones	Coleções	コレクション	컬렉션	集合
+Cameras	Камеры	Kameras	Caméras	Cámaras	Câmeras	カメラ	카메라	摄像机
+Workspaces	Рабочие пространства	Arbeitsbereiche	Espaces de travail	Espacios de trabajo	Espaços de trabalho	ワークスペース	작업 공간	工作区
+Nothing here	Пусто	Nichts vorhanden	Rien ici	Nada aquí	Nada aqui	項目なし	항목 없음	无项目
+Add-on needed	Нужен аддон	Add-on erforderlich	Add-on requis	Requiere complemento	Requer add-on	アドオンが必要	애드온 필요	需要插件
+Switch the scene of the Blender window.	Переключает сцену окна Blender.	Wechselt die Szene des Blender-Fensters.	Change la scène de la fenêtre Blender.	Cambia la escena de la ventana de Blender.	Troca a cena da janela do Blender.	Blender ウィンドウのシーンを切り替えます。	Blender 창의 씬을 전환합니다.	切换 Blender 窗口的场景。
+Show or hide collections in the viewport.	Показывает или скрывает коллекции во вьюпорте.	Blendet Sammlungen im Viewport ein oder aus.	Affiche ou masque les collections dans la vue.	Muestra u oculta colecciones en la vista.	Mostra ou oculta coleções na janela 3D.	ビューポートでコレクションを表示/非表示にします。	뷰포트에서 컬렉션을 표시하거나 숨깁니다.	在视图中显示或隐藏集合。
+Make a camera the active scene camera and look through it.	Делает камеру активной камерой сцены и показывает вид через неё.	Macht eine Kamera zur aktiven Szenenkamera und schaut durch sie.	Rend une caméra active et regarde à travers elle.	Hace activa una cámara de la escena y mira a través de ella.	Torna uma câmera a câmera ativa da cena e olha por ela.	カメラをシーンのアクティブカメラにして、その視点で表示します。	카메라를 씬의 활성 카메라로 만들고 그 시점으로 봅니다.	将摄像机设为场景活动摄像机并通过它观察。
+Switch the workspace (Layout, Modeling, Shading...).	Переключает рабочее пространство (Layout, Modeling, Shading...).	Wechselt den Arbeitsbereich (Layout, Modeling, Shading...).	Change l'espace de travail (Layout, Modeling, Shading...).	Cambia el espacio de trabajo (Layout, Modeling, Shading...).	Troca o espaço de trabalho (Layout, Modeling, Shading...).	ワークスペースを切り替えます (Layout、Modeling、Shading...)。	작업 공간을 전환합니다 (Layout, Modeling, Shading...).	切换工作区 (Layout、Modeling、Shading...)。
+Needs the Instant Actions add-on.	Нужен аддон Instant Actions.	Benötigt das Add-on Instant Actions.	Nécessite l'add-on Instant Actions.	Requiere el complemento Instant Actions.	Requer o add-on Instant Actions.	Instant Actions アドオンが必要です。	Instant Actions 애드온이 필요합니다.	需要 Instant Actions 插件。
+Shortcut:	Клавиши:	Tastenkürzel:	Raccourci :	Atajo:	Atalho:	ショートカット:	단축키:	快捷键:
+add-on only	только аддон	nur Add-on	add-on uniquement	solo complemento	só add-on	アドオンのみ	애드온 전용	仅插件
+No default shortcut: needs the Instant Actions add-on.	Нет стандартных клавиш: нужен аддон Instant Actions.	Kein Standard-Tastenkürzel: benötigt das Add-on Instant Actions.	Pas de raccourci par défaut : nécessite l'add-on Instant Actions.	Sin atajo predeterminado: requiere el complemento Instant Actions.	Sem atalho padrão: requer o add-on Instant Actions.	既定のショートカットなし: Instant Actions アドオンが必要です。	기본 단축키 없음: Instant Actions 애드온이 필요합니다.	无默认快捷键: 需要 Instant Actions 插件。
+With the add-on the button shows the current state.	С аддоном кнопка показывает текущее состояние.	Mit dem Add-on zeigt die Taste den aktuellen Zustand.	Avec l'add-on, le bouton affiche l'état actuel.	Con el complemento, el botón muestra el estado actual.	Com o add-on, o botão mostra o estado atual.	アドオンがあれば、ボタンに現在の状態が表示されます。	애드온이 있으면 버튼에 현재 상태가 표시됩니다.	安装插件后，按钮会显示当前状态。
+This action is not available in Blender right now (for example in this mode or editor).	Сейчас это действие недоступно в Blender (например, в этом режиме или редакторе).	Diese Aktion ist in Blender gerade nicht verfügbar (z. B. in diesem Modus oder Editor).	Cette action n'est pas disponible dans Blender pour le moment (par exemple dans ce mode ou cet éditeur).	Esta acción no está disponible ahora en Blender (por ejemplo, en este modo o editor).	Esta ação não está disponível no Blender agora (por exemplo, neste modo ou editor).	この操作は現在 Blender で使用できません (このモードやエディターなど)。	지금 Blender에서 이 작업을 사용할 수 없습니다 (예: 이 모드나 에디터).	此操作目前在 Blender 中不可用 (例如在此模式或编辑器中)。
+Install the Instant Actions add-on in Blender to use this action.	Установите аддон Instant Actions в Blender, чтобы использовать это действие.	Installieren Sie das Add-on Instant Actions in Blender, um diese Aktion zu verwenden.	Installez l'add-on Instant Actions dans Blender pour utiliser cette action.	Instale el complemento Instant Actions en Blender para usar esta acción.	Instale o add-on Instant Actions no Blender para usar esta ação.	この操作を使うには Blender に Instant Actions アドオンをインストールしてください。	이 작업을 사용하려면 Blender에 Instant Actions 애드온을 설치하세요.	请在 Blender 中安装 Instant Actions 插件以使用此操作。
+Runs any Blender operator by its idname (Blender: right-click a button > Copy Python Command). Needs the Instant Actions add-on.	Запускает любой оператор Blender по idname (в Blender: правый клик по кнопке > Copy Python Command). Нужен аддон Instant Actions.	Führt einen beliebigen Blender-Operator per idname aus (Blender: Rechtsklick auf eine Schaltfläche > Copy Python Command). Benötigt das Add-on Instant Actions.	Exécute n'importe quel opérateur Blender par son idname (Blender : clic droit sur un bouton > Copy Python Command). Nécessite l'add-on Instant Actions.	Ejecuta cualquier operador de Blender por su idname (Blender: clic derecho en un botón > Copy Python Command). Requiere el complemento Instant Actions.	Executa qualquer operador do Blender pelo idname (Blender: clique direito num botão > Copy Python Command). Requer o add-on Instant Actions.	idname で任意の Blender オペレーターを実行します (Blender: ボタンを右クリック > Copy Python Command)。Instant Actions アドオンが必要です。	idname으로 Blender 오퍼레이터를 실행합니다 (Blender: 버튼 우클릭 > Copy Python Command). Instant Actions 애드온이 필요합니다.	按 idname 运行任意 Blender 操作符 (Blender: 右键单击按钮 > Copy Python Command)。需要 Instant Actions 插件。
+Button name	Имя кнопки	Tastenname	Nom du bouton	Nombre del botón	Nome do botão	ボタン名	버튼 이름	按钮名称
+Shown on the Actions Ring (optional)	Показывается на кольце (необязательно)	Wird im Actions Ring angezeigt (optional)	Affiché sur l'Actions Ring (facultatif)	Se muestra en el Actions Ring (opcional)	Mostrado no Actions Ring (opcional)	Actions Ring に表示 (省略可)	Actions Ring에 표시 (선택)	显示在 Actions Ring 上 (可选)
+Operator	Оператор	Operator	Opérateur	Operador	Operador	オペレーター	오퍼레이터	操作符
+Operator idname, e.g. mesh.primitive_cube_add	idname оператора, например mesh.primitive_cube_add	Operator-idname, z. B. mesh.primitive_cube_add	idname de l'opérateur, p. ex. mesh.primitive_cube_add	idname del operador, p. ej. mesh.primitive_cube_add	idname do operador, ex. mesh.primitive_cube_add	オペレーターの idname (例: mesh.primitive_cube_add)	오퍼레이터 idname (예: mesh.primitive_cube_add)	操作符 idname，例如 mesh.primitive_cube_add
+Optional name=value pairs, e.g. size=2, location=(0, 0, 1)	Необязательные пары имя=значение, например size=2, location=(0, 0, 1)	Optionale Paare name=wert, z. B. size=2, location=(0, 0, 1)	Paires nom=valeur facultatives, p. ex. size=2, location=(0, 0, 1)	Pares nombre=valor opcionales, p. ej. size=2, location=(0, 0, 1)	Pares nome=valor opcionais, ex. size=2, location=(0, 0, 1)	任意の name=value の組 (例: size=2, location=(0, 0, 1))	선택적 name=value 쌍 (예: size=2, location=(0, 0, 1))	可选的 name=value 对，例如 size=2, location=(0, 0, 1)
+Interactive (invoke)	Интерактивно (invoke)	Interaktiv (invoke)	Interactif (invoke)	Interactivo (invoke)	Interativo (invoke)	インタラクティブ (invoke)	대화형 (invoke)	交互式 (invoke)
+Show the operator's dialog or start it with the mouse, like a menu click	Показать диалог оператора или запустить его с мышью, как при клике в меню	Dialog des Operators zeigen oder ihn mit der Maus starten, wie ein Menüklick	Afficher la boîte de dialogue de l'opérateur ou le lancer à la souris, comme un clic de menu	Mostrar el diálogo del operador o iniciarlo con el ratón, como un clic en el menú	Mostrar o diálogo do operador ou iniciá-lo com o mouse, como um clique no menu	メニューをクリックしたときのように、ダイアログを表示するかマウスで開始します	메뉴 클릭처럼 오퍼레이터 대화 상자를 표시하거나 마우스로 시작합니다	像点击菜单一样显示操作符对话框或用鼠标启动
+Render finished	Рендер завершён	Rendern abgeschlossen	Rendu terminé	Render terminado	Render concluído	レンダー完了	렌더 완료	渲染完成
+Blender finished rendering an image or animation	Blender закончил рендер изображения или анимации	Blender hat ein Bild oder eine Animation fertig gerendert	Blender a terminé le rendu d'une image ou d'une animation	Blender terminó de renderizar una imagen o animación	O Blender terminou de renderizar uma imagem ou animação	Blender が画像またはアニメーションのレンダーを完了しました	Blender가 이미지나 애니메이션 렌더를 마쳤습니다	Blender 已完成图像或动画渲染
+Render cancelled	Рендер отменён	Rendern abgebrochen	Rendu annulé	Render cancelado	Render cancelado	レンダー中止	렌더 취소됨	渲染已取消
+A render was cancelled or failed	Рендер отменён или завершился ошибкой	Ein Rendervorgang wurde abgebrochen oder ist fehlgeschlagen	Un rendu a été annulé ou a échoué	Un render se canceló o falló	Um render foi cancelado ou falhou	レンダーが中止または失敗しました	렌더가 취소되었거나 실패했습니다	渲染已取消或失败
+Bake finished	Запекание завершено	Backen abgeschlossen	Pré-calcul terminé	Horneado terminado	Bake concluído	ベイク完了	베이크 완료	烘焙完成
+Blender finished baking	Blender закончил запекание	Blender hat das Backen abgeschlossen	Blender a terminé le pré-calcul	Blender terminó el horneado	O Blender terminou o bake	Blender がベイクを完了しました	Blender가 베이크를 마쳤습니다	Blender 已完成烘焙
+File saved	Файл сохранён	Datei gespeichert	Fichier enregistré	Archivo guardado	Arquivo salvo	ファイル保存	파일 저장됨	文件已保存
+The .blend file was saved	Файл .blend сохранён	Die .blend-Datei wurde gespeichert	Le fichier .blend a été enregistré	Se guardó el archivo .blend	O arquivo .blend foi salvo	.blend ファイルを保存しました	.blend 파일이 저장되었습니다	.blend 文件已保存
+Action failed	Действие не выполнено	Aktion fehlgeschlagen	Échec de l'action	Acción fallida	Ação falhou	アクション失敗	작업 실패	操作失败
+An action from the Actions Ring could not run in Blender	Действие с кольца не удалось выполнить в Blender	Eine Aktion aus dem Actions Ring konnte in Blender nicht ausgeführt werden	Une action de l'Actions Ring n'a pas pu s'exécuter dans Blender	Una acción del Actions Ring no se pudo ejecutar en Blender	Uma ação do Actions Ring não pôde ser executada no Blender	Actions Ring のアクションを Blender で実行できませんでした	Actions Ring의 작업을 Blender에서 실행할 수 없습니다	Actions Ring 中的操作无法在 Blender 中运行

@@ -87,11 +87,16 @@ logiplugintool install ..\InstantActionsBlender.lplug4
 
 ### 3. Настройка кольца
 1. Options+ → ваша мышь → **Actions Ring**.
-2. Вверху выберите профиль **Instant Actions for Blender** (он предлагается для Blender; в кольце по умолчанию —
-   Object/Edit, Undo, Redo, Frame Selected, Perspective/Ortho, круговое меню шейдинга, Save и Render Image).
+2. Вверху выберите профиль **Instant Actions for Blender** (он предлагается для Blender). В кольце по умолчанию —
+   Object/Edit, Undo, Redo, Save, круговое меню шейдинга, Render Image и две вложенные папки по 8 действий:
+   *Modeling* (Extrude, Inset, Bevel, Loop Cut, Knife, Merge, Duplicate, Delete) и *View* (Front, Right, Top,
+   Perspective/Ortho, Camera, Frame Selected, Frame All, X-Ray). Всё это работает и без аддона.
 3. **All Actions → Installed Plugins → Instant Actions for Blender** → перетащите действия на кольцо.
 
 ## Стандартные действия
+Плагин использует язык Options+: английский, немецкий, испанский, французский, португальский, русский, корейский,
+упрощённый китайский и японский. Термины Blender взяты из официальных переводов Blender.
+
 Около 230 действий в 11 группах, например: **File** (Save, Save As, Save Incremental, Open, Open Recent, New, импорт/экспорт FBX,
 glTF и OBJ, Append), **Edit** (Undo, Redo, Undo History, Repeat Last, Adjust Last Operation, Search, Quick Favorites,
 Rename), **Modes** (Object/Edit, круговое меню режимов, Object/Edit/Sculpt/Weight Paint/Texture Paint, выделение

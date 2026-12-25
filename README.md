@@ -87,11 +87,16 @@ logiplugintool install ..\InstantActionsBlender.lplug4
 
 ### 3. Set up the ring
 1. Options+ → your mouse → **Actions Ring**.
-2. Pick the **Instant Actions for Blender** profile at the top (it is offered for Blender; the default ring has
-   Object/Edit, Undo, Redo, Frame Selected, Perspective/Ortho, Shading Pie, Save and Render Image).
+2. Pick the **Instant Actions for Blender** profile at the top (it is offered for Blender). The default ring has
+   Object/Edit, Undo, Redo, Save, Shading Pie, Render Image and two nested folders with 8 actions each: *Modeling*
+   (Extrude, Inset, Bevel, Loop Cut, Knife, Merge, Duplicate, Delete) and *View* (Front, Right, Top,
+   Perspective/Ortho, Camera, Frame Selected, Frame All, X-Ray). All of them work without the add-on.
 3. **All Actions → Installed Plugins → Instant Actions for Blender** → drag actions onto the ring.
 
 ## Standard actions
+The plugin follows the Options+ language: English, German, Spanish, French, Portuguese, Russian, Korean, Simplified
+Chinese and Japanese. Blender terms follow Blender's own translations.
+
 About 230 actions in 11 groups, for example: **File** (Save, Save As, Save Incremental, Open, Open Recent, New, Import/Export FBX,
 glTF and OBJ, Append), **Edit** (Undo, Redo, Undo History, Repeat Last, Adjust Last Operation, Search, Quick Favorites,
 Rename), **Modes** (Object/Edit, Mode Pie, Object/Edit/Sculpt/Weight Paint/Texture Paint, vertex/edge/face select),
