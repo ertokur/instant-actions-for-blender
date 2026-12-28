@@ -2,27 +2,34 @@
 
 # Instant Actions for Blender
 
-Плагин для Logi Options+ и аддон для Blender, которые выносят действия Blender на **Actions Ring** Logitech — на любом
-устройстве Logitech, которое поддерживает его в Logi Options+: режимы, виды, шейдинг, трансформации и привязка,
-редактирование меша, анимация и рендер, а также сцены, коллекции, камеры, рабочие пространства, недавние и избранные
-файлы, сохранённые виды, колёсики и ваши Python‑скрипты. Пресеты для Actions Ring, MX Creative Keypad и MX Creative Dialpad.
+Управляйте Blender с устройства Logitech, которое уже под рукой. Плагин для Logi Options+ выносит около 230 команд Blender
+на **Actions Ring**, **MX Creative Keypad** и **MX Creative Dialpad**. Раскладка для моделирования готова сразу после
+установки.
 
-Поддерживается **Blender 3.6 LTS и новее** (проверено на 3.6.23 и 5.3.1). Нужны **Windows** или **macOS**, **Logi Options+**
-с Logi Plugin Service 6.4+ и **.NET 10 SDK** (только для сборки плагина Logi).
+Работает в два шага. Сам плагин нажимает за вас стандартные сочетания клавиш Blender. Если поставить в Blender бесплатный
+**аддон Instant Actions**, кнопки ещё и знают, что происходит в Blender.
 
-> **На macOS не проверялось.** В плагине и аддоне есть поддержка macOS (поиск Blender.app, определение активного
-> приложения, папка `~/Library/Application Support/InstantActionsBlender` для файлов обнаружения), но собирался и
-> проверялся он только на Windows. На macOS стандартные сочетания отправляются с `Ctrl`, как в раскладке Blender; часть из
-> них занята самой macOS (`Ctrl+стрелки`, `Ctrl+Space`), а для видов с цифрового блока нужен numpad или *Emulate Numpad*
-> в Blender. С установленным аддоном действия выполняются через Python API Blender и от этих клавиш не зависят.
+| | Только плагин | Плагин + аддон Blender |
+|---|---|---|
+| Стандартные действия | стандартные сочетания, Blender на переднем плане | Python API Blender, в том числе в фоне |
+| Действия без сочетания (добавить объект, движки, инструменты…) | – | ✓ |
+| Текущий режим, инструмент и шейдинг на кнопке | – | ✓ |
+| Недавние файлы, избранное, сохранённые виды, камеры, сцены, коллекции, рабочие пространства | – | ✓ |
+| Ваши Python‑скрипты и любой оператор на кнопке | – | ✓ |
+| Статус рендера, счётчик ошибок Python, тактильная отдача MX Master 4 | – | ✓ |
 
-> Статус: в разработке.
+**[Скачать последнюю версию](https://github.com/ertokur/instant-actions-for-blender/releases/latest)** ·
+[Сообщить о проблеме](https://github.com/ertokur/instant-actions-for-blender/issues)
 
-**Гибридный режим.** Плагин Logi работает и сам по себе: стандартные действия отправляют стандартные сочетания клавиш
-Blender (с учётом различий между Blender 3.6, 4.0, 4.1+ и 5.0+; Blender должен быть активным окном, и, как любое
-нажатие клавиши, сочетание попадает в редактор под курсором мыши). С аддоном Instant Actions те же кнопки работают
-через Python API Blender (в том числе когда Blender в фоне и для действий без сочетания клавиш) и получают живое
-состояние, тактильную отдачу MX Master 4, динамические папки, ваши скрипты и любой оператор по idname.
+## Требования
+* **Blender 3.6 LTS или новее** (проверено на 3.6.23 и 5.3.1).
+* **Logi Options+** с Logi Plugin Service 6.4 или новее.
+* **Windows.** Поддержка macOS есть, но **на Mac не проверялась**. Там сочетания отправляются с `Ctrl`, как в раскладке
+  Blender; часть из них занята самой macOS (`Ctrl+стрелки`, `Ctrl+Space`), а для видов с цифрового блока нужен numpad или
+  *Emulate Numpad* в Blender. Действия через аддон от этих клавиш не зависят.
+
+Сочетания — стандартные для вашей версии Blender (3.6, 4.0, 4.1+ и 5.0+ различаются). Если вы меняли раскладку Blender,
+поставьте аддон.
 
 ## Как это работает
 
@@ -55,42 +62,19 @@ Blender (с учётом различий между Blender 3.6, 4.0, 4.1+ и 5
   небольшой запрос `status` примерно 3 раза в секунду, когда Blender на переднем плане, и раз в секунду в фоне.
 
 ## Установка
+Файлы — в [последнем релизе](https://github.com/ertokur/instant-actions-for-blender/releases/latest).
 
-### 1. Аддон Blender
-**Blender 4.2+ (extension):** соберите пакет штатным инструментом Blender и установите через
-Edit → Preferences → Get Extensions → ⌄ → **Install from Disk…**
+### 1. Плагин Logi
+Дважды щёлкните `InstantActionsBlender_1.0.0.lplug4`. Если Options+ оставит плагин отключённым, потому что он не из
+магазина, разрешите его в **Customize Ring → All Actions**.
 
-```powershell
-blender --command extension build --source-dir BlenderAddon\instant_actions --output-dir Build
-```
-
-**Blender 3.6 – 4.1 (обычный аддон):** запакуйте саму папку в zip и установите через Edit → Preferences → Add-ons →
-**Install…**, затем включите «Instant Actions».
-
-```powershell
-Compress-Archive -Path BlenderAddon\instant_actions -DestinationPath Build\instant_actions-legacy.zip
-```
+### 2. Аддон Blender (необязательно, но рекомендуется)
+* **Blender 4.2 и новее:** Edit → Preferences → Get Extensions → ⌄ → **Install from Disk…** →
+  `instant_actions-1.0.0.zip`.
+* **Blender 3.6 – 4.1:** Edit → Preferences → Add-ons → **Install…** → `instant_actions-1.0.0-legacy.zip`, затем включите
+  «Instant Actions».
 
 В настройках аддона показаны состояние подключения, папка скриптов и кнопка «Restart Connection».
-
-### 2. Плагин Logi
-Для разработки (сборка Debug подключается к Logi Plugin Service через файл `.link`):
-
-```powershell
-cd LogiPlugin\src
-dotnet build -c Debug
-```
-
-Пакет для другого ПК:
-
-```powershell
-cd LogiPlugin\src
-dotnet build -c Release
-logiplugintool pack ..\bin\Release ..\InstantActionsBlender.lplug4
-logiplugintool install ..\InstantActionsBlender.lplug4
-```
-
-(`logiplugintool`: `dotnet tool install --global LogiPluginTool`.)
 
 ### 3. Настройка кольца
 1. Options+ → ваша мышь → **Actions Ring**.
@@ -191,6 +175,21 @@ Merge by Distance, швы и острые рёбра, Flip Normals, Bridge Edge 
   `size=2, location=(0, 0, 1)` (в Blender: правый клик по кнопке → Copy Python Command). Свойства принимают только
   литералы, ничего не выполняется как код.
 
+## Сборка из исходников
+Нужны .NET 10 SDK, Logi Options+ и `logiplugintool` (`dotnet tool install --global LogiPluginTool`).
+
+```powershell
+# Плагин Logi. Сборка Debug подключается к Logi Plugin Service без упаковки.
+cd LogiPlugin\src
+dotnet build -c Release
+logiplugintool pack ..\bin\Release ..\InstantActionsBlender_1.0.0.lplug4
+cd ..\..
+
+# Аддон Blender: extension (4.2+) и обычный аддон (3.6 - 4.1)
+blender --command extension build --source-dir BlenderAddon\instant_actions --output-dir .
+Compress-Archive -Path BlenderAddon\instant_actions -DestinationPath instant_actions-1.0.0-legacy.zip
+```
+
 ## Отладка
 * Журнал плагина Logi: `%LOCALAPPDATA%\Logi\LogiPluginService\Logs\plugin_logs\InstantActionsBlender.log`.
 * Blender пишет строки `Instant Actions: …` в системную консоль (Window → Toggle System Console).
@@ -198,6 +197,7 @@ Merge by Distance, швы и острые рёбра, Flip Normals, Bridge Edge 
 ## Безопасность
 Аддон слушает только `127.0.0.1`; каждый запрос должен содержать токен из discovery‑файла в профиле пользователя.
 Скрипты запускаются только из вашей папки скриптов и из текстовых блоков открытого файла.
+Проект не собирает данных и никуда не подключается за пределами вашего компьютера.
 
 ## Структура репозитория
 ```
@@ -205,10 +205,13 @@ LogiPlugin/                     плагин Logi Options+ (Logi Actions SDK, C#
 BlenderAddon/instant_actions/   аддон / extension Blender (Python, Blender 3.6+), GPL-3.0-or-later
 ```
 
-Аддон распространяется под GPL-3.0-or-later, потому что аддоны Blender используют GPL‑API Python Blender; плагин Logi — MIT.
+## Лицензия
+* Плагин Logi: [MIT](LICENSE).
+* Аддон Blender: [GPL-3.0-or-later](BlenderAddon/instant_actions/LICENSE), потому что использует GPL‑API Python Blender. Это
+  отдельная программа, в пакет плагина она не входит.
+* Иконки: [Tabler Icons](https://tabler.io/icons), [MIT](LogiPlugin/src/Icons/LICENSE-tabler-icons.txt).
 
 ## Товарные знаки
-Это независимый проект, не связанный с Blender Foundation и Logitech и не одобренный ими.
-Blender и логотип Blender — товарные знаки Blender Foundation; логотип без изменений используется в иконке плагина,
-чтобы показать, что плагин работает с Blender. Проект не связан с Blender Foundation и не одобрен ею. Logitech, Logi, MX, Options+ и Actions Ring — товарные
-знаки Logitech.
+Blender и логотип Blender — товарные знаки Blender Foundation; логотип в иконке плагина не изменён и только показывает,
+с какой программой работает плагин. Logitech, Logi, MX, Options+ и Actions Ring — товарные знаки Logitech. Это
+независимый проект, не связанный с ними и не одобренный ими.

@@ -392,6 +392,13 @@ def _connection(conn):
             pass
 
 
+def _announce():
+    try:
+        _write_discovery()
+    except OSError as ex:
+        print("Instant Actions: cannot write discovery file: %s" % ex)
+
+
 def start():
     if _state["server"] is not None:
         return
@@ -410,10 +417,9 @@ def start():
     features.install_error_counter()
     if not bpy.app.timers.is_registered(pump):
         bpy.app.timers.register(pump, first_interval=PUMP_INTERVAL, persistent=True)
-    try:
-        _write_discovery()
-    except OSError as ex:
-        print("Instant Actions: cannot write discovery file: %s" % ex)
+    # While Blender enables an add-on, bpy.data is not available yet: announce it from the main loop.
+    if not bpy.app.timers.is_registered(_announce):
+        bpy.app.timers.register(_announce, first_interval=0.0, persistent=True)
     print("Instant Actions: listening on 127.0.0.1:%d" % _state["port"])
 
 
@@ -423,6 +429,8 @@ def stop():
     features.remove_error_counter()
     if bpy.app.timers.is_registered(pump):
         bpy.app.timers.unregister(pump)
+    if bpy.app.timers.is_registered(_announce):
+        bpy.app.timers.unregister(_announce)
     _remove_discovery()
     server = _state["server"]
     _state["server"] = None

@@ -2,27 +2,34 @@
 
 # Instant Actions for Blender
 
-A Logi Options+ plugin plus a Blender add-on that put Blender actions on the Logitech **Actions Ring** — on any
-Logitech device that supports it in Logi Options+: modes, views, shading, transform and snapping, mesh editing,
-animation and render, plus scenes, collections, cameras, workspaces, recent and favorite files, saved views, dials and
-your own Python scripts. Presets for the Actions Ring, the MX Creative Keypad and the MX Creative Dialpad.
+Run Blender from the Logitech device under your hand. This Logi Options+ plugin brings about 230 Blender commands to the
+**Actions Ring**, the **MX Creative Keypad** and the **MX Creative Dialpad**, with a layout for modeling that is ready
+as soon as the plugin is installed.
 
-Supports **Blender 3.6 LTS and newer** (tested with 3.6.23 and 5.3.1). Requires **Windows** or **macOS**, **Logi Options+**
-with Logi Plugin Service 6.4+ and the **.NET 10 SDK** (only to build the Logi plugin).
+It works in two steps. The plugin alone presses Blender's default shortcuts for you. Add the free **Instant Actions
+add-on** to Blender, and the buttons also know what Blender is doing.
 
-> **macOS has not been tested.** The plugin and the add-on contain macOS support (Blender.app detection, the active
-> application, `~/Library/Application Support/InstantActionsBlender` for the discovery files), but it has only been
-> built and tested on Windows. On macOS the default shortcuts are sent with `Ctrl` as in Blender's keymap; some of them
-> are taken by macOS (`Ctrl+arrows`, `Ctrl+Space`), and numpad views need a numpad or Blender's *Emulate Numpad*.
-> With the add-on installed, actions run through Blender's Python API and do not depend on these keys.
+| | Plugin only | Plugin + Blender add-on |
+|---|---|---|
+| Standard actions | default shortcuts, Blender in front | Blender's Python API, also in the background |
+| Actions without a shortcut (add objects, engines, tools…) | – | ✓ |
+| Current mode, tool and shading shown on the button | – | ✓ |
+| Recent files, favorites, saved views, cameras, scenes, collections, workspaces | – | ✓ |
+| Your Python scripts and any operator as a button | – | ✓ |
+| Render status, Python error counter, MX Master 4 haptics | – | ✓ |
 
-> Status: in development.
+**[Download the latest release](https://github.com/ertokur/instant-actions-for-blender/releases/latest)** ·
+[Report a problem](https://github.com/ertokur/instant-actions-for-blender/issues)
 
-**Hybrid mode.** The Logi plugin works on its own: standard actions send Blender's default keyboard shortcuts
-(differences between Blender 3.6, 4.0, 4.1+ and 5.0+ included; Blender must be the active window, and like any key
-press the shortcut goes to the editor under the mouse cursor). With the Instant Actions add-on the same buttons run
-through Blender's Python API (also while Blender is in the background, including actions that have no shortcut) and
-gain live state, MX Master 4 haptics, dynamic folders, your scripts and any operator by idname.
+## Requirements
+* **Blender 3.6 LTS or newer** (tested with 3.6.23 and 5.3.1).
+* **Logi Options+** with Logi Plugin Service 6.4 or newer.
+* **Windows.** macOS support is included but **has not been tested on a Mac**. There the shortcuts are sent with `Ctrl`,
+  as in Blender's keymap; macOS itself uses some of them (`Ctrl+arrows`, `Ctrl+Space`), and the numpad views need a
+  numpad or Blender's *Emulate Numpad*. Actions that run through the add-on do not depend on these keys.
+
+The shortcuts are Blender's defaults for your version (3.6, 4.0, 4.1+ and 5.0+ differ). If you changed Blender's keymap,
+use the add-on.
 
 ## How it works
 
@@ -55,42 +62,19 @@ Blender is in front, so they open at the mouse cursor; otherwise they run throug
   While it runs, a small `status` request ~3× per second while Blender is in front and ~1× per second otherwise.
 
 ## Installation
+Get the files from the [latest release](https://github.com/ertokur/instant-actions-for-blender/releases/latest).
 
-### 1. Blender add-on
-**Blender 4.2+ (extension):** build the package with Blender's own tool and install it with
-Edit → Preferences → Get Extensions → ⌄ → **Install from Disk…**
+### 1. Logi plugin
+Double-click `InstantActionsBlender_1.0.0.lplug4`. If Options+ keeps the plugin disabled because it is not from the
+Marketplace, allow it under **Customize Ring → All Actions**.
 
-```powershell
-blender --command extension build --source-dir BlenderAddon\instant_actions --output-dir Build
-```
-
-**Blender 3.6 – 4.1 (legacy add-on):** zip the folder itself and install it with Edit → Preferences → Add-ons →
-**Install…**, then enable "Instant Actions".
-
-```powershell
-Compress-Archive -Path BlenderAddon\instant_actions -DestinationPath Build\instant_actions-legacy.zip
-```
+### 2. Blender add-on (optional, recommended)
+* **Blender 4.2 and newer:** Edit → Preferences → Get Extensions → ⌄ → **Install from Disk…** →
+  `instant_actions-1.0.0.zip`.
+* **Blender 3.6 – 4.1:** Edit → Preferences → Add-ons → **Install…** → `instant_actions-1.0.0-legacy.zip`, then enable
+  "Instant Actions".
 
 The add-on preferences show the connection state, the scripts folder and a "Restart Connection" button.
-
-### 2. Logi plugin
-For development (the Debug build is linked to Logi Plugin Service through a `.link` file):
-
-```powershell
-cd LogiPlugin\src
-dotnet build -c Debug
-```
-
-Package for another PC:
-
-```powershell
-cd LogiPlugin\src
-dotnet build -c Release
-logiplugintool pack ..\bin\Release ..\InstantActionsBlender.lplug4
-logiplugintool install ..\InstantActionsBlender.lplug4
-```
-
-(`logiplugintool`: `dotnet tool install --global LogiPluginTool`.)
 
 ### 3. Set up the ring
 1. Options+ → your mouse → **Actions Ring**.
@@ -189,13 +173,29 @@ With the add-on:
   `size=2, location=(0, 0, 1)` (Blender: right-click a button → Copy Python Command). Properties accept literal values
   only; nothing is evaluated as code.
 
+## Building from source
+Needs the .NET 10 SDK, Logi Options+ and `logiplugintool` (`dotnet tool install --global LogiPluginTool`).
+
+```powershell
+# Logi plugin. A Debug build is linked to Logi Plugin Service instead of packed.
+cd LogiPlugin\src
+dotnet build -c Release
+logiplugintool pack ..\bin\Release ..\InstantActionsBlender_1.0.0.lplug4
+cd ..\..
+
+# Blender add-on: extension (4.2+) and legacy add-on (3.6 - 4.1)
+blender --command extension build --source-dir BlenderAddon\instant_actions --output-dir .
+Compress-Archive -Path BlenderAddon\instant_actions -DestinationPath instant_actions-1.0.0-legacy.zip
+```
+
 ## Debugging
 * Logi plugin log: `%LOCALAPPDATA%\Logi\LogiPluginService\Logs\plugin_logs\InstantActionsBlender.log`.
 * Blender prints `Instant Actions: …` lines to the system console (Window → Toggle System Console).
 
 ## Security
 The add-on listens on `127.0.0.1` only; every request must carry the token from the discovery file in the user's
-profile. Scripts run only from your scripts folder and from text blocks of the open file.
+profile. Scripts run only from your scripts folder and from text blocks of the open file. The project collects no data
+and makes no connections outside your computer.
 
 ## Repository layout
 ```
@@ -203,10 +203,13 @@ LogiPlugin/                     Logi Options+ plugin (Logi Actions SDK, C#, .NET
 BlenderAddon/instant_actions/   Blender add-on / extension (Python, Blender 3.6+), GPL-3.0-or-later
 ```
 
-The add-on is GPL-3.0-or-later because Blender add-ons use Blender's GPL Python API; the Logi plugin is MIT.
+## License
+* Logi plugin: [MIT](LICENSE).
+* Blender add-on: [GPL-3.0-or-later](BlenderAddon/instant_actions/LICENSE), because it uses Blender's GPL Python API. It is a
+  separate program and is not part of the plugin package.
+* Icons: [Tabler Icons](https://tabler.io/icons), [MIT](LogiPlugin/src/Icons/LICENSE-tabler-icons.txt).
 
 ## Trademarks
-This is an independent project, not affiliated with or endorsed by the Blender Foundation or Logitech.
-Blender and the Blender logo are trademarks of the Blender Foundation; the logo is used unmodified in the plugin icon
-to show that the plugin works with Blender. This project is not affiliated with or endorsed by the Blender Foundation. Logitech, Logi, MX, Options+ and Actions Ring are
-trademarks of Logitech.
+Blender and the Blender logo are trademarks of the Blender Foundation; the unmodified logo in the plugin icon only shows
+which program the plugin works with. Logitech, Logi, MX, Options+ and Actions Ring are trademarks of
+Logitech. This is an independent project, not affiliated with or endorsed by either.

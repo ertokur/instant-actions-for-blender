@@ -5,7 +5,7 @@ name: InstantActionsBlender
 
 displayName: Instant Actions for Blender
 
-description: Blender actions on your Actions Ring - modes, views, shading, transform, mesh editing, animation and render, plus scenes, collections, cameras, workspaces, recent and favorite files, saved views, dials and your own Python scripts. Independent plugin, not affiliated with the Blender Foundation.
+description: "Runs Blender from your Logitech Actions Ring, keypad and dials. For 3D artists who want modeling, view, shading, animation and render commands within reach. Includes ready-made modeling layouts. Works with Blender 3.6 or newer using its default shortcuts; the free Instant Actions add-on for Blender adds live button states, file and view lists, your own Python scripts and MX Master 4 haptics. Independent project, not affiliated with the Blender Foundation."
 
 pluginFileName: InstantActionsBlenderPlugin.dll
 
@@ -43,4 +43,7 @@ applicationPatterns:
 minimumLoupedeckVersion: 6.4
 
 license: MIT
-licenseUrl: https://opensource.org/licenses/MIT
+licenseUrl: https://github.com/ertokur/instant-actions-for-blender/blob/master/LICENSE
+
+homePageUrl: https://github.com/ertokur/instant-actions-for-blender
+supportPageUrl: https://github.com/ertokur/instant-actions-for-blender/issues
